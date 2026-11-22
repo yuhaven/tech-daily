@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T07:27:42+00:00",
+  "generated_at": "2026-11-22T07:08:55+00:00",
   "showhn": [
     {
       "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
@@ -45,7 +45,7 @@
       "title": "Show HN: Every satellite that passed over any place this week, and its photos",
       "url": "https://www.watched.earth",
       "domain": "watched.earth",
-      "points": 500,
+      "points": 502,
       "comments": 89,
       "author": "a585gupt",
       "time": "2026-11-09T17:51:31Z",
@@ -177,31 +177,31 @@
       "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
       "url": "https://alpo.ge/remark.pdf",
       "domain": "alpo.ge",
-      "points": 2535,
-      "comments": 1751,
+      "points": 2868,
+      "comments": 2049,
       "author": "iamronaldo",
       "time": "2026-11-20T14:16:21Z",
       "title_zh": "Levent Alpöge 声称已证明广义黎曼猜想 [pdf]"
     },
     {
-      "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
-      "url": "https://www.cs.cmu.edu/learn/",
-      "domain": "cs.cmu.edu",
-      "points": 2380,
-      "comments": 333,
-      "author": "pcompeau",
-      "time": "2026-11-16T20:43:36Z",
-      "title_zh": "卡内基梅隆大学正在YouTube上免费提供计算机科学课程"
-    },
-    {
       "title": "Hurried Announcement: Alessandro Masullo GRH",
       "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
       "domain": "math216.wordpress.com",
-      "points": 1895,
-      "comments": 873,
+      "points": 2404,
+      "comments": 1169,
       "author": "jasondavies",
       "time": "2026-11-20T18:33:14Z",
       "title_zh": "紧急通知：Alessandro Masullo GRH"
+    },
+    {
+      "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
+      "url": "https://www.cs.cmu.edu/learn/",
+      "domain": "cs.cmu.edu",
+      "points": 2383,
+      "comments": 334,
+      "author": "pcompeau",
+      "time": "2026-11-16T20:43:36Z",
+      "title_zh": "卡内基梅隆大学正在YouTube上免费提供计算机科学课程"
     },
     {
       "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
@@ -217,7 +217,7 @@
       "title": "SpaceX catches the Starship to end Flight 15",
       "url": "https://www.spacex.com/launches/starship-flight-15",
       "domain": "spacex.com",
-      "points": 1764,
+      "points": 1766,
       "comments": 1495,
       "author": "ls612",
       "time": "2026-11-14T21:22:24Z",

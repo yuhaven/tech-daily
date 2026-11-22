@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-11-21T07:27:39+00:00",
+  "generated_at": "2026-11-22T07:08:54+00:00",
   "hn": [
-    {
-      "id": 50552424,
-      "title": "Gemini 4 Neon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "domain": "blog.google",
-      "points": 1054,
-      "comments": 775,
-      "author": "yigitdemirag",
-      "time": 1795037647,
-      "title_zh": "Gemini 4 霓虹色"
-    },
     {
       "id": 50572503,
       "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
       "url": "https://architectlabs.com/blog/frostbite",
       "domain": "architectlabs.com",
-      "points": 641,
-      "comments": 332,
+      "points": 670,
+      "comments": 357,
       "author": "shioyama",
       "time": 1795168901,
       "title_zh": "Frostbite：由人工智能发现、设计和验证的新型CPU架构"
-    },
-    {
-      "id": 50563148,
-      "title": "Claude solves two open problems in the physics of black holes",
-      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-      "domain": "anthropic.com",
-      "points": 554,
-      "comments": 271,
-      "author": "cybermango",
-      "time": 1795109444,
-      "title_zh": "Claude解决了黑洞物理学中的两个未决问题"
     },
     {
       "id": 50572348,
       "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
       "url": "https://signal.org/blog/protecting-your-privacy/",
       "domain": "signal.org",
-      "points": 543,
-      "comments": 318,
+      "points": 574,
+      "comments": 336,
       "author": "dotcoma",
       "time": 1795167736,
       "title_zh": "限制移动操作系统平台上的 AI 代理捕获数据"
+    },
+    {
+      "id": 50563148,
+      "title": "Claude solves two open problems in the physics of black holes",
+      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "domain": "anthropic.com",
+      "points": 570,
+      "comments": 273,
+      "author": "cybermango",
+      "time": 1795109444,
+      "title_zh": "Claude解决了黑洞物理学中的两个未决问题"
+    },
+    {
+      "id": 50574383,
+      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+      "domain": "theguardian.com",
+      "points": 509,
+      "comments": 890,
+      "author": "cdrnsf",
+      "time": 1795181399,
+      "title_zh": "受人工智能板块抛售影响，Anthropic上市第二日表现不佳，纳斯达克指数2026年迄今的所有涨幅均被抹去。"
     },
     {
       "id": 50577265,
       "title": "Language Models Can Rewrite Their Own Weights",
       "url": "https://arxiv.org/abs/2611.21885",
       "domain": "arxiv.org",
-      "points": 388,
-      "comments": 117,
+      "points": 484,
+      "comments": 143,
       "author": "lwhsiao",
       "time": 1795192146,
       "title_zh": "语言模型可以重写自身的权重"
@@ -61,80 +61,116 @@
       "title": "US SEC's Nvidia probe is examining potential accounting issues – sources",
       "url": "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627",
       "domain": "marketscreener.com",
-      "points": 276,
-      "comments": 146,
+      "points": 303,
+      "comments": 166,
       "author": "ftchd",
       "time": 1795206161,
       "title_zh": "美国证券交易委员会对英伟达的调查正在审查潜在的会计问题——消息人士透露"
-    },
-    {
-      "id": 50577901,
-      "title": "Google workers tell their employer not to punish schools that don't want AI",
-      "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
-      "domain": "motherjones.com",
-      "points": 275,
-      "comments": 201,
-      "author": "cdrnsf",
-      "time": 1795193967,
-      "title_zh": "谷歌员工敦促雇主不要惩罚不愿使用人工智能的学校"
-    },
-    {
-      "id": 50561508,
-      "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
-      "url": "https://thedataexchange.media/pete-warden-moonshine/",
-      "domain": "thedataexchange.media",
-      "points": 269,
-      "comments": 247,
-      "author": "datascientist",
-      "time": 1795102692,
-      "title_zh": "Pete Warden谈本地人工智能、开放模型、语音界面、硬件的未来"
-    },
-    {
-      "id": 50574383,
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "domain": "theguardian.com",
-      "points": 254,
-      "comments": 524,
-      "author": "cdrnsf",
-      "time": 1795181399,
-      "title_zh": "受人工智能板块抛售影响，Anthropic上市第二日表现不佳，纳斯达克指数2026年迄今的所有涨幅均被抹去。"
     },
     {
       "id": 50579297,
       "title": "Vibecoding an inference chip",
       "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
       "domain": "ankitg.me",
-      "points": 139,
-      "comments": 55,
+      "points": 175,
+      "comments": 74,
       "author": "ankitvgupta",
       "time": 1795198516,
       "title_zh": "为推理芯片添加振动编码"
+    },
+    {
+      "id": 50586292,
+      "title": "ClawDOS – An AI coding agent for DOS",
+      "url": "http://ricapar.net/ClawDOS/",
+      "domain": "ricapar.net",
+      "points": 162,
+      "comments": 51,
+      "author": "Ricapar",
+      "time": 1795239481,
+      "title_zh": "ClawDOS – DOS 的人工智能编码代理"
     },
     {
       "id": 50561199,
       "title": "Show HN: Fast deterministic natural language search for OpenStreetMap data",
       "url": "https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935",
       "domain": "hippomaps.ch",
-      "points": 128,
-      "comments": 33,
+      "points": 136,
+      "comments": 45,
       "author": "vihren",
       "time": 1795101362,
       "title_zh": "Show HN：针对OpenStreetMap数据的快速确定性自然语言搜索"
     },
     {
-      "id": 50568548,
-      "title": "ChatGPT for SNES",
-      "url": "https://www.bxfoundry.com/chatgpt_snes/",
-      "domain": "bxfoundry.com",
-      "points": 123,
-      "comments": 41,
-      "author": "evan_",
-      "time": 1795134359,
-      "title_zh": "适用于 SNES 的 ChatGPT"
+      "id": 50577872,
+      "title": "AI is giving everyone the same advice",
+      "url": "https://a90.com/experiments/same-advice/",
+      "domain": "a90.com",
+      "points": 122,
+      "comments": 50,
+      "author": "amin",
+      "time": 1795193885,
+      "title_zh": "人工智能给每个人同样的建议"
+    },
+    {
+      "id": 50595554,
+      "title": "Data Processing Incidents on Inference Providers",
+      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "domain": "openrouter.ai",
+      "points": 99,
+      "comments": 35,
+      "author": "sdko",
+      "time": 1795313654,
+      "title_zh": "推理提供商的数据处理事件"
+    },
+    {
+      "id": 50593481,
+      "title": "Pandex – Official European Law for AI Agents, over MCP",
+      "url": "https://www.pandex.io",
+      "domain": "pandex.io",
+      "points": 66,
+      "comments": 13,
+      "author": "vasie",
+      "time": 1795294061,
+      "title_zh": "Pandex——基于 MCP 的人工智能代理欧洲官方法律"
     }
   ],
   "media": [
+    {
+      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
+      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+      "source": "TechCrunch",
+      "published": "Sat, 21 Nov 2026 21:37:10 +0000",
+      "time": 1795297030,
+      "snippet": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
+      "title_zh": "Signal 限制移动屏幕截图，因为它面临人工智能监控的“生存威胁”"
+    },
+    {
+      "title": "A tale of two Nvidias",
+      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
+      "source": "TechCrunch",
+      "published": "Sat, 21 Nov 2026 21:07:42 +0000",
+      "time": 1795295262,
+      "snippet": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
+      "title_zh": "两个 Nvidia 的故事"
+    },
+    {
+      "title": "Here are the top AI agents that can live in your text messages",
+      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
+      "source": "TechCrunch",
+      "published": "Sat, 21 Nov 2026 17:00:00 +0000",
+      "time": 1795280400,
+      "snippet": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
+      "title_zh": "以下是可以存在于您的短信中的顶级人工智能代理"
+    },
+    {
+      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
+      "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+      "source": "TechCrunch",
+      "published": "Sat, 21 Nov 2026 16:00:00 +0000",
+      "time": 1795276800,
+      "snippet": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywoo",
+      "title_zh": "向这家微剧初创公司出售人工智能版本的脸会是好莱坞的未来吗？"
+    },
     {
       "title": "Google rolls out new search homepage with AI chat history and no search button",
       "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
@@ -163,24 +199,6 @@
       "title_zh": "研究人员在人工智能供应链中植入了 200 万只“金丝雀”。一场隐私灾难浮出水面。"
     },
     {
-      "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-      "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-      "source": "TechCrunch",
-      "published": "Fri, 20 Nov 2026 19:53:41 +0000",
-      "time": 1795204421,
-      "snippet": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-      "title_zh": "丹尼尔·埃克支持人工智能研究人员的聚变能初创公司。以下是他们正在打造的项目。"
-    },
-    {
-      "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "source": "TechCrunch",
-      "published": "Fri, 20 Nov 2026 19:32:08 +0000",
-      "time": 1795203128,
-      "snippet": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-      "title_zh": "人工智能声称解决了有167年历史的黎曼猜想——人类也解决了"
-    },
-    {
       "title": "The most misunderstood graph in AI just got a major update",
       "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
       "source": "MIT Tech Review",
@@ -190,33 +208,6 @@
       "title_zh": "人工智能领域最常被误解的图表刚刚进行了重大更新"
     },
     {
-      "title": "Chips can survive the space environment — can their financing?",
-      "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-      "source": "TechCrunch",
-      "published": "Fri, 20 Nov 2026 17:40:01 +0000",
-      "time": 1795196401,
-      "snippet": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-      "title_zh": "芯片可以在太空环境中存活——它们的融资能否做到？"
-    },
-    {
-      "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
-      "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-      "source": "TechCrunch",
-      "published": "Fri, 20 Nov 2026 14:55:44 +0000",
-      "time": 1795186544,
-      "snippet": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good ",
-      "title_zh": "英伟达黄仁勋丑闻的影响仍在持续"
-    },
-    {
-      "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-      "url": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
-      "source": "Ars Technica",
-      "published": "Thu, 19 Nov 2026 20:19:28 +0000",
-      "time": 1795119568,
-      "snippet": "Lawsuit: Over 99% of school system’s AI gun alerts were false positives.",
-      "title_zh": "多力多滋薯片袋触发人工智能枪支警报，受创伤的青少年起诉学校和警察"
-    },
-    {
       "title": "The AI Hype Index: AI is everywhere",
       "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
       "source": "MIT Tech Review",
@@ -224,6 +215,15 @@
       "time": 1795012964,
       "snippet": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apa",
       "title_zh": "人工智能热度指数：人工智能无处不在"
+    },
+    {
+      "title": "This smell startup says its AI nose is as good as a human’s",
+      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
+      "source": "MIT Tech Review",
+      "published": "Wed, 18 Nov 2026 10:20:30 +0000",
+      "time": 1794997230,
+      "snippet": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “p",
+      "title_zh": "这家气味初创公司表示，其人工智能鼻子与人类的鼻子一样好"
     }
   ]
 }
