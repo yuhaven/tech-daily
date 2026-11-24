@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T07:55:25+00:00",
+  "generated_at": "2026-11-24T10:08:26+00:00",
   "showhn": [
     {
       "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
@@ -30,16 +30,6 @@
       "author": "simpsoka",
       "time": "2026-11-12T17:02:42Z",
       "title_zh": "Show HN：我的 300 美元刺绣机需要订阅，所以我构建了自己的应用程序"
-    },
-    {
-      "title": "Show HN: Steal My Bitcoin",
-      "url": "https://stealmybitcoin.com/",
-      "domain": "stealmybitcoin.com",
-      "points": 627,
-      "comments": 451,
-      "author": "cloudlandsdev",
-      "time": "2026-10-24T20:30:31Z",
-      "title_zh": "Show HN：偷我的比特币"
     },
     {
       "title": "Show HN: Every satellite that passed over any place this week, and its photos",
@@ -90,6 +80,16 @@
       "author": "davidbarker",
       "time": "2026-10-26T03:23:57Z",
       "title_zh": "Show HN：TitleArt – 让文本看起来像 1997 年"
+    },
+    {
+      "title": "Show HN: I built a game where you are an LLM's subagent",
+      "url": "https://github.com/gulivan/worker755",
+      "domain": "github.com",
+      "points": 358,
+      "comments": 89,
+      "author": "ivantgam",
+      "time": "2026-11-22T13:56:58Z",
+      "title_zh": "Show HN：我制作了一个游戏，你是法学硕士的子代理人"
     },
     {
       "title": "Show HN: Wikihack – HackerTube, but for Wikipedia articles mentioned on HN",
@@ -167,8 +167,8 @@
       "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
       "url": "https://alpo.ge/remark.pdf",
       "domain": "alpo.ge",
-      "points": 2910,
-      "comments": 2094,
+      "points": 2927,
+      "comments": 2112,
       "author": "iamronaldo",
       "time": "2026-11-20T14:16:21Z",
       "title_zh": "Levent Alpöge 声称已证明广义黎曼猜想 [pdf]"
@@ -184,11 +184,21 @@
       "title_zh": "HackerTube：根据 HN 推荐的视频构建的 YouTube"
     },
     {
+      "title": "Nvidia Reinstates Jensen Huang as CEO",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "domain": "cnbc.com",
+      "points": 2563,
+      "comments": 3482,
+      "author": "jaz",
+      "time": "2026-11-23T14:00:18Z",
+      "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
+    },
+    {
       "title": "Hurried Announcement: Alessandro Masullo GRH",
       "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
       "domain": "math216.wordpress.com",
-      "points": 2448,
-      "comments": 1203,
+      "points": 2450,
+      "comments": 1220,
       "author": "jasondavies",
       "time": "2026-11-20T18:33:14Z",
       "title_zh": "紧急通知：Alessandro Masullo GRH"
@@ -202,6 +212,16 @@
       "author": "pcompeau",
       "time": "2026-11-16T20:43:36Z",
       "title_zh": "卡内基梅隆大学正在YouTube上免费提供计算机科学课程"
+    },
+    {
+      "title": "Ladybird is now in alpha",
+      "url": "https://ladybird.org/posts/alpha/",
+      "domain": "ladybird.org",
+      "points": 1953,
+      "comments": 456,
+      "author": "janvdberg",
+      "time": "2026-11-23T16:13:12Z",
+      "title_zh": "Ladybird 现在处于 alpha 阶段"
     },
     {
       "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
@@ -218,30 +238,10 @@
       "url": "https://www.spacex.com/launches/starship-flight-15",
       "domain": "spacex.com",
       "points": 1766,
-      "comments": 1497,
+      "comments": 1498,
       "author": "ls612",
       "time": "2026-11-14T21:22:24Z",
       "title_zh": "SpaceX 成功回收星舰，结束第 15 次飞行任务"
-    },
-    {
-      "title": "Binance-hacker-1029 – $5.6B stolen from Binance",
-      "url": "https://arkm.com/explorer/entity/21a94755-f604-45e5-9501-6542e23005e8",
-      "domain": "arkm.com",
-      "points": 1764,
-      "comments": 1269,
-      "author": "Tiberium",
-      "time": "2026-10-29T21:38:59Z",
-      "title_zh": "Binance-hacker-1029 – Binance 被盗 5.6B 美元"
-    },
-    {
-      "title": "We're releasing the weights of Mistral Large 4",
-      "url": "https://mistral.ai/news/mistral-large-4-oss/",
-      "domain": "mistral.ai",
-      "points": 1732,
-      "comments": 441,
-      "author": "kuberwastaken",
-      "time": "2026-10-29T14:13:21Z",
-      "title_zh": "我们正在发布 Mistral Large 4 的重量"
     }
   ]
 }
