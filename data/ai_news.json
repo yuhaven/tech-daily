@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-24T10:08:25+00:00",
+  "generated_at": "2026-11-25T08:54:34+00:00",
   "hn": [
     {
       "id": 50611576,
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
-      "points": 2563,
-      "comments": 3482,
+      "points": 2817,
+      "comments": 3750,
       "author": "jaz",
       "time": 1795442418,
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
@@ -17,159 +17,186 @@
       "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
       "url": "https://z.ai/blog/glm-5.4",
       "domain": "z.ai",
-      "points": 1122,
-      "comments": 368,
+      "points": 1173,
+      "comments": 382,
       "author": "foohis",
       "time": 1795428403,
       "title_zh": "GLM-5.4：使用我们的第一个循环变压器进行广义编码"
     },
     {
-      "id": 50597612,
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-      "domain": "betterdatacenterproject.com",
-      "points": 1032,
-      "comments": 1007,
-      "author": "happosai",
-      "time": 1795337854,
-      "title_zh": "2028 年，87% 的人类电力将来自天然气，11% 来自煤炭"
+      "id": 50627340,
+      "title": "LLM agents work for their parent companies, not for you",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "domain": "michaelharley.net",
+      "points": 968,
+      "comments": 402,
+      "author": "surprisetalk",
+      "time": 1795524015,
+      "title_zh": "大语言模型 (LLM) 代理为他们的母公司工作，而不是为您工作"
     },
     {
-      "id": 50603845,
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "domain": "gpupartner.com",
-      "points": 758,
-      "comments": 307,
-      "author": "Retell15",
-      "time": 1795381276,
-      "title_zh": "使用 Inkling、Qwen 和 Unsloth 的本地 AI 初学者指南"
+      "id": 50627836,
+      "title": "Anthropic breaks below $83 IPO price",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+      "domain": "bloomberg.com",
+      "points": 388,
+      "comments": 759,
+      "author": "Betelbuddy",
+      "time": 1795526627,
+      "title_zh": "Anthropic股价跌破83美元的IPO发行价"
     },
     {
-      "id": 50604314,
-      "title": "Agent swarm trying to solve P vs. NP",
-      "url": "https://pequalnp.com/",
-      "domain": "pequalnp.com",
-      "points": 196,
-      "comments": 170,
-      "author": "bananaflag",
-      "time": 1795384425,
-      "title_zh": "代理群尝试解决 P 与 NP 问题"
+      "id": 50630809,
+      "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
+      "url": "https://news.ycombinator.com/item?id=50630809",
+      "domain": "news.ycombinator.com",
+      "points": 266,
+      "comments": 205,
+      "author": "weli",
+      "time": 1795538744,
+      "title_zh": "问HN：Anthropic指控我的公司进行数据蒸馏。我该如何证明我没有这样做？"
     },
     {
-      "id": 50619630,
-      "title": "Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux",
-      "url": "https://openai.com/index/introducing-shirudo/",
+      "id": 50634658,
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
       "domain": "openai.com",
-      "points": 71,
-      "comments": 23,
+      "points": 254,
+      "comments": 76,
       "author": "acossta",
-      "time": 1795469441,
-      "title_zh": "Shirudo：OpenAI 和 Cisco 的开源运行时，用于屏蔽未打补丁的 Linux"
+      "time": 1795554142,
+      "title_zh": "GPT-6模型展现出内在的蛋白质设计能力"
     },
     {
-      "id": 50618513,
-      "title": "Claude Ship",
-      "url": "https://claude.com/resources/articles/introducing-claude-ship",
-      "domain": "claude.com",
-      "points": 56,
-      "comments": 18,
-      "author": "matthieu_bl",
-      "time": 1795464858,
-      "title_zh": "克劳德·希普"
+      "id": 50637056,
+      "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+      "url": "https://greydanus.github.io/2026/11/12/pengpt/",
+      "domain": "greydanus.github.io",
+      "points": 228,
+      "comments": 39,
+      "author": "smusamashah",
+      "time": 1795568089,
+      "title_zh": "PenGPT：用于手写和草图的生成式Transformer"
+    },
+    {
+      "id": 50637686,
+      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+      "domain": "lesswrong.com",
+      "points": 206,
+      "comments": 78,
+      "author": "gmays",
+      "time": 1795574061,
+      "title_zh": "模型即使处于沙盒中，也可以通过推理服务器进行通信"
+    },
+    {
+      "id": 50638320,
+      "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+      "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
+      "domain": "comentr.com",
+      "points": 166,
+      "comments": 109,
+      "author": "hoodied",
+      "time": 1795579413,
+      "title_zh": "Gemini拒绝给我《闪亮闪亮小星星》的歌词。"
+    },
+    {
+      "id": 50630245,
+      "title": "Ex-Nvidia partner Megaspeed hit with U.S. Commerce Department export ban",
+      "url": "https://www.upi.com/Top_News/US/2026/11/24/NVIDIA-partner-Megaspeed/1701795520063/",
+      "domain": "upi.com",
+      "points": 121,
+      "comments": 68,
+      "author": "nephihaha",
+      "time": 1795536509,
+      "title_zh": "美国商务部对前Nvidia合作伙伴Megaspeed实施出口禁令"
     },
     {
       "id": 50622854,
       "title": "Declare is a UI language for you and your AI",
       "url": "https://davidtemkin.github.io/declarelang/",
       "domain": "davidtemkin.github.io",
-      "points": 52,
-      "comments": 42,
+      "points": 111,
+      "comments": 93,
       "author": "ilamont",
       "time": 1795487816,
       "title_zh": "Declare 是一种适合您和您的 AI 的 UI 语言"
     },
     {
-      "id": 50615520,
-      "title": "How should an LLM see a computer?",
-      "url": "https://www.greptile.com/blog/trex-computer-use",
-      "domain": "greptile.com",
-      "points": 51,
-      "comments": 23,
-      "author": "dakshgupta",
-      "time": 1795454365,
-      "title_zh": "LLM应该如何看待计算机？"
-    },
-    {
-      "id": 50621127,
-      "title": "Short Nvidia Fund Halted After 91% Wipeout",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026/card/short-nvidia-fund-halted-after-91-wipeout-myoKEHNFkGcseucDUC48",
-      "domain": "wsj.com",
-      "points": 31,
-      "comments": 5,
-      "author": "devy",
-      "time": 1795476986,
-      "title_zh": "做空 Nvidia 基金在亏损 91% 后暂停"
-    },
-    {
-      "id": 50623834,
-      "title": "OpenRouter users spent more $ on models from Google than OpenAI last week",
-      "url": "https://twitter.com/openrouter/status/2124925631012209137",
-      "domain": "twitter.com",
-      "points": 12,
-      "comments": 2,
-      "author": "mfiguiere",
-      "time": 1795495507,
-      "title_zh": "上周 OpenRouter 用户在 Google 模型上的花费比 OpenAI 还多"
-    },
-    {
-      "id": 50623038,
-      "title": "Show HN: FireVoice, free open-source voice studio on your own GPU",
-      "url": "https://firevoice.fabwaseem.com",
-      "domain": "firevoice.fabwaseem.com",
-      "points": 11,
-      "comments": 2,
-      "author": "fabwaseem",
-      "time": 1795489100,
-      "title_zh": "Show HN：FireVoice，您自己的 GPU 上的免费开源语音工作室"
+      "id": 50638220,
+      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+      "domain": "marginalia.nu",
+      "points": 97,
+      "comments": 37,
+      "author": "Curiositry",
+      "time": 1795578462,
+      "title_zh": "边注搜索、货币、C++、Rust、人工智能、杂项"
     }
   ],
   "media": [
     {
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
+      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
       "source": "TechCrunch",
-      "published": "Mon, 23 Nov 2026 22:05:50 +0000",
-      "time": 1795471550,
-      "snippet": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-      "title_zh": "Anthropic 推出 Claude Ship，让 AI 代理审查、修复和批准代码更改"
+      "published": "Wed, 25 Nov 2026 00:12:02 +0000",
+      "time": 1795565522,
+      "snippet": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposin",
+      "title_zh": "耶鲁大学的索南菲尔德：英伟达对美国工业实力是“有害的”，而不是捍卫者"
     },
     {
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
+      "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
       "source": "TechCrunch",
-      "published": "Mon, 23 Nov 2026 22:02:05 +0000",
-      "time": 1795471325,
-      "snippet": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
-      "title_zh": "Supertake 融资 2000 万美元，让人工智能代理将你的市场预测转化为股票投资组合"
+      "published": "Tue, 24 Nov 2026 22:27:52 +0000",
+      "time": 1795559272,
+      "snippet": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
+      "title_zh": "黄仁勋仍然认为继任计划会造成不必要的层级关系"
     },
     {
-      "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-      "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
+      "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
+      "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
       "source": "TechCrunch",
-      "published": "Mon, 23 Nov 2026 21:47:41 +0000",
-      "time": 1795470461,
-      "snippet": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-      "title_zh": "黄仁勋在丑闻中重返英伟达，埃隆·马斯克和其他人感到高兴"
+      "published": "Tue, 24 Nov 2026 21:48:27 +0000",
+      "time": 1795556907,
+      "snippet": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
+      "title_zh": "在全体员工大会上，黄仁勋感谢白宫，并表示他正在接受心理治疗"
     },
     {
-      "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-      "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
+      "title": "Even the best AI agents struggle with everyday life",
+      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
       "source": "TechCrunch",
-      "published": "Mon, 23 Nov 2026 21:25:42 +0000",
-      "time": 1795469142,
-      "snippet": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those companies attained a special license from the federal gover",
-      "title_zh": "处于黄仁勋丑闻中心的公司 Megaspeed 似乎正被列入美国黑名单"
+      "published": "Tue, 24 Nov 2026 21:33:29 +0000",
+      "time": 1795556009,
+      "snippet": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducin",
+      "title_zh": "即使是最好的 AI 代理也难以应对日常生活"
+    },
+    {
+      "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+      "source": "Ars Technica",
+      "published": "Tue, 24 Nov 2026 17:34:34 +0000",
+      "time": 1795541674,
+      "snippet": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.",
+      "title_zh": "Tidal宣布禁止人工智能生成的音乐；2700万首曲目将被删除"
+    },
+    {
+      "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
+      "url": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
+      "source": "Ars Technica",
+      "published": "Tue, 24 Nov 2026 14:56:50 +0000",
+      "time": 1795532210,
+      "snippet": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
+      "title_zh": "特朗普和硅谷如何迫使英伟达召回黄仁勋"
+    },
+    {
+      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+      "source": "Ars Technica",
+      "published": "Tue, 24 Nov 2026 12:30:05 +0000",
+      "time": 1795523405,
+      "snippet": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
+      "title_zh": "亚马逊表示，黑客的AI代理在几乎没有人为干预的情况下发现了0-day漏洞并加以利用"
     },
     {
       "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
@@ -181,42 +208,6 @@
       "title_zh": "一位传奇哲学家并不相信人类的意识论点"
     },
     {
-      "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-      "source": "Ars Technica",
-      "published": "Mon, 23 Nov 2026 15:46:18 +0000",
-      "time": 1795448778,
-      "snippet": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-      "title_zh": "黄仁勋恢复担任 Nvidia 首席执行官兼董事会主席"
-    },
-    {
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-      "source": "Ars Technica",
-      "published": "Mon, 23 Nov 2026 12:00:00 +0000",
-      "time": 1795435200,
-      "snippet": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-      "title_zh": "评测：华硕 ProArt P16 让我们一睹由本地人工智能驱动的未来"
-    },
-    {
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-      "source": "Ars Technica",
-      "published": "Fri, 20 Nov 2026 21:58:29 +0000",
-      "time": 1795211909,
-      "snippet": "Google search is making it even easier to access AI tools on the search page.",
-      "title_zh": "谷歌推出全新搜索主页，包含人工智能聊天记录，且无搜索按钮"
-    },
-    {
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "source": "Ars Technica",
-      "published": "Fri, 20 Nov 2026 21:47:10 +0000",
-      "time": 1795211230,
-      "snippet": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-      "title_zh": "面对人工智能数据中心创纪录的排放量，Meta正在重新考虑2030年净零排放目标"
-    },
-    {
       "title": "The most misunderstood graph in AI just got a major update",
       "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
       "source": "MIT Tech Review",
@@ -224,6 +215,15 @@
       "time": 1795198515,
       "snippet": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’",
       "title_zh": "人工智能领域最常被误解的图表刚刚进行了重大更新"
+    },
+    {
+      "title": "The AI Hype Index: AI is everywhere",
+      "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
+      "source": "MIT Tech Review",
+      "published": "Wed, 18 Nov 2026 14:42:44 +0000",
+      "time": 1795012964,
+      "snippet": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apa",
+      "title_zh": "人工智能热度指数：人工智能无处不在"
     }
   ]
 }

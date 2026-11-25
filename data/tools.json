@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T10:08:26+00:00",
+  "generated_at": "2026-11-25T08:54:38+00:00",
   "showhn": [
     {
       "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
@@ -72,20 +72,10 @@
       "title_zh": "Show HN ：让您的编码代理脱离~ 2019 JavaScript ，进入现代网络图元"
     },
     {
-      "title": "Show HN: TitleArt – Make text like it's 1997",
-      "url": "https://titleart.dvy.io/",
-      "domain": "titleart.dvy.io",
-      "points": 411,
-      "comments": 82,
-      "author": "davidbarker",
-      "time": "2026-10-26T03:23:57Z",
-      "title_zh": "Show HN：TitleArt – 让文本看起来像 1997 年"
-    },
-    {
       "title": "Show HN: I built a game where you are an LLM's subagent",
       "url": "https://github.com/gulivan/worker755",
       "domain": "github.com",
-      "points": 358,
+      "points": 360,
       "comments": 89,
       "author": "ivantgam",
       "time": "2026-11-22T13:56:58Z",
@@ -120,6 +110,16 @@
       "author": "FabCH",
       "time": "2026-11-01T13:02:30Z",
       "title_zh": "Show HN：OmniDiff——基于Rust的开源、超快、内容感知型Git差异比较工具"
+    },
+    {
+      "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
+      "url": "https://kobi.music/research/dettato",
+      "domain": "kobi.music",
+      "points": 311,
+      "comments": 70,
+      "author": "hidude562",
+      "time": "2026-11-17T01:03:05Z",
+      "title_zh": "Show HN：我制作了一个效率提升60倍的音频转MIDI模型"
     }
   ],
   "hot": [
@@ -167,8 +167,8 @@
       "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
       "url": "https://alpo.ge/remark.pdf",
       "domain": "alpo.ge",
-      "points": 2927,
-      "comments": 2112,
+      "points": 2929,
+      "comments": 2120,
       "author": "iamronaldo",
       "time": "2026-11-20T14:16:21Z",
       "title_zh": "Levent Alpöge 声称已证明广义黎曼猜想 [pdf]"
@@ -187,8 +187,8 @@
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
-      "points": 2563,
-      "comments": 3482,
+      "points": 2817,
+      "comments": 3750,
       "author": "jaz",
       "time": "2026-11-23T14:00:18Z",
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
@@ -197,31 +197,41 @@
       "title": "Hurried Announcement: Alessandro Masullo GRH",
       "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
       "domain": "math216.wordpress.com",
-      "points": 2450,
-      "comments": 1220,
+      "points": 2453,
+      "comments": 1226,
       "author": "jasondavies",
       "time": "2026-11-20T18:33:14Z",
       "title_zh": "紧急通知：Alessandro Masullo GRH"
     },
     {
+      "title": "Ladybird is now in alpha",
+      "url": "https://ladybird.org/posts/alpha/",
+      "domain": "ladybird.org",
+      "points": 2400,
+      "comments": 602,
+      "author": "janvdberg",
+      "time": "2026-11-23T16:13:12Z",
+      "title_zh": "Ladybird 现在处于 alpha 阶段"
+    },
+    {
       "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
       "url": "https://www.cs.cmu.edu/learn/",
       "domain": "cs.cmu.edu",
-      "points": 2387,
+      "points": 2388,
       "comments": 334,
       "author": "pcompeau",
       "time": "2026-11-16T20:43:36Z",
       "title_zh": "卡内基梅隆大学正在YouTube上免费提供计算机科学课程"
     },
     {
-      "title": "Ladybird is now in alpha",
-      "url": "https://ladybird.org/posts/alpha/",
-      "domain": "ladybird.org",
-      "points": 1953,
-      "comments": 456,
-      "author": "janvdberg",
-      "time": "2026-11-23T16:13:12Z",
-      "title_zh": "Ladybird 现在处于 alpha 阶段"
+      "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+      "url": "https://twitter.com/ylecun/status/2124550037912920090",
+      "domain": "twitter.com",
+      "points": 1998,
+      "comments": 1175,
+      "author": "MrBuddyCasino",
+      "time": "2026-11-23T17:07:26Z",
+      "title_zh": "“Dario正在夸大危险性，这样开源模型就是非法的，而他就能掌控一切。”"
     },
     {
       "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
@@ -232,16 +242,6 @@
       "author": "roansh",
       "time": "2026-11-01T15:58:28Z",
       "title_zh": "显示 HN：HackerBooks – HackerTube，但适用于 HN 上提到的书籍"
-    },
-    {
-      "title": "SpaceX catches the Starship to end Flight 15",
-      "url": "https://www.spacex.com/launches/starship-flight-15",
-      "domain": "spacex.com",
-      "points": 1766,
-      "comments": 1498,
-      "author": "ls612",
-      "time": "2026-11-14T21:22:24Z",
-      "title_zh": "SpaceX 成功回收星舰，结束第 15 次飞行任务"
     }
   ]
 }
