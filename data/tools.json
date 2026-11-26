@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T08:54:38+00:00",
+  "generated_at": "2026-11-26T08:39:42+00:00",
   "showhn": [
     {
       "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
@@ -76,10 +76,20 @@
       "url": "https://github.com/gulivan/worker755",
       "domain": "github.com",
       "points": 360,
-      "comments": 89,
+      "comments": 90,
       "author": "ivantgam",
       "time": "2026-11-22T13:56:58Z",
       "title_zh": "Show HN：我制作了一个游戏，你是法学硕士的子代理人"
+    },
+    {
+      "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+      "url": "https://gpu-demo-gallery.pages.dev/",
+      "domain": "gpu-demo-gallery.pages.dev",
+      "points": 345,
+      "comments": 79,
+      "author": "arkits",
+      "time": "2026-11-25T04:31:48Z",
+      "title_zh": "Show HN：旧版Nvidia和ATI技术演示，再次在浏览器中运行"
     },
     {
       "title": "Show HN: Wikihack – HackerTube, but for Wikipedia articles mentioned on HN",
@@ -110,16 +120,6 @@
       "author": "FabCH",
       "time": "2026-11-01T13:02:30Z",
       "title_zh": "Show HN：OmniDiff——基于Rust的开源、超快、内容感知型Git差异比较工具"
-    },
-    {
-      "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
-      "url": "https://kobi.music/research/dettato",
-      "domain": "kobi.music",
-      "points": 311,
-      "comments": 70,
-      "author": "hidude562",
-      "time": "2026-11-17T01:03:05Z",
-      "title_zh": "Show HN：我制作了一个效率提升60倍的音频转MIDI模型"
     }
   ],
   "hot": [
@@ -167,8 +167,8 @@
       "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
       "url": "https://alpo.ge/remark.pdf",
       "domain": "alpo.ge",
-      "points": 2929,
-      "comments": 2120,
+      "points": 2934,
+      "comments": 2126,
       "author": "iamronaldo",
       "time": "2026-11-20T14:16:21Z",
       "title_zh": "Levent Alpöge 声称已证明广义黎曼猜想 [pdf]"
@@ -187,8 +187,8 @@
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
-      "points": 2817,
-      "comments": 3750,
+      "points": 2843,
+      "comments": 3804,
       "author": "jaz",
       "time": "2026-11-23T14:00:18Z",
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
@@ -207,8 +207,8 @@
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
       "domain": "ladybird.org",
-      "points": 2400,
-      "comments": 602,
+      "points": 2437,
+      "comments": 625,
       "author": "janvdberg",
       "time": "2026-11-23T16:13:12Z",
       "title_zh": "Ladybird 现在处于 alpha 阶段"
@@ -227,8 +227,8 @@
       "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
       "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "domain": "twitter.com",
-      "points": 1998,
-      "comments": 1175,
+      "points": 2014,
+      "comments": 1196,
       "author": "MrBuddyCasino",
       "time": "2026-11-23T17:07:26Z",
       "title_zh": "“Dario正在夸大危险性，这样开源模型就是非法的，而他就能掌控一切。”"
