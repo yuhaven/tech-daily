@@ -1,140 +1,158 @@
 {
-  "generated_at": "2026-11-26T08:39:40+00:00",
+  "generated_at": "2026-11-27T08:50:28+00:00",
   "hn": [
     {
       "id": 50611576,
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
-      "points": 2843,
-      "comments": 3804,
+      "points": 2851,
+      "comments": 3824,
       "author": "jaz",
       "time": 1795442418,
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
-    },
-    {
-      "id": 50627340,
-      "title": "LLM agents work for their parent companies, not for you",
-      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-      "domain": "michaelharley.net",
-      "points": 1013,
-      "comments": 410,
-      "author": "surprisetalk",
-      "time": 1795524015,
-      "title_zh": "大语言模型 (LLM) 代理为他们的母公司工作，而不是为您工作"
-    },
-    {
-      "id": 50637686,
-      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-      "domain": "lesswrong.com",
-      "points": 457,
-      "comments": 198,
-      "author": "gmays",
-      "time": 1795574061,
-      "title_zh": "模型即使处于沙盒中，也可以通过推理服务器进行通信"
-    },
-    {
-      "id": 50630809,
-      "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-      "url": "https://news.ycombinator.com/item?id=50630809",
-      "domain": "news.ycombinator.com",
-      "points": 450,
-      "comments": 346,
-      "author": "weli",
-      "time": 1795538744,
-      "title_zh": "问HN：Anthropic指控我的公司进行数据蒸馏。我该如何证明我没有这样做？"
-    },
-    {
-      "id": 50648050,
-      "title": "Much shorter version of GRH Lean verification from Anthropic",
-      "url": "https://github.com/lsernau/grh-lean",
-      "domain": "github.com",
-      "points": 438,
-      "comments": 222,
-      "author": "nb-t",
-      "time": 1795643290,
-      "title_zh": "Anthropic 提供的 GRH 精益验证的简短版"
-    },
-    {
-      "id": 50637056,
-      "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-      "url": "https://greydanus.github.io/2026/11/12/pengpt/",
-      "domain": "greydanus.github.io",
-      "points": 399,
-      "comments": 77,
-      "author": "smusamashah",
-      "time": 1795568089,
-      "title_zh": "PenGPT：用于手写和草图的生成式Transformer"
-    },
-    {
-      "id": 50601280,
-      "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-      "domain": "bjin.github.io",
-      "points": 361,
-      "comments": 101,
-      "author": "bjin",
-      "time": 1795365888,
-      "title_zh": "GPT-6.2 Astra 是第一个打破谷歌员工代码高尔夫纪录的模型"
-    },
-    {
-      "id": 50634658,
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-      "domain": "openai.com",
-      "points": 354,
-      "comments": 97,
-      "author": "acossta",
-      "time": 1795554142,
-      "title_zh": "GPT-6模型展现出内在的蛋白质设计能力"
     },
     {
       "id": 50647673,
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
-      "points": 353,
-      "comments": 301,
+      "points": 671,
+      "comments": 530,
       "author": "rmason",
       "time": 1795641482,
       "title_zh": "《纽约时报》警告摄影师不要更新 Photoshop 的 AI 功能"
     },
     {
-      "id": 50638503,
-      "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-      "url": "https://gpu-demo-gallery.pages.dev/",
-      "domain": "gpu-demo-gallery.pages.dev",
-      "points": 345,
-      "comments": 79,
-      "author": "arkits",
-      "time": 1795581108,
-      "title_zh": "Show HN：老款Nvidia和ATI技术演示，在浏览器中再次运行"
+      "id": 50660180,
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "domain": "janlukas.blog",
+      "points": 633,
+      "comments": 326,
+      "author": "jlelse",
+      "time": 1795729665,
+      "title_zh": "人工智能让自助托管再次变得有趣"
     },
     {
-      "id": 50638220,
-      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-      "domain": "marginalia.nu",
-      "points": 219,
-      "comments": 83,
-      "author": "Curiositry",
-      "time": 1795578462,
-      "title_zh": "边注搜索、货币、C++、Rust、人工智能、杂项"
+      "id": 50648050,
+      "title": "Much shorter version of GRH Lean verification from Anthropic",
+      "url": "https://github.com/lsernau/grh-lean",
+      "domain": "github.com",
+      "points": 555,
+      "comments": 355,
+      "author": "nb-t",
+      "time": 1795643290,
+      "title_zh": "Anthropic 提供的 GRH 精益验证的简短版"
     },
     {
       "id": 50651117,
       "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
       "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
       "domain": "twitter.com",
-      "points": 202,
-      "comments": 99,
+      "points": 484,
+      "comments": 267,
       "author": "Herrera",
       "time": 1795664218,
       "title_zh": "OpenAI 削减 GPT-6.2 使用量：Astra 达到使用上限的速度提高了 40%，Sol 提高了 25%"
+    },
+    {
+      "id": 50630809,
+      "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
+      "url": "https://news.ycombinator.com/item?id=50630809",
+      "domain": "news.ycombinator.com",
+      "points": 467,
+      "comments": 358,
+      "author": "weli",
+      "time": 1795538744,
+      "title_zh": "问HN：Anthropic指控我的公司进行数据蒸馏。我该如何证明我没有这样做？"
+    },
+    {
+      "id": 50601280,
+      "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
+      "domain": "bjin.github.io",
+      "points": 466,
+      "comments": 133,
+      "author": "bjin",
+      "time": 1795365888,
+      "title_zh": "GPT-6.2 Astra 是第一个打破谷歌员工代码高尔夫纪录的模型"
+    },
+    {
+      "id": 50637686,
+      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+      "domain": "lesswrong.com",
+      "points": 466,
+      "comments": 217,
+      "author": "gmays",
+      "time": 1795574061,
+      "title_zh": "模型即使处于沙盒中，也可以通过推理服务器进行通信"
+    },
+    {
+      "id": 50657265,
+      "title": "AMD-specific fork of llama.cpp",
+      "url": "https://devnull.land/amd-specific-llama-cpp",
+      "domain": "devnull.land",
+      "points": 345,
+      "comments": 83,
+      "author": "julianlam",
+      "time": 1795713089,
+      "title_zh": "llama.cpp 的 AMD 特有分支"
+    },
+    {
+      "id": 50652527,
+      "title": "OpenAI may be in cost control mode",
+      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+      "domain": "micjm.com",
+      "points": 329,
+      "comments": 333,
+      "author": "seizethecheese",
+      "time": 1795678392,
+      "title_zh": "OpenAI 可能处于成本控制模式"
+    },
+    {
+      "id": 50653477,
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "domain": "techstackups.com",
+      "points": 323,
+      "comments": 289,
+      "author": "ritzaco",
+      "time": 1795686263,
+      "title_zh": "Google 将让 AI 代理使用其 MCP 服务器。Gmail 版无法发送电子邮件"
+    },
+    {
+      "id": 50638220,
+      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+      "domain": "marginalia.nu",
+      "points": 224,
+      "comments": 85,
+      "author": "Curiositry",
+      "time": 1795578462,
+      "title_zh": "边注搜索、货币、C++、Rust、人工智能、杂项"
     }
   ],
   "media": [
+    {
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "source": "TechCrunch",
+      "published": "Thu, 26 Nov 2026 20:03:54 +0000",
+      "time": 1795723434,
+      "snippet": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "title_zh": "英伟达暂停向东南亚出货芯片"
+    },
+    {
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "source": "TechCrunch",
+      "published": "Thu, 26 Nov 2026 16:00:00 +0000",
+      "time": 1795708800,
+      "snippet": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "title_zh": "《侠盗猎车手6》证明了效率为何不是一种美德"
+    },
     {
       "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
       "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
@@ -152,24 +170,6 @@
       "time": 1795637007,
       "snippet": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
       "title_zh": "OpenAI表示，随着ChatGPT将聊天和工作功能合并，重度用户可能更快达到使用上限。"
-    },
-    {
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "source": "TechCrunch",
-      "published": "Wed, 25 Nov 2026 19:54:57 +0000",
-      "time": 1795636497,
-      "snippet": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "title_zh": "黄仁勋违反了英伟达的行为准则，他的员工可能不会忘记这一点"
-    },
-    {
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "source": "TechCrunch",
-      "published": "Wed, 25 Nov 2026 19:44:24 +0000",
-      "time": 1795635864,
-      "snippet": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own rese",
-      "title_zh": "Anthropic的Dario Amodei称，将人类控制权拱手让给人工智能的指控“荒谬至极”"
     },
     {
       "title": "Etsy clarifies AI terms after seller backlash",
@@ -199,15 +199,6 @@
       "title_zh": "人工智能正在给美国的公开记录系统带来压力"
     },
     {
-      "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-      "source": "Ars Technica",
-      "published": "Tue, 24 Nov 2026 17:34:34 +0000",
-      "time": 1795541674,
-      "snippet": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.",
-      "title_zh": "Tidal宣布禁止人工智能生成的音乐；2700万首曲目将被删除"
-    },
-    {
       "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
       "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
       "source": "MIT Tech Review",
@@ -224,6 +215,15 @@
       "time": 1795198515,
       "snippet": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’",
       "title_zh": "人工智能领域最常被误解的图表刚刚进行了重大更新"
+    },
+    {
+      "title": "The AI Hype Index: AI is everywhere",
+      "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
+      "source": "MIT Tech Review",
+      "published": "Wed, 18 Nov 2026 14:42:44 +0000",
+      "time": 1795012964,
+      "snippet": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apa",
+      "title_zh": "人工智能热度指数：人工智能无处不在"
     }
   ]
 }

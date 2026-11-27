@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T08:39:42+00:00",
+  "generated_at": "2026-11-27T08:50:31+00:00",
   "showhn": [
     {
       "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
@@ -75,7 +75,7 @@
       "title": "Show HN: I built a game where you are an LLM's subagent",
       "url": "https://github.com/gulivan/worker755",
       "domain": "github.com",
-      "points": 360,
+      "points": 362,
       "comments": 90,
       "author": "ivantgam",
       "time": "2026-11-22T13:56:58Z",
@@ -85,8 +85,8 @@
       "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
       "url": "https://gpu-demo-gallery.pages.dev/",
       "domain": "gpu-demo-gallery.pages.dev",
-      "points": 345,
-      "comments": 79,
+      "points": 355,
+      "comments": 80,
       "author": "arkits",
       "time": "2026-11-25T04:31:48Z",
       "title_zh": "Show HN：旧版Nvidia和ATI技术演示，再次在浏览器中运行"
@@ -167,8 +167,8 @@
       "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
       "url": "https://alpo.ge/remark.pdf",
       "domain": "alpo.ge",
-      "points": 2934,
-      "comments": 2126,
+      "points": 2935,
+      "comments": 2127,
       "author": "iamronaldo",
       "time": "2026-11-20T14:16:21Z",
       "title_zh": "Levent Alpöge 声称已证明广义黎曼猜想 [pdf]"
@@ -187,8 +187,8 @@
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
-      "points": 2843,
-      "comments": 3804,
+      "points": 2851,
+      "comments": 3824,
       "author": "jaz",
       "time": "2026-11-23T14:00:18Z",
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
@@ -197,7 +197,7 @@
       "title": "Hurried Announcement: Alessandro Masullo GRH",
       "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
       "domain": "math216.wordpress.com",
-      "points": 2453,
+      "points": 2454,
       "comments": 1226,
       "author": "jasondavies",
       "time": "2026-11-20T18:33:14Z",
@@ -207,8 +207,8 @@
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
       "domain": "ladybird.org",
-      "points": 2437,
-      "comments": 625,
+      "points": 2454,
+      "comments": 633,
       "author": "janvdberg",
       "time": "2026-11-23T16:13:12Z",
       "title_zh": "Ladybird 现在处于 alpha 阶段"
@@ -217,7 +217,7 @@
       "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
       "url": "https://www.cs.cmu.edu/learn/",
       "domain": "cs.cmu.edu",
-      "points": 2388,
+      "points": 2389,
       "comments": 334,
       "author": "pcompeau",
       "time": "2026-11-16T20:43:36Z",
@@ -227,21 +227,21 @@
       "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
       "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "domain": "twitter.com",
-      "points": 2014,
-      "comments": 1196,
+      "points": 2022,
+      "comments": 1204,
       "author": "MrBuddyCasino",
       "time": "2026-11-23T17:07:26Z",
       "title_zh": "“Dario正在夸大危险性，这样开源模型就是非法的，而他就能掌控一切。”"
     },
     {
-      "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
-      "url": "https://hackerbooks.org",
-      "domain": "hackerbooks.org",
-      "points": 1870,
-      "comments": 308,
-      "author": "roansh",
-      "time": "2026-11-01T15:58:28Z",
-      "title_zh": "显示 HN：HackerBooks – HackerTube，但适用于 HN 上提到的书籍"
+      "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+      "url": "https://scottaaronson.blog/?p=10379",
+      "domain": "scottaaronson.blog",
+      "points": 2015,
+      "comments": 1848,
+      "author": "Kotlopou",
+      "time": "2026-11-25T19:11:27Z",
+      "title_zh": "我靠我靠我靠我靠：当前事态的严重性"
     }
   ]
 }
