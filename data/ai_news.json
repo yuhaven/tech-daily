@@ -1,140 +1,167 @@
 {
-  "generated_at": "2026-11-28T08:09:34+00:00",
+  "generated_at": "2026-11-29T07:45:07+00:00",
   "hn": [
-    {
-      "id": 50611576,
-      "title": "Nvidia Reinstates Jensen Huang as CEO",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-      "domain": "cnbc.com",
-      "points": 2859,
-      "comments": 3831,
-      "author": "jaz",
-      "time": 1795442418,
-      "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
-    },
     {
       "id": 50660180,
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
-      "points": 1115,
-      "comments": 516,
+      "points": 1151,
+      "comments": 541,
       "author": "jlelse",
       "time": 1795729665,
       "title_zh": "人工智能让自助托管再次变得有趣"
     },
     {
-      "id": 50663595,
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "domain": "construct22.com",
-      "points": 701,
-      "comments": 289,
-      "author": "utiiiD",
-      "time": 1795761874,
-      "title_zh": null
-    },
-    {
-      "id": 50647673,
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "domain": "theverge.com",
-      "points": 682,
-      "comments": 545,
-      "author": "rmason",
-      "time": 1795641482,
-      "title_zh": "《纽约时报》警告摄影师不要更新 Photoshop 的 AI 功能"
+      "id": 50676390,
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "domain": "xinyadu.github.io",
+      "points": 961,
+      "comments": 375,
+      "author": "abedelez",
+      "time": 1795862260,
+      "title_zh": "任务框架是否会改变 Claude Code 的工作方式？一项初步研究"
     },
     {
       "id": 50664325,
       "title": "Claude sabotaging ML research tasks?",
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
       "domain": "twitter.com",
-      "points": 679,
-      "comments": 307,
+      "points": 797,
+      "comments": 338,
       "author": "baobabKoodaa",
       "time": 1795768088,
-      "title_zh": null
+      "title_zh": "Claude 在破坏机器学习研究任务？"
     },
     {
-      "id": 50648050,
-      "title": "Much shorter version of GRH Lean verification from Anthropic",
-      "url": "https://github.com/lsernau/grh-lean",
-      "domain": "github.com",
-      "points": 564,
-      "comments": 364,
-      "author": "nb-t",
-      "time": 1795643290,
-      "title_zh": "Anthropic 提供的 GRH 精益验证的简短版"
-    },
-    {
-      "id": 50630809,
-      "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-      "url": "https://news.ycombinator.com/item?id=50630809",
-      "domain": "news.ycombinator.com",
-      "points": 476,
-      "comments": 362,
-      "author": "weli",
-      "time": 1795538744,
-      "title_zh": "问HN：Anthropic指控我的公司进行数据蒸馏。我该如何证明我没有这样做？"
-    },
-    {
-      "id": 50657265,
-      "title": "AMD-specific fork of llama.cpp",
-      "url": "https://devnull.land/amd-specific-llama-cpp",
-      "domain": "devnull.land",
-      "points": 442,
-      "comments": 108,
-      "author": "julianlam",
-      "time": 1795713089,
-      "title_zh": "llama.cpp 的 AMD 特有分支"
+      "id": 50663595,
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "domain": "construct22.com",
+      "points": 734,
+      "comments": 294,
+      "author": "utiiiD",
+      "time": 1795761874,
+      "title_zh": "您的AI会在您背后议论您的群聊"
     },
     {
       "id": 50643158,
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
       "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
       "domain": "generativehistory.substack.com",
-      "points": 423,
-      "comments": 265,
+      "points": 538,
+      "comments": 340,
       "author": "dr_red_dog",
       "time": 1795619813,
-      "title_zh": null
+      "title_zh": "GPT 6.2 Astra 破解历史谜团"
     },
     {
-      "id": 50653477,
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "domain": "techstackups.com",
-      "points": 420,
-      "comments": 333,
-      "author": "ritzaco",
-      "time": 1795686263,
-      "title_zh": "Google 将让 AI 代理使用其 MCP 服务器。Gmail 版无法发送电子邮件"
+      "id": 50676752,
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "domain": "malspark.com",
+      "points": 302,
+      "comments": 93,
+      "author": "homarp",
+      "time": 1795867024,
+      "title_zh": "Hugging Face 上的 GGUF LLM 模型含有隐藏恶意软件，受害者已达 2400 人"
     },
     {
       "id": 50662933,
       "title": "\"What's Claude's fursona?\" and other questions",
       "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
       "domain": "herecomesthemoon.net",
-      "points": 198,
-      "comments": 186,
+      "points": 213,
+      "comments": 213,
       "author": "Mond_",
       "time": 1795755378,
-      "title_zh": null
+      "title_zh": "“克劳德的兽设是什么？”以及其他问题"
     },
     {
-      "id": 50673521,
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "domain": "drmahfouz.substack.com",
-      "points": 162,
-      "comments": 119,
-      "author": "Tiwariparth6165",
-      "time": 1795829576,
-      "title_zh": null
+      "id": 50677861,
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "domain": "github.com",
+      "points": 123,
+      "comments": 89,
+      "author": "RiccardoSottini",
+      "time": 1795874979,
+      "title_zh": "为什么止步于Emacs？您或人工智能在原生应用程序运行时使用Clojure对其进行重编程"
+    },
+    {
+      "id": 50681474,
+      "title": "Language Modeling Is Compression [pdf]",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "domain": "proceedings.iclr.cc",
+      "points": 100,
+      "comments": 18,
+      "author": "gmays",
+      "time": 1795896192,
+      "title_zh": "语言建模就是压缩 [pdf]"
+    },
+    {
+      "id": 50671275,
+      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "url": "https://github.com/skeeto/prospero",
+      "domain": "github.com",
+      "points": 86,
+      "comments": 37,
+      "author": "ingve",
+      "time": 1795810994,
+      "title_zh": "Prospero：使用 ImGui 的原生 AI 编码工具，无臃肿代码"
+    },
+    {
+      "id": 50671651,
+      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "url": "https://sessiongraph.ai/",
+      "domain": "sessiongraph.ai",
+      "points": 79,
+      "comments": 34,
+      "author": "arvindell",
+      "time": 1795813654,
+      "title_zh": "SessionGraph：在一个交互式图表中可视化您的所有编码代理会话"
+    },
+    {
+      "id": 50681538,
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "domain": "chosun.com",
+      "points": 66,
+      "comments": 15,
+      "author": "haunter",
+      "time": 1795896636,
+      "title_zh": "Character.ai 破产拍卖 2100 万用户的私人对话"
     }
   ],
   "media": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "time": 1795898700,
+      "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "title_zh": "Anthropic否认Claude被“训练来破坏工作”"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "published": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "time": 1795888007,
+      "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "title_zh": "OpenAI的新反诉指控苹果“非法向供应商施压”"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "time": 1795874400,
+      "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "title_zh": "Sakana AI的首席执行官表示，其自主研发的模型不仅仅关乎日本的国家安全"
+    },
     {
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -143,33 +170,6 @@
       "time": 1795723434,
       "snippet": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
       "title_zh": "英伟达暂停向东南亚出货芯片"
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch",
-      "published": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "time": 1795708800,
-      "snippet": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "title_zh": "《侠盗猎车手6》证明了效率为何不是一种美德"
-    },
-    {
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "source": "TechCrunch",
-      "published": "Wed, 25 Nov 2026 22:44:32 +0000",
-      "time": 1795646672,
-      "snippet": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "title_zh": "标普考虑因治理和“关键人物”风险而下调英伟达的信用评级"
-    },
-    {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch",
-      "published": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "time": 1795637007,
-      "snippet": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "title_zh": "OpenAI表示，随着ChatGPT将聊天和工作功能合并，重度用户可能更快达到使用上限。"
     },
     {
       "title": "Etsy clarifies AI terms after seller backlash",

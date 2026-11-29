@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:09:37+00:00",
+  "generated_at": "2026-11-29T07:45:15+00:00",
   "showhn": [
     {
       "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
@@ -72,14 +72,24 @@
       "title_zh": "Show HN ：让您的编码代理脱离~ 2019 JavaScript ，进入现代网络图元"
     },
     {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "domain": "tinysfo.com",
+      "points": 442,
+      "comments": 127,
+      "author": "eiiot",
+      "time": "2026-11-28T20:19:37Z",
+      "title_zh": "Show HN：我制作了一个旧金山国际机场的微型实时模型"
+    },
+    {
       "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
       "url": "https://bouncemarket.minhanhday.com/",
       "domain": "bouncemarket.minhanhday.com",
-      "points": 367,
-      "comments": 124,
+      "points": 423,
+      "comments": 146,
       "author": "mday404",
       "time": "2026-11-27T15:01:50Z",
-      "title_zh": null
+      "title_zh": "Show HN：bouncemarket——一款关于弹跳球的实时预测市场游戏"
     },
     {
       "title": "Show HN: I built a game where you are an LLM's subagent",
@@ -95,7 +105,7 @@
       "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
       "url": "https://gpu-demo-gallery.pages.dev/",
       "domain": "gpu-demo-gallery.pages.dev",
-      "points": 356,
+      "points": 358,
       "comments": 80,
       "author": "arkits",
       "time": "2026-11-25T04:31:48Z",
@@ -110,16 +120,6 @@
       "author": "aizk",
       "time": "2026-11-02T05:06:30Z",
       "title_zh": "显示 HN：Wikihack – HackerTube，但适用于 HN 上提到的维基百科文章"
-    },
-    {
-      "title": "Show HN: Warsaw in voxels – An interactive 3D map of the city centre",
-      "url": "https://p.migdal.pl/warsaw-vibe-voxel/",
-      "domain": "p.migdal.pl",
-      "points": 328,
-      "comments": 55,
-      "author": "stared",
-      "time": "2026-11-02T16:25:26Z",
-      "title_zh": "Show HN：华沙体素图——市中心的互动式3D地图"
     }
   ],
   "hot": [
@@ -132,16 +132,6 @@
       "author": "lldb",
       "time": "2026-11-12T13:52:29Z",
       "title_zh": "黄仁勋辞职"
-    },
-    {
-      "title": "Patrick Stewart has died",
-      "url": "https://www.nytimes.com/2026/10/29/arts/television/patrick-stewart-dead.html",
-      "domain": "nytimes.com",
-      "points": 3314,
-      "comments": 769,
-      "author": "j4mie",
-      "time": "2026-10-29T19:41:39Z",
-      "title_zh": "帕特里克·斯图尔特去世"
     },
     {
       "title": "sshole",
@@ -168,7 +158,7 @@
       "url": "https://alpo.ge/remark.pdf",
       "domain": "alpo.ge",
       "points": 2935,
-      "comments": 2129,
+      "comments": 2131,
       "author": "iamronaldo",
       "time": "2026-11-20T14:16:21Z",
       "title_zh": "Levent Alpöge 声称已证明广义黎曼猜想 [pdf]"
@@ -187,8 +177,8 @@
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
-      "points": 2859,
-      "comments": 3831,
+      "points": 2863,
+      "comments": 3833,
       "author": "jaz",
       "time": "2026-11-23T14:00:18Z",
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
@@ -197,8 +187,8 @@
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
       "domain": "ladybird.org",
-      "points": 2468,
-      "comments": 743,
+      "points": 2474,
+      "comments": 747,
       "author": "janvdberg",
       "time": "2026-11-23T16:13:12Z",
       "title_zh": "Ladybird 现在处于 alpha 阶段"
@@ -208,7 +198,7 @@
       "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
       "domain": "math216.wordpress.com",
       "points": 2454,
-      "comments": 1226,
+      "comments": 1227,
       "author": "jasondavies",
       "time": "2026-11-20T18:33:14Z",
       "title_zh": "紧急通知：Alessandro Masullo GRH"
@@ -217,7 +207,7 @@
       "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
       "url": "https://www.cs.cmu.edu/learn/",
       "domain": "cs.cmu.edu",
-      "points": 2389,
+      "points": 2390,
       "comments": 334,
       "author": "pcompeau",
       "time": "2026-11-16T20:43:36Z",
@@ -227,8 +217,8 @@
       "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
       "url": "https://scottaaronson.blog/?p=10379",
       "domain": "scottaaronson.blog",
-      "points": 2036,
-      "comments": 1886,
+      "points": 2048,
+      "comments": 1893,
       "author": "Kotlopou",
       "time": "2026-11-25T19:11:27Z",
       "title_zh": "我靠我靠我靠我靠：当前事态的严重性"
@@ -237,11 +227,21 @@
       "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
       "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "domain": "twitter.com",
-      "points": 2025,
-      "comments": 1208,
+      "points": 2026,
+      "comments": 1209,
       "author": "MrBuddyCasino",
       "time": "2026-11-23T17:07:26Z",
       "title_zh": "“Dario正在夸大危险性，这样开源模型就是非法的，而他就能掌控一切。”"
+    },
+    {
+      "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
+      "url": "https://hackerbooks.org",
+      "domain": "hackerbooks.org",
+      "points": 1870,
+      "comments": 308,
+      "author": "roansh",
+      "time": "2026-11-01T15:58:28Z",
+      "title_zh": "显示 HN：HackerBooks – HackerTube，但适用于 HN 上提到的书籍"
     }
   ]
 }
