@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-11-30T08:45:44+00:00",
+  "generated_at": "2026-12-01T16:18:51+00:00",
   "showhn": [
-    {
-      "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
-      "url": "https://hackerbooks.org",
-      "domain": "hackerbooks.org",
-      "points": 1870,
-      "comments": 308,
-      "author": "roansh",
-      "time": "2026-11-01T15:58:28Z",
-      "title_zh": "显示 HN：HackerBooks – HackerTube，但适用于 HN 上提到的书籍"
-    },
     {
       "title": "Show HN: Subvocal – Talk to your computer without making noise",
       "url": "https://news.ycombinator.com/item?id=50340088",
@@ -35,8 +25,8 @@
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
       "domain": "tinysfo.com",
-      "points": 597,
-      "comments": 180,
+      "points": 620,
+      "comments": 185,
       "author": "eiiot",
       "time": "2026-11-28T20:19:37Z",
       "title_zh": "Show HN：我制作了一个旧金山国际机场的微型实时模型"
@@ -85,8 +75,8 @@
       "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
       "url": "https://bouncemarket.minhanhday.com/",
       "domain": "bouncemarket.minhanhday.com",
-      "points": 427,
-      "comments": 147,
+      "points": 430,
+      "comments": 149,
       "author": "mday404",
       "time": "2026-11-27T15:01:50Z",
       "title_zh": "Show HN：bouncemarket——一款关于弹跳球的实时预测市场游戏"
@@ -120,6 +110,16 @@
       "author": "aizk",
       "time": "2026-11-02T05:06:30Z",
       "title_zh": "显示 HN：Wikihack – HackerTube，但适用于 HN 上提到的维基百科文章"
+    },
+    {
+      "title": "Show HN: Warsaw in voxels – An interactive 3D map of the city centre",
+      "url": "https://p.migdal.pl/warsaw-vibe-voxel/",
+      "domain": "p.migdal.pl",
+      "points": 328,
+      "comments": 55,
+      "author": "stared",
+      "time": "2026-11-02T16:25:26Z",
+      "title_zh": "显示 HN：以体素形式显示华沙 – 市中心的交互式 3D 地图"
     }
   ],
   "hot": [
@@ -158,27 +158,17 @@
       "url": "https://alpo.ge/remark.pdf",
       "domain": "alpo.ge",
       "points": 2935,
-      "comments": 2132,
+      "comments": 2133,
       "author": "iamronaldo",
       "time": "2026-11-20T14:16:21Z",
       "title_zh": "Levent Alpöge 声称已证明广义黎曼猜想 [pdf]"
     },
     {
-      "title": "HackerTube: YouTube built from videos recommended by HN",
-      "url": "https://karpathy.bearblog.dev/hacker-tube/",
-      "domain": "karpathy.bearblog.dev",
-      "points": 2895,
-      "comments": 646,
-      "author": "karpathy",
-      "time": "2026-10-31T19:56:53Z",
-      "title_zh": "HackerTube：根据 HN 推荐的视频构建的 YouTube"
-    },
-    {
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
-      "points": 2867,
-      "comments": 3836,
+      "points": 2869,
+      "comments": 3837,
       "author": "jaz",
       "time": "2026-11-23T14:00:18Z",
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
@@ -187,8 +177,8 @@
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
       "domain": "ladybird.org",
-      "points": 2478,
-      "comments": 749,
+      "points": 2483,
+      "comments": 748,
       "author": "janvdberg",
       "time": "2026-11-23T16:13:12Z",
       "title_zh": "Ladybird 现在处于 alpha 阶段"
@@ -217,8 +207,8 @@
       "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
       "url": "https://scottaaronson.blog/?p=10379",
       "domain": "scottaaronson.blog",
-      "points": 2050,
-      "comments": 1895,
+      "points": 2054,
+      "comments": 1898,
       "author": "Kotlopou",
       "time": "2026-11-25T19:11:27Z",
       "title_zh": "我靠我靠我靠我靠：当前事态的严重性"
@@ -227,21 +217,31 @@
       "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
       "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "domain": "twitter.com",
-      "points": 2027,
+      "points": 2029,
       "comments": 1209,
       "author": "MrBuddyCasino",
       "time": "2026-11-23T17:07:26Z",
       "title_zh": "“Dario正在夸大危险性，这样开源模型就是非法的，而他就能掌控一切。”"
     },
     {
-      "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
-      "url": "https://hackerbooks.org",
-      "domain": "hackerbooks.org",
-      "points": 1870,
-      "comments": 308,
-      "author": "roansh",
-      "time": "2026-11-01T15:58:28Z",
-      "title_zh": "显示 HN：HackerBooks – HackerTube，但适用于 HN 上提到的书籍"
+      "title": "SpaceX catches the Starship to end Flight 15",
+      "url": "https://www.spacex.com/launches/starship-flight-15",
+      "domain": "spacex.com",
+      "points": 1767,
+      "comments": 1500,
+      "author": "ls612",
+      "time": "2026-11-14T21:22:24Z",
+      "title_zh": "SpaceX 追上 Starship 结束 15 号航班"
+    },
+    {
+      "title": "1Password Security Incident",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "domain": "1password.com",
+      "points": 1723,
+      "comments": 736,
+      "author": "lxhrstn",
+      "time": "2026-11-25T17:18:26Z",
+      "title_zh": "1密码安全事件"
     }
   ]
 }
