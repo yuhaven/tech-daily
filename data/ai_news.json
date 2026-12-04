@@ -1,157 +1,202 @@
 {
-  "generated_at": "2026-12-02T21:45:38+00:00",
+  "generated_at": "2026-12-04T01:15:58+00:00",
   "hn": [
     {
-      "id": 50716345,
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "domain": "weli.dev",
-      "points": 496,
-      "comments": 363,
-      "author": "weli",
-      "time": 1796139710,
-      "title_zh": "Anthropic 让我们在一年中最繁忙的一周暂停"
-    },
-    {
-      "id": 50729515,
-      "title": "Objections to \"AI\"",
-      "url": "https://eugenrochko.com/robots",
-      "domain": "eugenrochko.com",
-      "points": 454,
-      "comments": 662,
-      "author": "speckx",
-      "time": 1796222079,
-      "title_zh": "对“AI”的反对"
-    },
-    {
-      "id": 50717029,
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "domain": "requesty.ai",
-      "points": 454,
-      "comments": 201,
-      "author": "danvdb",
-      "time": 1796142479,
-      "title_zh": "Claude 5 分钟提示缓存与 GPT 30 分钟缓存：暂停的成本"
-    },
-    {
-      "id": 50724017,
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "domain": "simonwillison.net",
-      "points": 441,
-      "comments": 196,
-      "author": "gmays",
-      "time": 1796176571,
-      "title_zh": "代码驱动的 AI 插图比图像模型中的图像更有用"
-    },
-    {
-      "id": 50727922,
-      "title": "The Bitter Lesson Ate Your AI Factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "domain": "zmievsa.org",
-      "points": 327,
-      "comments": 261,
-      "author": "adtovkat",
-      "time": 1796212333,
-      "title_zh": "惨痛的教训吞噬了你的人工智能工厂"
-    },
-    {
-      "id": 50713966,
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "domain": "lkml.iu.edu",
-      "points": 231,
-      "comments": 191,
-      "author": "gpi",
-      "time": 1796127180,
-      "title_zh": "Squashfs：修复大量 AI 问题和 AI 风格问题"
-    },
-    {
-      "id": 50713581,
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "domain": "draftmux.raine.dev",
-      "points": 225,
-      "comments": 100,
-      "author": "rane",
-      "time": 1796124590,
-      "title_zh": "Show HN：用于润色编码代理编写的文本的 GUI"
-    },
-    {
-      "id": 50730556,
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "domain": "nextplatform.com",
-      "points": 193,
-      "comments": 556,
-      "author": "jonbaer",
-      "time": 1796226111,
-      "title_zh": "Nvidia 与 SpaceX 合作将数据中心发射到太空"
-    },
-    {
-      "id": 50729675,
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "domain": "gamemaker.io",
-      "points": 181,
-      "comments": 176,
-      "author": "ivorius",
-      "time": 1796222885,
-      "title_zh": "GameMaker采用Godot的AI策略，希望建立一致性"
+      "id": 50736464,
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "domain": "lists.zx2c4.com",
+      "points": 984,
+      "comments": 224,
+      "author": "cpach",
+      "time": 1796246760,
+      "title_zh": "后量子 WireGuard、WireGuard v2、持续的人工智能发现等等"
     },
     {
       "id": 50735572,
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "domain": "dwarkesh.com",
-      "points": 170,
-      "comments": 55,
+      "points": 852,
+      "comments": 554,
       "author": "jekude",
       "time": 1796243334,
       "title_zh": "Anthropic 和 OpenAI 应该公开他们的秘密内部模型"
     },
     {
-      "id": 50721160,
-      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-      "domain": "caveman.so",
-      "points": 155,
-      "comments": 20,
-      "author": "cobychapple",
-      "time": 1796160001,
-      "title_zh": "Caveling-2-Mini（经过训练/微调的 Inkling-2-Mini）"
+      "id": 50730556,
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "domain": "nextplatform.com",
+      "points": 556,
+      "comments": 1640,
+      "author": "jonbaer",
+      "time": 1796226111,
+      "title_zh": "Nvidia与SpaceX合作，将数据中心送入太空"
     },
     {
-      "id": 50730923,
-      "title": "AI 'prepping' for the medium term",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "domain": "anil.recoil.org",
-      "points": 140,
-      "comments": 168,
-      "author": "nerdypepper",
-      "time": 1796227473,
-      "title_zh": "人工智能为中期“做准备”"
+      "id": 50742477,
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
+      "domain": "ai-killchain.airwars.org",
+      "points": 533,
+      "comments": 412,
+      "author": "tastyface",
+      "time": 1796285918,
+      "title_zh": "对人工智能驱动的攻击的虚构和简化描述"
+    },
+    {
+      "id": 50727922,
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "domain": "zmievsa.org",
+      "points": 418,
+      "comments": 297,
+      "author": "adtovkat",
+      "time": 1796212333,
+      "title_zh": "惨痛教训吞噬了您的AI工厂"
+    },
+    {
+      "id": 50747624,
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "domain": "github.com",
+      "points": 400,
+      "comments": 144,
+      "author": "cmrdporcupine",
+      "time": 1796313154,
+      "title_zh": "MiniMax-M4，一种开放权重、原生多模态的专家混合模型"
+    },
+    {
+      "id": 50740535,
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "domain": "ut-infraai.github.io",
+      "points": 283,
+      "comments": 83,
+      "author": "ronyw7",
+      "time": 1796270154,
+      "title_zh": "代理线束需要其eBPF"
+    },
+    {
+      "id": 50729675,
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "domain": "gamemaker.io",
+      "points": 238,
+      "comments": 269,
+      "author": "ivorius",
+      "time": 1796222885,
+      "title_zh": "GameMaker采用Godot的AI策略，希望建立一致性"
+    },
+    {
+      "id": 50752383,
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "domain": "eastsidewatch.com",
+      "points": 218,
+      "comments": 203,
+      "author": "outcome",
+      "time": 1796331527,
+      "title_zh": "华盛顿州雷蒙德市警方秘密实施人工智能大规模监控"
+    },
+    {
+      "id": 50733215,
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "domain": "cottageindustry.ai",
+      "points": 189,
+      "comments": 169,
+      "author": "kevinmannix",
+      "time": 1796235752,
+      "title_zh": "人工智能的采用是一个组织设计问题"
+    },
+    {
+      "id": 50730306,
+      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+      "url": "https://pryzmera.com/",
+      "domain": "pryzmera.com",
+      "points": 161,
+      "comments": 69,
+      "author": "RedMindZ",
+      "time": 1796225235,
+      "title_zh": "Show HN：Pryzmera – 完全在GPU上渲染的快速PDF阅读器"
+    },
+    {
+      "id": 50736151,
+      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "domain": "thedrive.com",
+      "points": 158,
+      "comments": 98,
+      "author": "thehoff",
+      "time": 1796245464,
+      "title_zh": "男子将他的1994款吉普切诺基与ChatGPT连接起来"
     }
   ],
   "media": [
     {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
-      "published": "Wed, 02 Dec 2026 20:46:53 +0000",
-      "time": 1796244413,
-      "snippet": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "title_zh": "伯尼·桑德斯宣布人工智能进入“国家紧急状态”，并呼吁国会“防止人类灾难”"
+      "published": "Fri, 04 Dec 2026 00:35:52 +0000",
+      "time": 1796344552,
+      "snippet": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Mega",
+      "title_zh": "英伟达首席执行官黄仁勋的信誉在参议院受到打击"
     },
     {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
       "source": "TechCrunch",
-      "published": "Wed, 02 Dec 2026 19:29:16 +0000",
-      "time": 1796239756,
-      "snippet": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "title_zh": "一名试图窃取代币的自主人工智能黑客陷入困惑"
+      "published": "Fri, 04 Dec 2026 00:14:12 +0000",
+      "time": 1796343252,
+      "snippet": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "title_zh": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+      "time": 1796336558,
+      "snippet": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "title_zh": "Vibe-coding初创公司希望通过广告实现增长，但垃圾邮件风险迫在眉睫"
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica",
+      "published": "Thu, 03 Dec 2026 21:38:30 +0000",
+      "time": 1796333910,
+      "snippet": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "title_zh": "在人工智能玩具向儿童传授刀具和性知识后，亚马逊收紧了安全规则"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch",
+      "published": "Thu, 03 Dec 2026 19:59:55 +0000",
+      "time": 1796327995,
+      "snippet": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "title_zh": "人工智能领域最重要的指标尚未变红"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Tech Review",
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "time": 1796306400,
+      "snippet": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to de",
+      "title_zh": "大规模重新思考人工智能治理"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Tech Review",
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "time": 1796306400,
+      "snippet": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80",
+      "title_zh": "为两种相辅相成的人工智能工作模式而构建"
     },
     {
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
@@ -161,33 +206,6 @@
       "time": 1796239296,
       "snippet": "Google's voice models are finally getting the Gemini 4 treatment.",
       "title_zh": "谷歌推出 Gemini 4 Live 和 Gemini 4 Live Translate，速度大幅提升"
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch",
-      "published": "Wed, 02 Dec 2026 17:02:00 +0000",
-      "time": 1796230920,
-      "snippet": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "title_zh": "Sonar 首席执行官塔里克·肖卡特 (Tariq Shaukat) 表示，人工智能软件工厂仍然需要人类帮助"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch",
-      "published": "Wed, 02 Dec 2026 16:55:23 +0000",
-      "time": 1796230523,
-      "snippet": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "title_zh": "英伟达首席执行官黄仁勋听证会一句话：哎呀"
-    },
-    {
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "source": "Ars Technica",
-      "published": "Tue, 01 Dec 2026 19:17:08 +0000",
-      "time": 1796152628,
-      "snippet": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "title_zh": "忘记夸张吧。这就是 Anthropic 加密论文的真正含义。"
     },
     {
       "title": "Building the next cognitive network",
@@ -206,24 +224,6 @@
       "time": 1796130000,
       "snippet": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes prod",
       "title_zh": "通过人工智能检测和响应保护企业安全"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Tech Review",
-      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
-      "time": 1796126400,
-      "snippet": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. No",
-      "title_zh": "通过人工智能现代化提高企业网络的风险"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Tech Review",
-      "published": "Tue, 01 Dec 2026 10:25:16 +0000",
-      "time": 1796120716,
-      "snippet": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
-      "title_zh": "实际上，Anthropic 的密码学突破性突破还不错"
     }
   ]
 }

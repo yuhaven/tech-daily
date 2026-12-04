@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:45:48+00:00",
+  "generated_at": "2026-12-04T01:16:03+00:00",
   "showhn": [
     {
       "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
@@ -15,8 +15,8 @@
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
       "domain": "tinysfo.com",
-      "points": 628,
-      "comments": 186,
+      "points": 634,
+      "comments": 187,
       "author": "eiiot",
       "time": "2026-11-28T20:19:37Z",
       "title_zh": "Show HN：我制作了一个旧金山国际机场的微型实时模型"
@@ -30,26 +30,6 @@
       "author": "a585gupt",
       "time": "2026-11-09T17:51:31Z",
       "title_zh": "显示HN ：本周经过任何地方的每颗卫星及其照片"
-    },
-    {
-      "title": "Show HN: HackerTV – HN's most-recommended Youtube videos as 24/7 TV channels",
-      "url": "https://hackertv.org",
-      "domain": "hackertv.org",
-      "points": 491,
-      "comments": 84,
-      "author": "dsalzman",
-      "time": "2026-11-03T01:18:09Z",
-      "title_zh": "显示 HN：HackerTV – HN 最受推荐的 Youtube 视频作为 24/7 电视频道"
-    },
-    {
-      "title": "Show HN: Hacker Times, a New York Times-inspired version of Hacker News",
-      "url": "https://hackertimes.ca/",
-      "domain": "hackertimes.ca",
-      "points": 477,
-      "comments": 149,
-      "author": "polpenn",
-      "time": "2026-11-03T01:53:34Z",
-      "title_zh": "Show HN：黑客时报，受《纽约时报》启发的黑客新闻版本"
     },
     {
       "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
@@ -120,6 +100,26 @@
       "author": "brownrout",
       "time": "2026-11-11T15:33:06Z",
       "title_zh": "Show HN：酸奶——格兰诺拉麦片的免费、私有、开源替代品"
+    },
+    {
+      "title": "Show HN: Coldframe, a honeypot that poses as a supermarket fridge controller",
+      "url": "https://github.com/hedgerow-dev/coldframe",
+      "domain": "github.com",
+      "points": 291,
+      "comments": 70,
+      "author": "hedgerow-dev",
+      "time": "2026-11-07T17:27:30Z",
+      "title_zh": "Show HN：Coldframe，一款伪装成超市冰箱控制器的蜜罐"
+    },
+    {
+      "title": "Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)",
+      "url": "https://www.linum.ai/field-notes/pjit-21k",
+      "domain": "linum.ai",
+      "points": 287,
+      "comments": 30,
+      "author": "schopra909",
+      "time": "2026-11-04T16:45:11Z",
+      "title_zh": "Show HN：一个不错的文生图模型，训练成本约2万美元（Apache 2.0权重）"
     }
   ],
   "hot": [
@@ -148,7 +148,7 @@
       "url": "https://alpo.ge/remark.pdf",
       "domain": "alpo.ge",
       "points": 2935,
-      "comments": 2133,
+      "comments": 2128,
       "author": "iamronaldo",
       "time": "2026-11-20T14:16:21Z",
       "title_zh": "Levent Alpöge 声称已证明广义黎曼猜想 [pdf]"
@@ -164,10 +164,20 @@
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
     },
     {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "domain": "nsa.gov",
+      "points": 2709,
+      "comments": 1280,
+      "author": "intunderflow",
+      "time": "2026-12-02T15:52:27Z",
+      "title_zh": "美国国家安全局建议立即过渡到后量子密码学"
+    },
+    {
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
       "domain": "ladybird.org",
-      "points": 2486,
+      "points": 2488,
       "comments": 748,
       "author": "janvdberg",
       "time": "2026-11-23T16:13:12Z",
@@ -197,8 +207,8 @@
       "title": "Warren Buffett has died",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "domain": "cnbc.com",
-      "points": 2060,
-      "comments": 832,
+      "points": 2104,
+      "comments": 871,
       "author": "United857",
       "time": "2026-12-01T23:04:12Z",
       "title_zh": "沃伦·巴菲特去世"
@@ -217,28 +227,18 @@
       "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
       "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "domain": "twitter.com",
-      "points": 2030,
-      "comments": 1209,
+      "points": 2031,
+      "comments": 1207,
       "author": "MrBuddyCasino",
       "time": "2026-11-23T17:07:26Z",
       "title_zh": "“Dario正在夸大危险性，这样开源模型就是非法的，而他就能掌控一切。”"
     },
     {
-      "title": "SpaceX catches the Starship to end Flight 15",
-      "url": "https://www.spacex.com/launches/starship-flight-15",
-      "domain": "spacex.com",
-      "points": 1767,
-      "comments": 1500,
-      "author": "ls612",
-      "time": "2026-11-14T21:22:24Z",
-      "title_zh": "SpaceX 追上 Starship 结束 15 号航班"
-    },
-    {
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "domain": "aboutamazon.com",
-      "points": 1767,
-      "comments": 681,
+      "points": 1814,
+      "comments": 713,
       "author": "mtw14",
       "time": "2026-12-01T17:52:30Z",
       "title_zh": "Amazon Ergo：快速、经济高效的开放权重模型"
