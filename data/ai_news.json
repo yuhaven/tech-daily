@@ -1,166 +1,193 @@
 {
-  "generated_at": "2026-12-04T01:15:58+00:00",
+  "generated_at": "2026-12-05T08:07:04+00:00",
   "hn": [
     {
       "id": 50736464,
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
-      "points": 984,
-      "comments": 224,
+      "points": 998,
+      "comments": 235,
       "author": "cpach",
       "time": 1796246760,
       "title_zh": "后量子 WireGuard、WireGuard v2、持续的人工智能发现等等"
     },
     {
-      "id": 50735572,
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "domain": "dwarkesh.com",
-      "points": 852,
-      "comments": 554,
-      "author": "jekude",
-      "time": 1796243334,
-      "title_zh": "Anthropic 和 OpenAI 应该公开他们的秘密内部模型"
+      "id": 50762585,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "domain": "an.dywa.ng",
+      "points": 868,
+      "comments": 599,
+      "author": "cbeuw",
+      "time": 1796400011,
+      "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？"
     },
     {
-      "id": 50730556,
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "domain": "nextplatform.com",
-      "points": 556,
-      "comments": 1640,
-      "author": "jonbaer",
-      "time": 1796226111,
-      "title_zh": "Nvidia与SpaceX合作，将数据中心送入太空"
+      "id": 50754860,
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "domain": "drawsolve.com",
+      "points": 850,
+      "comments": 466,
+      "author": "James_Stryker_D",
+      "time": 1796345748,
+      "title_zh": "我放弃了大型科技，转而使用人工智能进行构建"
     },
     {
-      "id": 50742477,
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "url": "https://ai-killchain.airwars.org",
-      "domain": "ai-killchain.airwars.org",
-      "points": 533,
-      "comments": 412,
-      "author": "tastyface",
-      "time": 1796285918,
-      "title_zh": "对人工智能驱动的攻击的虚构和简化描述"
-    },
-    {
-      "id": 50727922,
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "domain": "zmievsa.org",
-      "points": 418,
-      "comments": 297,
-      "author": "adtovkat",
-      "time": 1796212333,
-      "title_zh": "惨痛教训吞噬了您的AI工厂"
+      "id": 50760520,
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "domain": "reddit.com",
+      "points": 590,
+      "comments": 329,
+      "author": "sheep1165",
+      "time": 1796391338,
+      "title_zh": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单）"
     },
     {
       "id": 50747624,
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "domain": "github.com",
-      "points": 400,
-      "comments": 144,
+      "points": 564,
+      "comments": 203,
       "author": "cmrdporcupine",
       "time": 1796313154,
       "title_zh": "MiniMax-M4，一种开放权重、原生多模态的专家混合模型"
+    },
+    {
+      "id": 50757517,
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "domain": "noemamag.com",
+      "points": 559,
+      "comments": 381,
+      "author": "theanonymousone",
+      "time": 1796369084,
+      "title_zh": "生成式人工智能之后的智力债"
+    },
+    {
+      "id": 50768834,
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "domain": "echo.ls",
+      "points": 504,
+      "comments": 208,
+      "author": "maplet",
+      "time": 1796430762,
+      "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现"
+    },
+    {
+      "id": 50727922,
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "domain": "zmievsa.org",
+      "points": 446,
+      "comments": 304,
+      "author": "adtovkat",
+      "time": 1796212333,
+      "title_zh": "惨痛教训吞噬了您的AI工厂"
+    },
+    {
+      "id": 50764475,
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "domain": "spectrum.ieee.org",
+      "points": 348,
+      "comments": 201,
+      "author": "speckx",
+      "time": 1796407399,
+      "title_zh": "克劳德仍然沉迷于旧的越狱漏洞"
     },
     {
       "id": 50740535,
       "title": "Agent harnesses need their eBPF",
       "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
       "domain": "ut-infraai.github.io",
-      "points": 283,
-      "comments": 83,
+      "points": 297,
+      "comments": 94,
       "author": "ronyw7",
       "time": 1796270154,
       "title_zh": "代理线束需要其eBPF"
     },
     {
-      "id": 50729675,
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "domain": "gamemaker.io",
-      "points": 238,
-      "comments": 269,
-      "author": "ivorius",
-      "time": 1796222885,
-      "title_zh": "GameMaker采用Godot的AI策略，希望建立一致性"
-    },
-    {
-      "id": 50752383,
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "domain": "eastsidewatch.com",
-      "points": 218,
-      "comments": 203,
-      "author": "outcome",
-      "time": 1796331527,
-      "title_zh": "华盛顿州雷蒙德市警方秘密实施人工智能大规模监控"
-    },
-    {
-      "id": 50733215,
-      "title": "AI adoption is an org design problem",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "domain": "cottageindustry.ai",
-      "points": 189,
-      "comments": 169,
-      "author": "kevinmannix",
-      "time": 1796235752,
-      "title_zh": "人工智能的采用是一个组织设计问题"
-    },
-    {
-      "id": 50730306,
-      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-      "url": "https://pryzmera.com/",
-      "domain": "pryzmera.com",
-      "points": 161,
-      "comments": 69,
-      "author": "RedMindZ",
-      "time": 1796225235,
-      "title_zh": "Show HN：Pryzmera – 完全在GPU上渲染的快速PDF阅读器"
-    },
-    {
       "id": 50736151,
-      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
       "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
       "domain": "thedrive.com",
-      "points": 158,
-      "comments": 98,
+      "points": 278,
+      "comments": 162,
       "author": "thehoff",
       "time": 1796245464,
-      "title_zh": "男子将他的1994款吉普切诺基与ChatGPT连接起来"
+      "title_zh": "男子将他的 1994 年吉普切诺基连接到 ChatGPT"
+    },
+    {
+      "id": 50760716,
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "domain": "theguardian.com",
+      "points": 258,
+      "comments": 149,
+      "author": "jcolot",
+      "time": 1796392324,
+      "title_zh": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售"
     }
   ],
   "media": [
     {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "TechCrunch",
-      "published": "Fri, 04 Dec 2026 00:35:52 +0000",
-      "time": 1796344552,
-      "snippet": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Mega",
-      "title_zh": "英伟达首席执行官黄仁勋的信誉在参议院受到打击"
+      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "time": 1796434148,
+      "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "title_zh": "在新的 SEC 文件中，随着黄的调查继续进行，英伟达指责自己的老板"
     },
     {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "source": "TechCrunch",
-      "published": "Fri, 04 Dec 2026 00:14:12 +0000",
-      "time": 1796343252,
-      "snippet": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "title_zh": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉"
+      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "time": 1796429687,
+      "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "title_zh": "据报道 OpenAI 年化收入徘徊在 $50B"
     },
     {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "published": "Fri, 04 Dec 2026 22:52:03 +0000",
+      "time": 1796424723,
+      "snippet": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "title_zh": "加利福尼亚州致厌倦聊天机器人的客户：从 2027 年开始，您可以要求人工代理"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "TechCrunch",
-      "published": "Thu, 03 Dec 2026 22:22:38 +0000",
-      "time": 1796336558,
-      "snippet": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "title_zh": "Vibe-coding初创公司希望通过广告实现增长，但垃圾邮件风险迫在眉睫"
+      "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+      "time": 1796422055,
+      "snippet": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "title_zh": "台积电为亚利桑那州工厂增资 100B 美元，因为每个人都渴望芯片"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "time": 1796418162,
+      "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "title_zh": "阿波罗研究公司高管表示，OpenAI 正在限制其独立评估人员"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "published": "Fri, 04 Dec 2026 19:48:39 +0000",
+      "time": 1796413719,
+      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "title_zh": "Ars Live：如何确保人工智能造福社会"
     },
     {
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
@@ -170,15 +197,6 @@
       "time": 1796333910,
       "snippet": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
       "title_zh": "在人工智能玩具向儿童传授刀具和性知识后，亚马逊收紧了安全规则"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "published": "Thu, 03 Dec 2026 19:59:55 +0000",
-      "time": 1796327995,
-      "snippet": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "title_zh": "人工智能领域最重要的指标尚未变红"
     },
     {
       "title": "Rethinking governance for AI at scale",
@@ -199,15 +217,6 @@
       "title_zh": "为两种相辅相成的人工智能工作模式而构建"
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "source": "Ars Technica",
-      "published": "Wed, 02 Dec 2026 19:21:36 +0000",
-      "time": 1796239296,
-      "snippet": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "title_zh": "谷歌推出 Gemini 4 Live 和 Gemini 4 Live Translate，速度大幅提升"
-    },
-    {
       "title": "Building the next cognitive network",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "source": "MIT Tech Review",
@@ -215,15 +224,6 @@
       "time": 1796137200,
       "snippet": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for ",
       "title_zh": "构建下一个认知网络"
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Tech Review",
-      "published": "Tue, 01 Dec 2026 13:00:00 +0000",
-      "time": 1796130000,
-      "snippet": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes prod",
-      "title_zh": "通过人工智能检测和响应保护企业安全"
     }
   ]
 }

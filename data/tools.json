@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:16:03+00:00",
+  "generated_at": "2026-12-05T08:07:05+00:00",
   "showhn": [
     {
       "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
@@ -16,7 +16,7 @@
       "url": "https://tinysfo.com/",
       "domain": "tinysfo.com",
       "points": 634,
-      "comments": 187,
+      "comments": 188,
       "author": "eiiot",
       "time": "2026-11-28T20:19:37Z",
       "title_zh": "Show HN：我制作了一个旧金山国际机场的微型实时模型"
@@ -112,14 +112,14 @@
       "title_zh": "Show HN：Coldframe，一款伪装成超市冰箱控制器的蜜罐"
     },
     {
-      "title": "Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)",
-      "url": "https://www.linum.ai/field-notes/pjit-21k",
-      "domain": "linum.ai",
-      "points": 287,
-      "comments": 30,
-      "author": "schopra909",
-      "time": "2026-11-04T16:45:11Z",
-      "title_zh": "Show HN：一个不错的文生图模型，训练成本约2万美元（Apache 2.0权重）"
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "domain": "github.com",
+      "points": 282,
+      "comments": 92,
+      "author": "nonadhocproblem",
+      "time": "2026-12-03T08:07:51Z",
+      "title_zh": "显示 HN：misa77 – 解压速度比 zstd 快 3 倍，比率更好"
     }
   ],
   "hot": [
@@ -158,7 +158,7 @@
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
       "points": 2871,
-      "comments": 3838,
+      "comments": 3839,
       "author": "jaz",
       "time": "2026-11-23T14:00:18Z",
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
@@ -167,8 +167,8 @@
       "title": "NSA advises immediate transition to post-quantum cryptography",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "domain": "nsa.gov",
-      "points": 2709,
-      "comments": 1280,
+      "points": 2764,
+      "comments": 1296,
       "author": "intunderflow",
       "time": "2026-12-02T15:52:27Z",
       "title_zh": "美国国家安全局建议立即过渡到后量子密码学"
@@ -177,7 +177,7 @@
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
       "domain": "ladybird.org",
-      "points": 2488,
+      "points": 2490,
       "comments": 748,
       "author": "janvdberg",
       "time": "2026-11-23T16:13:12Z",
@@ -207,8 +207,8 @@
       "title": "Warren Buffett has died",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "domain": "cnbc.com",
-      "points": 2104,
-      "comments": 871,
+      "points": 2110,
+      "comments": 875,
       "author": "United857",
       "time": "2026-12-01T23:04:12Z",
       "title_zh": "沃伦·巴菲特去世"
@@ -227,7 +227,7 @@
       "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
       "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "domain": "twitter.com",
-      "points": 2031,
+      "points": 2032,
       "comments": 1207,
       "author": "MrBuddyCasino",
       "time": "2026-11-23T17:07:26Z",
@@ -237,8 +237,8 @@
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "domain": "aboutamazon.com",
-      "points": 1814,
-      "comments": 713,
+      "points": 1825,
+      "comments": 717,
       "author": "mtw14",
       "time": "2026-12-01T17:52:30Z",
       "title_zh": "Amazon Ergo：快速、经济高效的开放权重模型"
