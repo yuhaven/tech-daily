@@ -1,140 +1,167 @@
 {
-  "generated_at": "2026-12-05T08:07:04+00:00",
+  "generated_at": "2026-12-06T07:52:59+00:00",
   "hn": [
     {
-      "id": 50736464,
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "domain": "lists.zx2c4.com",
-      "points": 998,
-      "comments": 235,
-      "author": "cpach",
-      "time": 1796246760,
-      "title_zh": "后量子 WireGuard、WireGuard v2、持续的人工智能发现等等"
+      "id": 50775641,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "domain": "anthropic.com",
+      "points": 1071,
+      "comments": 720,
+      "author": "aghuang",
+      "time": 1796491351,
+      "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明"
     },
     {
       "id": 50762585,
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
-      "points": 868,
-      "comments": 599,
+      "points": 986,
+      "comments": 670,
       "author": "cbeuw",
       "time": 1796400011,
       "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？"
-    },
-    {
-      "id": 50754860,
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "domain": "drawsolve.com",
-      "points": 850,
-      "comments": 466,
-      "author": "James_Stryker_D",
-      "time": 1796345748,
-      "title_zh": "我放弃了大型科技，转而使用人工智能进行构建"
-    },
-    {
-      "id": 50760520,
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "domain": "reddit.com",
-      "points": 590,
-      "comments": 329,
-      "author": "sheep1165",
-      "time": 1796391338,
-      "title_zh": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单）"
-    },
-    {
-      "id": 50747624,
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "domain": "github.com",
-      "points": 564,
-      "comments": 203,
-      "author": "cmrdporcupine",
-      "time": 1796313154,
-      "title_zh": "MiniMax-M4，一种开放权重、原生多模态的专家混合模型"
-    },
-    {
-      "id": 50757517,
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "domain": "noemamag.com",
-      "points": 559,
-      "comments": 381,
-      "author": "theanonymousone",
-      "time": 1796369084,
-      "title_zh": "生成式人工智能之后的智力债"
     },
     {
       "id": 50768834,
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
       "domain": "echo.ls",
-      "points": 504,
-      "comments": 208,
+      "points": 802,
+      "comments": 415,
       "author": "maplet",
       "time": 1796430762,
       "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现"
     },
     {
-      "id": 50727922,
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "domain": "zmievsa.org",
-      "points": 446,
-      "comments": 304,
-      "author": "adtovkat",
-      "time": 1796212333,
-      "title_zh": "惨痛教训吞噬了您的AI工厂"
+      "id": 50757517,
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "domain": "noemamag.com",
+      "points": 699,
+      "comments": 477,
+      "author": "theanonymousone",
+      "time": 1796369084,
+      "title_zh": "生成式人工智能之后的智力债"
     },
     {
       "id": 50764475,
       "title": "Claude still falls for old jailbreak exploits",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "domain": "spectrum.ieee.org",
-      "points": 348,
-      "comments": 201,
+      "points": 404,
+      "comments": 239,
       "author": "speckx",
       "time": 1796407399,
       "title_zh": "克劳德仍然沉迷于旧的越狱漏洞"
     },
     {
-      "id": 50740535,
-      "title": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "domain": "ut-infraai.github.io",
-      "points": 297,
-      "comments": 94,
-      "author": "ronyw7",
-      "time": 1796270154,
-      "title_zh": "代理线束需要其eBPF"
+      "id": 50774578,
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "domain": "mistral.ai",
+      "points": 385,
+      "comments": 131,
+      "author": "doener",
+      "time": 1796485116,
+      "title_zh": "Mistral Vibe：大量代码库的编码代理"
     },
     {
-      "id": 50736151,
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "domain": "thedrive.com",
-      "points": 278,
-      "comments": 162,
-      "author": "thehoff",
-      "time": 1796245464,
-      "title_zh": "男子将他的 1994 年吉普切诺基连接到 ChatGPT"
+      "id": 50777628,
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "domain": "lesswrong.com",
+      "points": 342,
+      "comments": 230,
+      "author": "eatitraw",
+      "time": 1796503381,
+      "title_zh": "Anthropic 并没有实现它的理想"
     },
     {
-      "id": 50760716,
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "domain": "theguardian.com",
-      "points": 258,
-      "comments": 149,
-      "author": "jcolot",
-      "time": 1796392324,
-      "title_zh": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售"
+      "id": 50779419,
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "domain": "hatchery.build",
+      "points": 271,
+      "comments": 87,
+      "author": "tosh",
+      "time": 1796515588,
+      "title_zh": "特工记忆的惨痛教训"
+    },
+    {
+      "id": 50769342,
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "domain": "github.com",
+      "points": 253,
+      "comments": 159,
+      "author": "xhevahir",
+      "time": 1796435773,
+      "title_zh": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]"
+    },
+    {
+      "id": 50777949,
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "domain": "latinamericanpost.com",
+      "points": 179,
+      "comments": 70,
+      "author": "gnabgib",
+      "time": 1796505656,
+      "title_zh": "巴西向谷歌支付 YouTube 虚假人工智能医生的账单"
+    },
+    {
+      "id": 50778976,
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "domain": "oleksgorpynich.com",
+      "points": 159,
+      "comments": 52,
+      "author": "oleksg",
+      "time": 1796512383,
+      "title_zh": "我给了克劳德一架 100 美元的无人机和一些说明"
+    },
+    {
+      "id": 50773867,
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "domain": "journals.sagepub.com",
+      "points": 134,
+      "comments": 52,
+      "author": "rbanffy",
+      "time": 1796480629,
+      "title_zh": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能"
     }
   ],
   "media": [
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "published": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "time": 1796502160,
+      "snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "title_zh": "OpenAI 和 Anthropic 表示新发现的加密漏洞“并不是直接威胁”"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "time": 1796496663,
+      "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "title_zh": "YouTube 表示将取消订阅付费中的“全人工智能”曲目"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "published": "Sat, 05 Dec 2026 16:45:11 +0000",
+      "time": 1796489111,
+      "snippet": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "title_zh": "黄仁勋不记得了"
+    },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -145,15 +172,6 @@
       "title_zh": "在新的 SEC 文件中，随着黄的调查继续进行，英伟达指责自己的老板"
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "time": 1796429687,
-      "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "title_zh": "据报道 OpenAI 年化收入徘徊在 $50B"
-    },
-    {
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
       "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
       "source": "Ars Technica",
@@ -161,24 +179,6 @@
       "time": 1796424723,
       "snippet": "Large companies must offer a real person within 15 minutes or schedule a call.",
       "title_zh": "加利福尼亚州致厌倦聊天机器人的客户：从 2027 年开始，您可以要求人工代理"
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "published": "Fri, 04 Dec 2026 22:07:35 +0000",
-      "time": 1796422055,
-      "snippet": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "title_zh": "台积电为亚利桑那州工厂增资 100B 美元，因为每个人都渴望芯片"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "published": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "time": 1796418162,
-      "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "title_zh": "阿波罗研究公司高管表示，OpenAI 正在限制其独立评估人员"
     },
     {
       "title": "Ars Live: How to make sure AI benefits society",

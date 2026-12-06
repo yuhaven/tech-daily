@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:07:05+00:00",
+  "generated_at": "2026-12-06T07:53:00+00:00",
   "showhn": [
     {
       "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
@@ -15,7 +15,7 @@
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
       "domain": "tinysfo.com",
-      "points": 634,
+      "points": 635,
       "comments": 188,
       "author": "eiiot",
       "time": "2026-11-28T20:19:37Z",
@@ -72,10 +72,20 @@
       "title_zh": "Show HN：旧版Nvidia和ATI技术演示，再次在浏览器中运行"
     },
     {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "domain": "github.com",
+      "points": 346,
+      "comments": 162,
+      "author": "deyvium",
+      "time": "2026-12-04T16:03:19Z",
+      "title_zh": "显示 HN：Weavon，9.3 MB Rust 中的 99.93% Pandoc，速度提高 15-50 倍，无需 TeX 的 PDF"
+    },
+    {
       "title": "Show HN: I wrote an entire Vim manual over 4 years",
       "url": "http://themouseless.dev/vim/",
       "domain": "themouseless.dev",
-      "points": 313,
+      "points": 314,
       "comments": 124,
       "author": "thanato0s",
       "time": "2026-11-26T14:44:22Z",
@@ -110,16 +120,6 @@
       "author": "hedgerow-dev",
       "time": "2026-11-07T17:27:30Z",
       "title_zh": "Show HN：Coldframe，一款伪装成超市冰箱控制器的蜜罐"
-    },
-    {
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "domain": "github.com",
-      "points": 282,
-      "comments": 92,
-      "author": "nonadhocproblem",
-      "time": "2026-12-03T08:07:51Z",
-      "title_zh": "显示 HN：misa77 – 解压速度比 zstd 快 3 倍，比率更好"
     }
   ],
   "hot": [
@@ -132,16 +132,6 @@
       "author": "lldb",
       "time": "2026-11-12T13:52:29Z",
       "title_zh": "黄仁勋辞职"
-    },
-    {
-      "title": "sshole",
-      "url": "https://sshhole.com",
-      "domain": "sshhole.com",
-      "points": 3007,
-      "comments": 751,
-      "author": "josemrb",
-      "time": "2026-11-05T12:19:02Z",
-      "title_zh": "肖尔"
     },
     {
       "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
@@ -167,7 +157,7 @@
       "title": "NSA advises immediate transition to post-quantum cryptography",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "domain": "nsa.gov",
-      "points": 2764,
+      "points": 2774,
       "comments": 1296,
       "author": "intunderflow",
       "time": "2026-12-02T15:52:27Z",
@@ -177,7 +167,7 @@
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
       "domain": "ladybird.org",
-      "points": 2490,
+      "points": 2491,
       "comments": 748,
       "author": "janvdberg",
       "time": "2026-11-23T16:13:12Z",
@@ -207,8 +197,8 @@
       "title": "Warren Buffett has died",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "domain": "cnbc.com",
-      "points": 2110,
-      "comments": 875,
+      "points": 2112,
+      "comments": 879,
       "author": "United857",
       "time": "2026-12-01T23:04:12Z",
       "title_zh": "沃伦·巴菲特去世"
@@ -237,11 +227,21 @@
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "domain": "aboutamazon.com",
-      "points": 1825,
+      "points": 1827,
       "comments": 717,
       "author": "mtw14",
       "time": "2026-12-01T17:52:30Z",
       "title_zh": "Amazon Ergo：快速、经济高效的开放权重模型"
+    },
+    {
+      "title": "SpaceX catches the Starship to end Flight 15",
+      "url": "https://www.spacex.com/launches/starship-flight-15",
+      "domain": "spacex.com",
+      "points": 1767,
+      "comments": 1499,
+      "author": "ls612",
+      "time": "2026-11-14T21:22:24Z",
+      "title_zh": "SpaceX 追上 Starship 结束 15 号航班"
     }
   ]
 }
