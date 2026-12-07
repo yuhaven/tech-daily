@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:53:00+00:00",
+  "generated_at": "2026-12-07T08:40:02+00:00",
   "showhn": [
     {
       "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
@@ -15,7 +15,7 @@
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
       "domain": "tinysfo.com",
-      "points": 635,
+      "points": 636,
       "comments": 188,
       "author": "eiiot",
       "time": "2026-11-28T20:19:37Z",
@@ -45,7 +45,7 @@
       "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
       "url": "https://bouncemarket.minhanhday.com/",
       "domain": "bouncemarket.minhanhday.com",
-      "points": 432,
+      "points": 433,
       "comments": 150,
       "author": "mday404",
       "time": "2026-11-27T15:01:50Z",
@@ -75,8 +75,8 @@
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
       "domain": "github.com",
-      "points": 346,
-      "comments": 162,
+      "points": 348,
+      "comments": 168,
       "author": "deyvium",
       "time": "2026-12-04T16:03:19Z",
       "title_zh": "显示 HN：Weavon，9.3 MB Rust 中的 99.93% Pandoc，速度提高 15-50 倍，无需 TeX 的 PDF"
@@ -148,7 +148,7 @@
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
       "points": 2871,
-      "comments": 3839,
+      "comments": 3838,
       "author": "jaz",
       "time": "2026-11-23T14:00:18Z",
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
@@ -157,7 +157,7 @@
       "title": "NSA advises immediate transition to post-quantum cryptography",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "domain": "nsa.gov",
-      "points": 2774,
+      "points": 2777,
       "comments": 1296,
       "author": "intunderflow",
       "time": "2026-12-02T15:52:27Z",
@@ -197,8 +197,8 @@
       "title": "Warren Buffett has died",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "domain": "cnbc.com",
-      "points": 2112,
-      "comments": 879,
+      "points": 2114,
+      "comments": 882,
       "author": "United857",
       "time": "2026-12-01T23:04:12Z",
       "title_zh": "沃伦·巴菲特去世"
@@ -218,7 +218,7 @@
       "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "domain": "twitter.com",
       "points": 2032,
-      "comments": 1207,
+      "comments": 1206,
       "author": "MrBuddyCasino",
       "time": "2026-11-23T17:07:26Z",
       "title_zh": "“Dario正在夸大危险性，这样开源模型就是非法的，而他就能掌控一切。”"
@@ -227,7 +227,7 @@
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "domain": "aboutamazon.com",
-      "points": 1827,
+      "points": 1830,
       "comments": 717,
       "author": "mtw14",
       "time": "2026-12-01T17:52:30Z",
