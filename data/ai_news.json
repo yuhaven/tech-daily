@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T08:40:01+00:00",
+  "generated_at": "2026-12-08T11:03:19+00:00",
   "hn": [
     {
       "id": 50775641,
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "domain": "anthropic.com",
-      "points": 1230,
-      "comments": 822,
+      "points": 1250,
+      "comments": 832,
       "author": "aghuang",
       "time": 1796491351,
       "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明"
@@ -17,159 +17,204 @@
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "domain": "gist.github.com",
-      "points": 928,
-      "comments": 304,
+      "points": 1115,
+      "comments": 350,
       "author": "supermatt",
       "time": 1796564171,
       "title_zh": "LLM UI 的“味道”及其避免方法"
-    },
-    {
-      "id": 50768834,
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "domain": "echo.ls",
-      "points": 813,
-      "comments": 430,
-      "author": "maplet",
-      "time": 1796430762,
-      "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现"
-    },
-    {
-      "id": 50757517,
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "domain": "noemamag.com",
-      "points": 721,
-      "comments": 486,
-      "author": "theanonymousone",
-      "time": 1796369084,
-      "title_zh": "生成式人工智能之后的智力债"
     },
     {
       "id": 50787332,
       "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
       "domain": "newrepublic.com",
-      "points": 628,
-      "comments": 354,
+      "points": 755,
+      "comments": 423,
       "author": "cdrnsf",
       "time": 1796588496,
       "title_zh": "卢特尼克对英伟达调查的干预之深，以至于他的下属不得不向联邦调查局举报"
+    },
+    {
+      "id": 50757517,
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "domain": "noemamag.com",
+      "points": 735,
+      "comments": 496,
+      "author": "theanonymousone",
+      "time": 1796369084,
+      "title_zh": "生成式人工智能之后的智力债"
     },
     {
       "id": 50779419,
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "domain": "hatchery.build",
-      "points": 614,
-      "comments": 183,
+      "points": 701,
+      "comments": 206,
       "author": "tosh",
       "time": 1796515588,
       "title_zh": "特工记忆的惨痛教训"
-    },
-    {
-      "id": 50774578,
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "domain": "mistral.ai",
-      "points": 484,
-      "comments": 160,
-      "author": "doener",
-      "time": 1796485116,
-      "title_zh": "Mistral Vibe：大量代码库的编码代理"
     },
     {
       "id": 50788769,
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "domain": "twitter.com",
-      "points": 369,
-      "comments": 100,
+      "points": 591,
+      "comments": 163,
       "author": "bennydog224",
       "time": 1796597589,
       "title_zh": "Claude 现在正在使用您自己的令牌来为 Anthropic 准备漏洞报告"
-    },
-    {
-      "id": 50778976,
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "domain": "oleksgorpynich.com",
-      "points": 320,
-      "comments": 119,
-      "author": "oleksg",
-      "time": 1796512383,
-      "title_zh": "我给了克劳德一架 100 美元的无人机和一些说明"
     },
     {
       "id": 50787397,
       "title": "NSA weighing restrictions on AI-powered cryptography work",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "domain": "reuters.com",
-      "points": 299,
-      "comments": 296,
+      "points": 475,
+      "comments": 498,
       "author": "m-hodges",
       "time": 1796588953,
       "title_zh": "美国国家安全局正在考虑对人工智能驱动的加密工作施加限制"
     },
     {
-      "id": 50755200,
-      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-      "domain": "youtube.com",
-      "points": 238,
-      "comments": 87,
-      "author": "froh",
-      "time": 1796348196,
-      "title_zh": "斯坦福讲座：唐·克努特博士——克劳德与计算机编程的艺术"
+      "id": 50796504,
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "domain": "news.ycombinator.com",
+      "points": 377,
+      "comments": 338,
+      "author": "nonethewiser",
+      "time": 1796657946,
+      "title_zh": "向HN提问：人工智能“技能”是否无关紧要？"
     },
     {
-      "id": 50773867,
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "domain": "journals.sagepub.com",
-      "points": 152,
-      "comments": 71,
-      "author": "rbanffy",
-      "time": 1796480629,
-      "title_zh": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能"
+      "id": 50792109,
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "domain": "vitalik.eth.limo",
+      "points": 248,
+      "comments": 99,
+      "author": "fbrusch",
+      "time": 1796627283,
+      "title_zh": "人工智能数学是什么样的：深入了解 sub-n-log-n 乘法算法"
+    },
+    {
+      "id": 50790538,
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "domain": "cnas.org",
+      "points": 154,
+      "comments": 127,
+      "author": "reasonableklout",
+      "time": 1796613045,
+      "title_zh": "主权代理人：通往不可逆转的失控之路"
+    },
+    {
+      "id": 50779738,
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "domain": "bsky.app",
+      "points": 143,
+      "comments": 69,
+      "author": "luu",
+      "time": 1796518553,
+      "title_zh": "OpenRouter 有 GPT-4 和 GPT-3.5 端点，但它们会转到 GPT-4.1 mini/4o"
+    },
+    {
+      "id": 50802246,
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "domain": "getfrostbyte.dev",
+      "points": 42,
+      "comments": 26,
+      "author": "Skyfall106",
+      "time": 1796686716,
+      "title_zh": "Show HN：Frostbyte – 适合您和 Claude Code 的轻量级 Linear 替代方案"
     }
   ],
   "media": [
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "source": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "time": 1796593369,
-      "snippet": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "title_zh": "Vibe-coding初创公司Anything在估值达到1亿美元一年后关闭了其AI应用生成器"
+      "published": "Mon, 07 Dec 2026 23:21:34 +0000",
+      "time": 1796685694,
+      "snippet": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "title_zh": "Instinct 与 DoorDash 合作，推出由派送员负责的派送服务"
     },
     {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "source": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 21:03:40 +0000",
-      "time": 1796591020,
-      "snippet": "This was probably inevitable.",
-      "title_zh": "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛批”"
+      "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "time": 1796678615,
+      "snippet": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "title_zh": "英伟达与北京监管机构的秘密交易帮助中国人工智能实验室迎头赶上"
     },
     {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "source": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "time": 1796588962,
-      "snippet": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "title_zh": "总检察长Todd Blanche认为Nvidia没有犯下任何罪行"
+      "published": "Mon, 07 Dec 2026 20:00:00 +0000",
+      "time": 1796673600,
+      "snippet": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "title_zh": "Suno 希望通过新标签重新定义什么是 AI 生成的音乐"
     },
     {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Tech Review",
+      "published": "Mon, 07 Dec 2026 18:28:21 +0000",
+      "time": 1796668101,
+      "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data li",
+      "title_zh": "人工智能的密码学恐慌揭示了一个不会消失的沟通问题"
+    },
+    {
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica",
+      "published": "Mon, 07 Dec 2026 17:52:54 +0000",
+      "time": 1796665974,
+      "snippet": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "title_zh": "在《十字军之王3》的粉丝产生怀疑后，Paradox承认使用了AI辅助写作"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "published": "Mon, 07 Dec 2026 16:00:39 +0000",
+      "time": 1796659239,
+      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "title_zh": "Ars Live：如何确保人工智能造福社会"
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 16:32:36 +0000",
-      "time": 1796574756,
-      "snippet": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "title_zh": "Pangram首席执行官表示，我们不应“假装”其AI检测器“万无一失”"
+      "published": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "time": 1796658453,
+      "snippet": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversatio",
+      "title_zh": "OpenAI寻求驳回校园枪击案诉讼，法官驳回了其要求封存ChatGPT对话的申请"
+    },
+    {
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "source": "Ars Technica",
+      "published": "Mon, 07 Dec 2026 14:27:44 +0000",
+      "time": 1796653664,
+      "snippet": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "title_zh": "Tidal 将删除 2900 万首无人问津的 AI 生成歌曲"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review",
+      "published": "Mon, 07 Dec 2026 11:21:08 +0000",
+      "time": 1796642468,
+      "snippet": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that ",
+      "title_zh": "OpenAI首席科学家：“我们必须设定一个停止点”"
     },
     {
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
@@ -179,51 +224,6 @@
       "time": 1796424723,
       "snippet": "Large companies must offer a real person within 15 minutes or schedule a call.",
       "title_zh": "加利福尼亚州致厌倦聊天机器人的客户：从 2027 年开始，您可以要求人工代理"
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "published": "Fri, 04 Dec 2026 19:48:39 +0000",
-      "time": 1796413719,
-      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "title_zh": "Ars Live：如何确保人工智能造福社会"
-    },
-    {
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "source": "Ars Technica",
-      "published": "Thu, 03 Dec 2026 21:38:30 +0000",
-      "time": 1796333910,
-      "snippet": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "title_zh": "在人工智能玩具向儿童传授刀具和性知识后，亚马逊收紧了安全规则"
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "MIT Tech Review",
-      "published": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "time": 1796306400,
-      "snippet": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to de",
-      "title_zh": "大规模重新思考人工智能治理"
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Tech Review",
-      "published": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "time": 1796306400,
-      "snippet": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80",
-      "title_zh": "为两种相辅相成的人工智能工作模式而构建"
-    },
-    {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Tech Review",
-      "published": "Tue, 01 Dec 2026 15:00:00 +0000",
-      "time": 1796137200,
-      "snippet": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for ",
-      "title_zh": "构建下一个认知网络"
     }
   ]
 }
