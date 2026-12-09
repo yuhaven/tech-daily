@@ -1,166 +1,211 @@
 {
-  "generated_at": "2026-12-08T11:03:19+00:00",
+  "generated_at": "2026-12-09T11:45:14+00:00",
   "hn": [
     {
-      "id": 50775641,
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "domain": "anthropic.com",
-      "points": 1250,
-      "comments": 832,
-      "author": "aghuang",
-      "time": 1796491351,
-      "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明"
-    },
-    {
-      "id": 50783703,
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "domain": "gist.github.com",
-      "points": 1115,
-      "comments": 350,
-      "author": "supermatt",
-      "time": 1796564171,
-      "title_zh": "LLM UI 的“味道”及其避免方法"
-    },
-    {
-      "id": 50787332,
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "domain": "newrepublic.com",
-      "points": 755,
-      "comments": 423,
-      "author": "cdrnsf",
-      "time": 1796588496,
-      "title_zh": "卢特尼克对英伟达调查的干预之深，以至于他的下属不得不向联邦调查局举报"
-    },
-    {
-      "id": 50757517,
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "domain": "noemamag.com",
-      "points": 735,
-      "comments": 496,
-      "author": "theanonymousone",
-      "time": 1796369084,
-      "title_zh": "生成式人工智能之后的智力债"
+      "id": 50809071,
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "domain": "lesswrong.com",
+      "points": 905,
+      "comments": 590,
+      "author": "encyclopedism",
+      "time": 1796741333,
+      "title_zh": "关于唐纳德·克努斯的讲座《克劳德与计算机编程的艺术》"
     },
     {
       "id": 50779419,
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "domain": "hatchery.build",
-      "points": 701,
-      "comments": 206,
+      "points": 708,
+      "comments": 209,
       "author": "tosh",
       "time": 1796515588,
       "title_zh": "特工记忆的惨痛教训"
     },
     {
-      "id": 50788769,
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "domain": "twitter.com",
-      "points": 591,
-      "comments": 163,
-      "author": "bennydog224",
-      "time": 1796597589,
-      "title_zh": "Claude 现在正在使用您自己的令牌来为 Anthropic 准备漏洞报告"
-    },
-    {
-      "id": 50787397,
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "domain": "reuters.com",
-      "points": 475,
-      "comments": 498,
-      "author": "m-hodges",
-      "time": 1796588953,
-      "title_zh": "美国国家安全局正在考虑对人工智能驱动的加密工作施加限制"
+      "id": 50810899,
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "domain": "openrouter.ai",
+      "points": 490,
+      "comments": 167,
+      "author": "vinhnx",
+      "time": 1796749216,
+      "title_zh": "2026 年人工智能发展现状"
     },
     {
       "id": 50796504,
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
       "domain": "news.ycombinator.com",
-      "points": 377,
-      "comments": 338,
+      "points": 487,
+      "comments": 439,
       "author": "nonethewiser",
       "time": 1796657946,
       "title_zh": "向HN提问：人工智能“技能”是否无关紧要？"
+    },
+    {
+      "id": 50806994,
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "domain": "blog.klabbet.com",
+      "points": 393,
+      "comments": 344,
+      "author": "mpweiher",
+      "time": 1796730209,
+      "title_zh": "本地 LLM 开发已上线？"
+    },
+    {
+      "id": 50813672,
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "domain": "web.eecs.umich.edu",
+      "points": 368,
+      "comments": 147,
+      "author": "tptacek",
+      "time": 1796759850,
+      "title_zh": "发自肺腑的呐喊：限制将大语言模型用于密码学研究是不对的"
     },
     {
       "id": 50792109,
       "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "domain": "vitalik.eth.limo",
-      "points": 248,
-      "comments": 99,
+      "points": 263,
+      "comments": 106,
       "author": "fbrusch",
       "time": 1796627283,
       "title_zh": "人工智能数学是什么样的：深入了解 sub-n-log-n 乘法算法"
     },
     {
-      "id": 50790538,
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-      "domain": "cnas.org",
-      "points": 154,
-      "comments": 127,
-      "author": "reasonableklout",
-      "time": 1796613045,
-      "title_zh": "主权代理人：通往不可逆转的失控之路"
+      "id": 50811663,
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "domain": "blog.github.com",
+      "points": 204,
+      "comments": 123,
+      "author": "gmays",
+      "time": 1796752255,
+      "title_zh": "Copilot Fusion"
+    },
+    {
+      "id": 50812260,
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "domain": "twitter.com",
+      "points": 193,
+      "comments": 421,
+      "author": "tosh",
+      "time": 1796754327,
+      "title_zh": "我对反人工智能的动机感到好奇"
+    },
+    {
+      "id": 50805459,
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "domain": "carol-lyh.github.io",
+      "points": 165,
+      "comments": 27,
+      "author": "Naracion",
+      "time": 1796716460,
+      "title_zh": "Jeveration：一种冻结的视觉-语言模型 –> 512 像素的图像作为一个决策"
     },
     {
       "id": 50779738,
       "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
       "domain": "bsky.app",
-      "points": 143,
-      "comments": 69,
+      "points": 154,
+      "comments": 74,
       "author": "luu",
       "time": 1796518553,
       "title_zh": "OpenRouter 有 GPT-4 和 GPT-3.5 端点，但它们会转到 GPT-4.1 mini/4o"
     },
     {
-      "id": 50802246,
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "domain": "getfrostbyte.dev",
-      "points": 42,
-      "comments": 26,
-      "author": "Skyfall106",
-      "time": 1796686716,
-      "title_zh": "Show HN：Frostbyte – 适合您和 Claude Code 的轻量级 Linear 替代方案"
+      "id": 50809692,
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "domain": "independent.co.uk",
+      "points": 154,
+      "comments": 103,
+      "author": "girish_r",
+      "time": 1796744063,
+      "title_zh": "Anthropic支付创纪录的11亿英镑和解金中的首笔款项"
     }
   ],
   "media": [
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
       "source": "TechCrunch",
-      "published": "Mon, 07 Dec 2026 23:21:34 +0000",
-      "time": 1796685694,
-      "snippet": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "title_zh": "Instinct 与 DoorDash 合作，推出由派送员负责的派送服务"
+      "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+      "time": 1796774084,
+      "snippet": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "title_zh": "埃隆·马斯克的特斯拉与SpaceX大合并注定行不通"
     },
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch",
-      "published": "Mon, 07 Dec 2026 21:23:35 +0000",
-      "time": 1796678615,
-      "snippet": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "title_zh": "英伟达与北京监管机构的秘密交易帮助中国人工智能实验室迎头赶上"
+      "published": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "time": 1796771211,
+      "snippet": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for i",
+      "title_zh": "微软呼吁制定人工智能法律，并警告称代理正逐渐脱离人类的控制"
     },
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "source": "TechCrunch",
-      "published": "Mon, 07 Dec 2026 20:00:00 +0000",
-      "time": 1796673600,
-      "snippet": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "title_zh": "Suno 希望通过新标签重新定义什么是 AI 生成的音乐"
+      "published": "Tue, 08 Dec 2026 20:32:13 +0000",
+      "time": 1796761933,
+      "snippet": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrun",
+      "title_zh": "Concept 筹集了 1800 万美元，用于教导 AI 代理如何成为优秀的同事"
+    },
+    {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch",
+      "published": "Tue, 08 Dec 2026 20:08:46 +0000",
+      "time": 1796760526,
+      "snippet": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "title_zh": "趣闻：Nvidia取代安然公司跻身标普500指数"
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica",
+      "published": "Tue, 08 Dec 2026 19:44:47 +0000",
+      "time": 1796759087,
+      "snippet": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "title_zh": "微软总裁表示，人工智能模型使用人类无法理解的“语言”进行对话"
+    },
+    {
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "source": "Ars Technica",
+      "published": "Tue, 08 Dec 2026 17:53:05 +0000",
+      "time": 1796752385,
+      "snippet": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "title_zh": "随着人工智能数据中心吞噬汽车制造商所需的芯片，汽车价格将上涨"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Tech Review",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "time": 1796749200,
+      "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a sp",
+      "title_zh": "《Pokémon Go》的开发者打造了一个反映现实世界的人工智能模型"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "published": "Tue, 08 Dec 2026 14:30:39 +0000",
+      "time": 1796740239,
+      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "title_zh": "Ars Live：如何确保人工智能造福社会，美国东部时间周二下午1:30"
     },
     {
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -172,42 +217,6 @@
       "title_zh": "人工智能的密码学恐慌揭示了一个不会消失的沟通问题"
     },
     {
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "source": "Ars Technica",
-      "published": "Mon, 07 Dec 2026 17:52:54 +0000",
-      "time": 1796665974,
-      "snippet": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-      "title_zh": "在《十字军之王3》的粉丝产生怀疑后，Paradox承认使用了AI辅助写作"
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "published": "Mon, 07 Dec 2026 16:00:39 +0000",
-      "time": 1796659239,
-      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "title_zh": "Ars Live：如何确保人工智能造福社会"
-    },
-    {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch",
-      "published": "Mon, 07 Dec 2026 15:47:33 +0000",
-      "time": 1796658453,
-      "snippet": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversatio",
-      "title_zh": "OpenAI寻求驳回校园枪击案诉讼，法官驳回了其要求封存ChatGPT对话的申请"
-    },
-    {
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "source": "Ars Technica",
-      "published": "Mon, 07 Dec 2026 14:27:44 +0000",
-      "time": 1796653664,
-      "snippet": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "title_zh": "Tidal 将删除 2900 万首无人问津的 AI 生成歌曲"
-    },
-    {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "source": "MIT Tech Review",
@@ -215,15 +224,6 @@
       "time": 1796642468,
       "snippet": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that ",
       "title_zh": "OpenAI首席科学家：“我们必须设定一个停止点”"
-    },
-    {
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "source": "Ars Technica",
-      "published": "Fri, 04 Dec 2026 22:52:03 +0000",
-      "time": 1796424723,
-      "snippet": "Large companies must offer a real person within 15 minutes or schedule a call.",
-      "title_zh": "加利福尼亚州致厌倦聊天机器人的客户：从 2027 年开始，您可以要求人工代理"
     }
   ]
 }
