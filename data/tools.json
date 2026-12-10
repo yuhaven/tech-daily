@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:45:16+00:00",
+  "generated_at": "2026-12-10T14:38:15+00:00",
   "showhn": [
     {
       "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
@@ -16,7 +16,7 @@
       "url": "https://tinysfo.com/",
       "domain": "tinysfo.com",
       "points": 638,
-      "comments": 188,
+      "comments": 187,
       "author": "eiiot",
       "time": "2026-11-28T20:19:37Z",
       "title_zh": "Show HN：我制作了一个旧金山国际机场的微型实时模型"
@@ -25,21 +25,11 @@
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
       "domain": "defyallchallenges.com",
-      "points": 528,
-      "comments": 105,
+      "points": 542,
+      "comments": 110,
       "author": "blnkhz",
       "time": "2026-12-07T19:11:24Z",
       "title_zh": "Show HN：我在一件3美元的T恤上发现了一个失效的微软网址，并将其注册了"
-    },
-    {
-      "title": "Show HN: Every satellite that passed over any place this week, and its photos",
-      "url": "https://www.watched.earth",
-      "domain": "watched.earth",
-      "points": 503,
-      "comments": 89,
-      "author": "a585gupt",
-      "time": "2026-11-09T17:51:31Z",
-      "title_zh": "显示HN ：本周经过任何地方的每颗卫星及其照片"
     },
     {
       "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
@@ -120,6 +110,16 @@
       "author": "brownrout",
       "time": "2026-11-11T15:33:06Z",
       "title_zh": "Show HN：酸奶——格兰诺拉麦片的免费、私有、开源替代品"
+    },
+    {
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "domain": "github.com",
+      "points": 293,
+      "comments": 96,
+      "author": "nonadhocproblem",
+      "time": "2026-12-03T08:07:51Z",
+      "title_zh": "显示 HN：misa77 – 解压速度比 zstd 快 3 倍，比率更好"
     }
   ],
   "hot": [
@@ -157,7 +157,7 @@
       "title": "NSA advises immediate transition to post-quantum cryptography",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "domain": "nsa.gov",
-      "points": 2781,
+      "points": 2783,
       "comments": 1300,
       "author": "intunderflow",
       "time": "2026-12-02T15:52:27Z",

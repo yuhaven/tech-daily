@@ -1,24 +1,35 @@
 {
-  "generated_at": "2026-12-09T11:45:14+00:00",
+  "generated_at": "2026-12-10T14:38:14+00:00",
   "hn": [
     {
       "id": 50809071,
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "domain": "lesswrong.com",
-      "points": 905,
-      "comments": 590,
+      "points": 1097,
+      "comments": 673,
       "author": "encyclopedism",
       "time": 1796741333,
       "title_zh": "关于唐纳德·克努斯的讲座《克劳德与计算机编程的艺术》"
+    },
+    {
+      "id": 50822944,
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "domain": "news.ycombinator.com",
+      "points": 818,
+      "comments": 753,
+      "author": "blackcatsec",
+      "time": 1796826213,
+      "title_zh": "为什么我们认真对待人工智能高管？"
     },
     {
       "id": 50779419,
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "domain": "hatchery.build",
-      "points": 708,
-      "comments": 209,
+      "points": 715,
+      "comments": 211,
       "author": "tosh",
       "time": 1796515588,
       "title_zh": "特工记忆的惨痛教训"
@@ -28,30 +39,41 @@
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "domain": "openrouter.ai",
-      "points": 490,
-      "comments": 167,
+      "points": 624,
+      "comments": 198,
       "author": "vinhnx",
       "time": 1796749216,
       "title_zh": "2026 年人工智能发展现状"
     },
     {
-      "id": 50796504,
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "domain": "news.ycombinator.com",
-      "points": 487,
-      "comments": 439,
-      "author": "nonethewiser",
-      "time": 1796657946,
-      "title_zh": "向HN提问：人工智能“技能”是否无关紧要？"
+      "id": 50823377,
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "domain": "weightspacelabs.ai",
+      "points": 574,
+      "comments": 185,
+      "author": "goatley",
+      "time": 1796828398,
+      "title_zh": "Theta – 直接在神经网络权重上训练的基础模型"
+    },
+    {
+      "id": 50812260,
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "domain": "twitter.com",
+      "points": 513,
+      "comments": 1324,
+      "author": "tosh",
+      "time": 1796754327,
+      "title_zh": "我对反人工智能的动机感到好奇"
     },
     {
       "id": 50806994,
       "title": "Local LLM development is here?",
       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "domain": "blog.klabbet.com",
-      "points": 393,
-      "comments": 344,
+      "points": 504,
+      "comments": 421,
       "author": "mpweiher",
       "time": 1796730209,
       "title_zh": "本地 LLM 开发已上线？"
@@ -61,115 +83,120 @@
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "domain": "web.eecs.umich.edu",
-      "points": 368,
-      "comments": 147,
+      "points": 502,
+      "comments": 207,
       "author": "tptacek",
       "time": 1796759850,
       "title_zh": "发自肺腑的呐喊：限制将大语言模型用于密码学研究是不对的"
     },
     {
-      "id": 50792109,
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "domain": "vitalik.eth.limo",
-      "points": 263,
-      "comments": 106,
-      "author": "fbrusch",
-      "time": 1796627283,
-      "title_zh": "人工智能数学是什么样的：深入了解 sub-n-log-n 乘法算法"
+      "id": 50826435,
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "domain": "aisi.gov.uk",
+      "points": 435,
+      "comments": 147,
+      "author": "giuliomagnifico",
+      "time": 1796840652,
+      "title_zh": "Kimi K3.1 Pro 在我们的新网络靶场上的表现与 Claude Mythos 5 相当"
     },
     {
-      "id": 50811663,
-      "title": "Copilot Fusion",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "domain": "blog.github.com",
-      "points": 204,
-      "comments": 123,
-      "author": "gmays",
-      "time": 1796752255,
-      "title_zh": "Copilot Fusion"
+      "id": 50833479,
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "domain": "sarajacobs.house.gov",
+      "points": 389,
+      "comments": 285,
+      "author": "freakynit",
+      "time": 1796876675,
+      "title_zh": "一项规定联邦对前沿人工智能进行监督的法案 [pdf]"
     },
     {
-      "id": 50812260,
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "domain": "twitter.com",
-      "points": 193,
-      "comments": 421,
-      "author": "tosh",
-      "time": 1796754327,
-      "title_zh": "我对反人工智能的动机感到好奇"
+      "id": 50828791,
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "domain": "openai.com",
+      "points": 249,
+      "comments": 266,
+      "author": "tedsanders",
+      "time": 1796850142,
+      "title_zh": "AI用了多少水和电？"
     },
     {
-      "id": 50805459,
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "domain": "carol-lyh.github.io",
-      "points": 165,
-      "comments": 27,
-      "author": "Naracion",
-      "time": 1796716460,
-      "title_zh": "Jeveration：一种冻结的视觉-语言模型 –> 512 像素的图像作为一个决策"
-    },
-    {
-      "id": 50779738,
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "domain": "bsky.app",
-      "points": 154,
-      "comments": 74,
-      "author": "luu",
-      "time": 1796518553,
-      "title_zh": "OpenRouter 有 GPT-4 和 GPT-3.5 端点，但它们会转到 GPT-4.1 mini/4o"
-    },
-    {
-      "id": 50809692,
-      "title": "Anthropic makes first payment in record £1.1B settlement",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "domain": "independent.co.uk",
-      "points": 154,
-      "comments": 103,
-      "author": "girish_r",
-      "time": 1796744063,
-      "title_zh": "Anthropic支付创纪录的11亿英镑和解金中的首笔款项"
+      "id": 50825328,
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "domain": "bbc.com",
+      "points": 232,
+      "comments": 199,
+      "author": "geox",
+      "time": 1796835981,
+      "title_zh": "Anthropic 试图阻止克劳德被用来破解安全系统"
     }
   ],
   "media": [
     {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
       "source": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 23:54:44 +0000",
-      "time": 1796774084,
-      "snippet": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "title_zh": "埃隆·马斯克的特斯拉与SpaceX大合并注定行不通"
+      "published": "Thu, 10 Dec 2026 13:00:00 +0000",
+      "time": 1796907600,
+      "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "title_zh": "Palantir 校友押注人工智能编码工具错过了什么，估值达到 1.35B 美元"
     },
     {
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
       "source": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 23:06:51 +0000",
-      "time": 1796771211,
-      "snippet": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for i",
-      "title_zh": "微软呼吁制定人工智能法律，并警告称代理正逐渐脱离人类的控制"
+      "published": "Thu, 10 Dec 2026 02:00:00 +0000",
+      "time": 1796868000,
+      "snippet": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "title_zh": "Carl Pei 表示，没有什么比成为人工智能可穿戴设备领域的挑战者更重要的了"
     },
     {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "source": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 20:32:13 +0000",
-      "time": 1796761933,
-      "snippet": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrun",
-      "title_zh": "Concept 筹集了 1800 万美元，用于教导 AI 代理如何成为优秀的同事"
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+      "time": 1796863094,
+      "snippet": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "title_zh": "英伟达刚刚就其业务问题发布了一系列新警告"
     },
     {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
       "source": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 20:08:46 +0000",
-      "time": 1796760526,
-      "snippet": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-      "title_zh": "趣闻：Nvidia取代安然公司跻身标普500指数"
+      "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+      "time": 1796855199,
+      "snippet": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "title_zh": "X 前产品主管推出了名为 Foil 的信任基础设施初创公司"
+    },
+    {
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "source": "Ars Technica",
+      "published": "Wed, 09 Dec 2026 21:15:28 +0000",
+      "time": 1796850928,
+      "snippet": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "title_zh": "未密封的文本显示 Alice Huang 涉嫌将 Nvidia 芯片走私到中国"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review",
+      "published": "Wed, 09 Dec 2026 14:54:05 +0000",
+      "time": 1796828045,
+      "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how ",
+      "title_zh": "一份具有里程碑意义的报告预测人工智能将在 2030 年终结。我们检查了它是否步入正轨"
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Tech Review",
+      "published": "Wed, 09 Dec 2026 14:22:13 +0000",
+      "time": 1796826133,
+      "snippet": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more effic",
+      "title_zh": "预防欺诈是增长的催化剂"
     },
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -181,15 +208,6 @@
       "title_zh": "微软总裁表示，人工智能模型使用人类无法理解的“语言”进行对话"
     },
     {
-      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "source": "Ars Technica",
-      "published": "Tue, 08 Dec 2026 17:53:05 +0000",
-      "time": 1796752385,
-      "snippet": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-      "title_zh": "随着人工智能数据中心吞噬汽车制造商所需的芯片，汽车价格将上涨"
-    },
-    {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "source": "MIT Tech Review",
@@ -199,31 +217,13 @@
       "title_zh": "《Pokémon Go》的开发者打造了一个反映现实世界的人工智能模型"
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "published": "Tue, 08 Dec 2026 14:30:39 +0000",
-      "time": 1796740239,
-      "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "title_zh": "Ars Live：如何确保人工智能造福社会，美国东部时间周二下午1:30"
-    },
-    {
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
       "source": "MIT Tech Review",
       "published": "Mon, 07 Dec 2026 18:28:21 +0000",
       "time": 1796668101,
-      "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data li",
+      "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Cryptography—which hides sensitive da",
       "title_zh": "人工智能的密码学恐慌揭示了一个不会消失的沟通问题"
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Tech Review",
-      "published": "Mon, 07 Dec 2026 11:21:08 +0000",
-      "time": 1796642468,
-      "snippet": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that ",
-      "title_zh": "OpenAI首席科学家：“我们必须设定一个停止点”"
     }
   ]
 }
