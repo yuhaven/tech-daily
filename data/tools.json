@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:38:15+00:00",
+  "generated_at": "2026-12-11T15:27:34+00:00",
   "showhn": [
     {
       "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
@@ -25,21 +25,11 @@
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
       "domain": "defyallchallenges.com",
-      "points": 542,
-      "comments": 110,
+      "points": 546,
+      "comments": 113,
       "author": "blnkhz",
       "time": "2026-12-07T19:11:24Z",
       "title_zh": "Show HN：我在一件3美元的T恤上发现了一个失效的微软网址，并将其注册了"
-    },
-    {
-      "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance",
-      "domain": "github.com",
-      "points": 449,
-      "comments": 146,
-      "author": "paulirish",
-      "time": "2026-11-10T18:01:15Z",
-      "title_zh": "Show HN ：让您的编码代理脱离~ 2019 JavaScript ，进入现代网络图元"
     },
     {
       "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
@@ -120,6 +110,16 @@
       "author": "nonadhocproblem",
       "time": "2026-12-03T08:07:51Z",
       "title_zh": "显示 HN：misa77 – 解压速度比 zstd 快 3 倍，比率更好"
+    },
+    {
+      "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
+      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+      "domain": "github.com",
+      "points": 276,
+      "comments": 30,
+      "author": "VaibhaavTiwari",
+      "time": "2026-11-14T15:04:15Z",
+      "title_zh": "以约 200 行纯 Jax 代码显示 HN：DeepSeek V3"
     }
   ],
   "hot": [
@@ -132,6 +132,16 @@
       "author": "lldb",
       "time": "2026-11-12T13:52:29Z",
       "title_zh": "黄仁勋辞职"
+    },
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "domain": "hyperknot.com",
+      "points": 3057,
+      "comments": 856,
+      "author": "hyperknot",
+      "time": "2026-12-10T12:11:35Z",
+      "title_zh": "GitHub 赞助商对 1,000 美元的捐款收取了 1,000 美元的费用"
     },
     {
       "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
@@ -157,8 +167,8 @@
       "title": "NSA advises immediate transition to post-quantum cryptography",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "domain": "nsa.gov",
-      "points": 2783,
-      "comments": 1300,
+      "points": 2785,
+      "comments": 1301,
       "author": "intunderflow",
       "time": "2026-12-02T15:52:27Z",
       "title_zh": "美国国家安全局建议立即过渡到后量子密码学"
@@ -232,16 +242,6 @@
       "author": "mtw14",
       "time": "2026-12-01T17:52:30Z",
       "title_zh": "Amazon Ergo：快速、经济高效的开放权重模型"
-    },
-    {
-      "title": "SpaceX catches the Starship to end Flight 15",
-      "url": "https://www.spacex.com/launches/starship-flight-15",
-      "domain": "spacex.com",
-      "points": 1767,
-      "comments": 1499,
-      "author": "ls612",
-      "time": "2026-11-14T21:22:24Z",
-      "title_zh": "SpaceX 追上 Starship 结束 15 号航班"
     }
   ]
 }

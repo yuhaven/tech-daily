@@ -1,175 +1,193 @@
 {
-  "generated_at": "2026-12-10T14:38:14+00:00",
+  "generated_at": "2026-12-11T15:27:33+00:00",
   "hn": [
     {
       "id": 50809071,
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "domain": "lesswrong.com",
-      "points": 1097,
-      "comments": 673,
+      "points": 1108,
+      "comments": 678,
       "author": "encyclopedism",
       "time": 1796741333,
       "title_zh": "关于唐纳德·克努斯的讲座《克劳德与计算机编程的艺术》"
     },
     {
-      "id": 50822944,
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "domain": "news.ycombinator.com",
-      "points": 818,
-      "comments": 753,
-      "author": "blackcatsec",
-      "time": 1796826213,
-      "title_zh": "为什么我们认真对待人工智能高管？"
+      "id": 50852005,
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "domain": "impidev.substack.com",
+      "points": 1087,
+      "comments": 448,
+      "author": "theorchid",
+      "time": 1796992085,
+      "title_zh": "Anthropic 首席执行官 Dario Amodei 希望通过 TRACE 法案摧毁开放的法学硕士"
     },
     {
-      "id": 50779419,
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "domain": "hatchery.build",
-      "points": 715,
-      "comments": 211,
-      "author": "tosh",
-      "time": 1796515588,
-      "title_zh": "特工记忆的惨痛教训"
+      "id": 50847856,
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "domain": "twitter.com",
+      "points": 827,
+      "comments": 422,
+      "author": "toss1",
+      "time": 1796956794,
+      "title_zh": "美国政府和前沿人工智能实验室密谋消灭开放权重人工智能模型？"
     },
     {
-      "id": 50810899,
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "domain": "openrouter.ai",
-      "points": 624,
-      "comments": 198,
-      "author": "vinhnx",
-      "time": 1796749216,
-      "title_zh": "2026 年人工智能发展现状"
+      "id": 50848787,
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "domain": "trustmebrocertificateauthority.com",
+      "points": 792,
+      "comments": 141,
+      "author": "lxe",
+      "time": 1796965221,
+      "title_zh": "你的儿子是开源人工智能黑客吗？"
     },
     {
       "id": 50823377,
       "title": "Theta – A foundation model trained on neural network weights directly",
       "url": "https://weightspacelabs.ai/theta/",
       "domain": "weightspacelabs.ai",
-      "points": 574,
-      "comments": 185,
+      "points": 602,
+      "comments": 201,
       "author": "goatley",
       "time": 1796828398,
       "title_zh": "Theta – 直接在神经网络权重上训练的基础模型"
     },
     {
-      "id": 50812260,
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "id": 50841026,
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "domain": "blog.google",
+      "points": 557,
+      "comments": 286,
+      "author": "acossta",
+      "time": 1796923054,
+      "title_zh": "双子座转录1"
+    },
+    {
+      "id": 50847550,
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
       "domain": "twitter.com",
-      "points": 513,
-      "comments": 1324,
-      "author": "tosh",
-      "time": 1796754327,
-      "title_zh": "我对反人工智能的动机感到好奇"
+      "points": 380,
+      "comments": 213,
+      "author": "hackthemack",
+      "time": 1796954315,
+      "title_zh": "克劳德试图用一种虚构的语言来隐藏自己的想法。语言学家解码它"
     },
     {
-      "id": 50806994,
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "domain": "blog.klabbet.com",
-      "points": 504,
-      "comments": 421,
-      "author": "mpweiher",
-      "time": 1796730209,
-      "title_zh": "本地 LLM 开发已上线？"
+      "id": 50850418,
+      "title": "OpenFace – a permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "domain": "openface.co",
+      "points": 238,
+      "comments": 62,
+      "author": "RachelF",
+      "time": 1796979421,
+      "title_zh": "OpenFace——开源人工智能模型的永久档案"
     },
     {
-      "id": 50813672,
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "domain": "web.eecs.umich.edu",
-      "points": 502,
-      "comments": 207,
-      "author": "tptacek",
-      "time": 1796759850,
-      "title_zh": "发自肺腑的呐喊：限制将大语言模型用于密码学研究是不对的"
+      "id": 50849320,
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "domain": "mopan.ai",
+      "points": 223,
+      "comments": 125,
+      "author": "kalasoo",
+      "time": 1796969966,
+      "title_zh": "如何使用人工智能制作真正的像素艺术游戏"
     },
     {
-      "id": 50826435,
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "domain": "aisi.gov.uk",
-      "points": 435,
-      "comments": 147,
-      "author": "giuliomagnifico",
-      "time": 1796840652,
-      "title_zh": "Kimi K3.1 Pro 在我们的新网络靶场上的表现与 Claude Mythos 5 相当"
+      "id": 50835309,
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "domain": "ollyconn.com",
+      "points": 204,
+      "comments": 92,
+      "author": "romania1",
+      "time": 1796891640,
+      "title_zh": "用橡皮鸭让克劳德穿过每堵墙，只需 7 美元即可解锁 6 个 Google WiFi 冰块"
     },
     {
-      "id": 50833479,
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "domain": "sarajacobs.house.gov",
-      "points": 389,
-      "comments": 285,
-      "author": "freakynit",
-      "time": 1796876675,
-      "title_zh": "一项规定联邦对前沿人工智能进行监督的法案 [pdf]"
+      "id": 50846892,
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "domain": "github.com",
+      "points": 181,
+      "comments": 68,
+      "author": "lobo_tuerto",
+      "time": 1796949096,
+      "title_zh": "Artex：AI自主渗透测试系统"
     },
     {
-      "id": 50828791,
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "domain": "openai.com",
-      "points": 249,
-      "comments": 266,
-      "author": "tedsanders",
-      "time": 1796850142,
-      "title_zh": "AI用了多少水和电？"
-    },
-    {
-      "id": 50825328,
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "domain": "bbc.com",
-      "points": 232,
-      "comments": 199,
-      "author": "geox",
-      "time": 1796835981,
-      "title_zh": "Anthropic 试图阻止克劳德被用来破解安全系统"
+      "id": 50840177,
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "domain": "news.ycombinator.com",
+      "points": 145,
+      "comments": 140,
+      "author": "ilyaster",
+      "time": 1796919263,
+      "title_zh": "由于大部分炒作都是关于人工智能的，YC 是否仍然接受非人工智能初创公司？"
     }
   ],
   "media": [
     {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "source": "TechCrunch",
-      "published": "Thu, 10 Dec 2026 13:00:00 +0000",
-      "time": 1796907600,
-      "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "title_zh": "Palantir 校友押注人工智能编码工具错过了什么，估值达到 1.35B 美元"
+      "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "time": 1796974880,
+      "snippet": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "title_zh": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序"
     },
     {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch",
-      "published": "Thu, 10 Dec 2026 02:00:00 +0000",
-      "time": 1796868000,
-      "snippet": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "title_zh": "Carl Pei 表示，没有什么比成为人工智能可穿戴设备领域的挑战者更重要的了"
+      "published": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "time": 1796950542,
+      "snippet": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "title_zh": "英伟达的股价完全回吐了黄涨的涨幅"
     },
     {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "source": "TechCrunch",
-      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
-      "time": 1796863094,
-      "snippet": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "title_zh": "英伟达刚刚就其业务问题发布了一系列新警告"
+      "published": "Thu, 10 Dec 2026 21:20:03 +0000",
+      "time": 1796937603,
+      "snippet": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "title_zh": "这是黄仁勋阻止 Nvidia 芯片转移的计划"
     },
     {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "source": "TechCrunch",
-      "published": "Wed, 09 Dec 2026 22:26:39 +0000",
-      "time": 1796855199,
-      "snippet": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "title_zh": "X 前产品主管推出了名为 Foil 的信任基础设施初创公司"
+      "published": "Thu, 10 Dec 2026 21:14:59 +0000",
+      "time": 1796937299,
+      "snippet": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "title_zh": "谷歌工程师因“人工智能发展不计后果”而辞职"
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica",
+      "published": "Thu, 10 Dec 2026 19:48:22 +0000",
+      "time": 1796932102,
+      "snippet": "Panos Panay hints at smart glasses and various form factors.",
+      "title_zh": "亚马逊将于 2027 年发布移动人工智能小工具。帕奈表示，客户“想要它”。"
+    },
+    {
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "source": "Ars Technica",
+      "published": "Thu, 10 Dec 2026 17:25:57 +0000",
+      "time": 1796923557,
+      "snippet": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "title_zh": "Gemini 笔记本升级承诺幻觉减少 93%"
     },
     {
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
@@ -199,15 +217,6 @@
       "title_zh": "预防欺诈是增长的催化剂"
     },
     {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "source": "Ars Technica",
-      "published": "Tue, 08 Dec 2026 19:44:47 +0000",
-      "time": 1796759087,
-      "snippet": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "title_zh": "微软总裁表示，人工智能模型使用人类无法理解的“语言”进行对话"
-    },
-    {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "source": "MIT Tech Review",
@@ -215,15 +224,6 @@
       "time": 1796749200,
       "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a sp",
       "title_zh": "《Pokémon Go》的开发者打造了一个反映现实世界的人工智能模型"
-    },
-    {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Tech Review",
-      "published": "Mon, 07 Dec 2026 18:28:21 +0000",
-      "time": 1796668101,
-      "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Cryptography—which hides sensitive da",
-      "title_zh": "人工智能的密码学恐慌揭示了一个不会消失的沟通问题"
     }
   ]
 }
