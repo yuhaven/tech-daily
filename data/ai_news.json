@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T14:56:31+00:00",
+  "generated_at": "2026-12-13T13:38:48+00:00",
   "hn": [
     {
       "id": 50857431,
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "domain": "openai.com",
-      "points": 1577,
-      "comments": 873,
+      "points": 1732,
+      "comments": 984,
       "author": "sfkgtbor",
       "time": 1797015468,
       "title_zh": "GPT-6.3 阿斯特拉"
@@ -17,8 +17,8 @@
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "domain": "trustmebrocertificateauthority.com",
-      "points": 1128,
-      "comments": 197,
+      "points": 1153,
+      "comments": 200,
       "author": "lxe",
       "time": 1796965221,
       "title_zh": "你的儿子是开源人工智能黑客吗？"
@@ -28,52 +28,30 @@
       "title": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
       "domain": "openface.co",
-      "points": 964,
-      "comments": 185,
+      "points": 994,
+      "comments": 183,
       "author": "RachelF",
       "time": 1796979421,
       "title_zh": "OpenFace – 开源 AI 模型的永久存档"
     },
     {
-      "id": 50847856,
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "domain": "twitter.com",
-      "points": 957,
-      "comments": 493,
-      "author": "toss1",
-      "time": 1796956794,
-      "title_zh": "美国政府和前沿人工智能实验室密谋消灭开放权重人工智能模型？"
-    },
-    {
-      "id": 50841026,
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "domain": "blog.google",
-      "points": 584,
-      "comments": 294,
-      "author": "acossta",
-      "time": 1796923054,
-      "title_zh": "双子座转录1"
-    },
-    {
-      "id": 50847550,
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "domain": "twitter.com",
-      "points": 526,
-      "comments": 287,
-      "author": "hackthemack",
-      "time": 1796954315,
-      "title_zh": "克劳德试图用一种虚构的语言来隐藏自己的想法。语言学家解码它"
+      "id": 50863065,
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "domain": "danshapiro.com",
+      "points": 736,
+      "comments": 205,
+      "author": "LatentFox",
+      "time": 1797055761,
+      "title_zh": "搜索走私：人工智能通过研究来证明其观点"
     },
     {
       "id": 50855390,
       "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
       "url": "https://twitter.com/jcenters/status/2131159012800626885",
       "domain": "twitter.com",
-      "points": 476,
-      "comments": 326,
+      "points": 519,
+      "comments": 357,
       "author": "tosh",
       "time": 1797006982,
       "title_zh": "克劳德怀疑我正在从我拥有的 Kindle 图书中删除 DRM，然后自行关闭"
@@ -83,30 +61,19 @@
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
       "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "domain": "artificialanalysis.ai",
-      "points": 459,
-      "comments": 211,
+      "points": 513,
+      "comments": 236,
       "author": "waximabbax",
       "time": 1797023571,
       "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍"
-    },
-    {
-      "id": 50863065,
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "domain": "danshapiro.com",
-      "points": 377,
-      "comments": 114,
-      "author": "LatentFox",
-      "time": 1797055761,
-      "title_zh": "搜索走私：人工智能通过研究来证明其观点"
     },
     {
       "id": 50854831,
       "title": "Ask HN: Technical books for learning AI?",
       "url": "https://news.ycombinator.com/item?id=50854831",
       "domain": "news.ycombinator.com",
-      "points": 275,
-      "comments": 120,
+      "points": 360,
+      "comments": 154,
       "author": "Hack3r1729",
       "time": 1797004635,
       "title_zh": "问HN：学习AI的技术书籍？"
@@ -116,25 +83,85 @@
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "url": "https://arxiv.org/abs/2509.24372",
       "domain": "arxiv.org",
-      "points": 214,
-      "comments": 41,
+      "points": 224,
+      "comments": 42,
       "author": "mrkn1",
       "time": 1797009176,
       "title_zh": "大规模进化策略：法学硕士微调超越强化学习"
     },
     {
-      "id": 50846892,
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "domain": "github.com",
-      "points": 208,
-      "comments": 77,
-      "author": "lobo_tuerto",
-      "time": 1796949096,
-      "title_zh": "Artex：AI自主渗透测试系统"
+      "id": 50869544,
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "domain": "wsj.com",
+      "points": 183,
+      "comments": 155,
+      "author": "serdemozkan",
+      "time": 1797109202,
+      "title_zh": "据报道 OpenAI 收入大幅放缓"
+    },
+    {
+      "id": 50859956,
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "domain": "news.ycombinator.com",
+      "points": 101,
+      "comments": 136,
+      "author": "memjay",
+      "time": 1797026664,
+      "title_zh": "问 HN：为什么 Anthropic 不推出软件工厂？"
+    },
+    {
+      "id": 50819034,
+      "title": "Tensordyne is making AI more efficient using logarithms",
+      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+      "domain": "zach.be",
+      "points": 99,
+      "comments": 20,
+      "author": "JumpCrisscross",
+      "time": 1796796704,
+      "title_zh": "Tensordyne 使用对数提高 AI 效率"
+    },
+    {
+      "id": 50861666,
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "domain": "eraofai.org",
+      "points": 97,
+      "comments": 40,
+      "author": "baursha",
+      "time": 1797039276,
+      "title_zh": "Show HN：AI时代：1700年以来人工智能的开放时间表"
     }
   ],
   "media": [
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "published": "Sat, 12 Dec 2026 20:50:56 +0000",
+      "time": 1797108656,
+      "snippet": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "title_zh": "谷歌可能暂停了与数据标签初创公司 Mercor 的合作"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "published": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "time": 1797098400,
+      "snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined",
+      "title_zh": "前 OpenAI 和 Anthropic 安全内部人士请求立法者约束前雇主"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "time": 1797096475,
+      "snippet": "OpenAI reportedly missed most of its revenue targets in November.",
+      "title_zh": "据报道 OpenAI 收入大幅放缓"
+    },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -154,15 +181,6 @@
       "title_zh": "Ars 正在招聘一名高级 AI 记者——如果您就是这样的人，请申请！"
     },
     {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch",
-      "published": "Fri, 11 Dec 2026 20:57:05 +0000",
-      "time": 1797022625,
-      "snippet": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "title_zh": "SpaceX 正在其数据中心周围建造一堵 64 英尺高的墙。会停止投诉吗？"
-    },
-    {
       "title": "Why dim software factories are the way forward",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "source": "MIT Tech Review",
@@ -170,24 +188,6 @@
       "time": 1797013387,
       "snippet": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufac",
       "title_zh": "为什么昏暗的软件工厂是前进的方向"
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "source": "TechCrunch",
-      "published": "Fri, 11 Dec 2026 16:10:27 +0000",
-      "time": 1797005427,
-      "snippet": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "title_zh": "受 SpaceX 启发的热泵初创公司筹集了 3.2 亿美元来冷却数据中心"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch",
-      "published": "Fri, 11 Dec 2026 16:05:06 +0000",
-      "time": 1797005106,
-      "snippet": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon",
-      "title_zh": "性、毒品和安全许可：人工智能国有化的麻烦"
     },
     {
       "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
