@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:38:49+00:00",
+  "generated_at": "2026-12-14T14:35:29+00:00",
   "showhn": [
     {
       "title": "Show HN: I made a tiny live replica of SFO",
@@ -15,7 +15,7 @@
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
       "domain": "defyallchallenges.com",
-      "points": 553,
+      "points": 554,
       "comments": 114,
       "author": "blnkhz",
       "time": "2026-12-07T19:11:24Z",
@@ -35,8 +35,8 @@
       "title": "Show HN: I built a retro game console for my kids",
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "domain": "simedw.com",
-      "points": 400,
-      "comments": 106,
+      "points": 408,
+      "comments": 110,
       "author": "simedw",
       "time": "2026-12-10T14:04:33Z",
       "title_zh": "Show HN：我为我的孩子们打造了一台复古游戏机"
@@ -66,7 +66,7 @@
       "url": "https://github.com/weavon/weavon",
       "domain": "github.com",
       "points": 351,
-      "comments": 174,
+      "comments": 175,
       "author": "deyvium",
       "time": "2026-12-04T16:03:19Z",
       "title_zh": "显示 HN：Weavon，9.3 MB Rust 中的 99.93% Pandoc，速度提高 15-50 倍，无需 TeX 的 PDF"
@@ -95,7 +95,7 @@
       "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
       "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
       "domain": "github.com",
-      "points": 293,
+      "points": 294,
       "comments": 96,
       "author": "nonadhocproblem",
       "time": "2026-12-03T08:07:51Z",
@@ -115,7 +115,7 @@
       "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
       "url": "https://playground.archlang.uk/",
       "domain": "playground.archlang.uk",
-      "points": 273,
+      "points": 274,
       "comments": 70,
       "author": "chanmeng",
       "time": "2026-11-30T21:08:14Z",
@@ -127,8 +127,8 @@
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "domain": "hyperknot.com",
-      "points": 3104,
-      "comments": 890,
+      "points": 3113,
+      "comments": 894,
       "author": "hyperknot",
       "time": "2026-12-10T12:11:35Z",
       "title_zh": "GitHub 赞助商对 1,000 美元的捐款收取了 1,000 美元的费用"
@@ -207,8 +207,8 @@
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "domain": "impidev.substack.com",
-      "points": 2087,
-      "comments": 1007,
+      "points": 2097,
+      "comments": 1014,
       "author": "theorchid",
       "time": "2026-12-11T12:28:05Z",
       "title_zh": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的法学硕士？"

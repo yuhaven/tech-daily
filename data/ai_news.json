@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T13:38:48+00:00",
+  "generated_at": "2026-12-14T14:35:27+00:00",
   "hn": [
     {
       "id": 50857431,
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "domain": "openai.com",
-      "points": 1732,
-      "comments": 984,
+      "points": 1765,
+      "comments": 1000,
       "author": "sfkgtbor",
       "time": 1797015468,
       "title_zh": "GPT-6.3 阿斯特拉"
@@ -17,159 +17,133 @@
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "domain": "trustmebrocertificateauthority.com",
-      "points": 1153,
-      "comments": 200,
+      "points": 1162,
+      "comments": 203,
       "author": "lxe",
       "time": 1796965221,
       "title_zh": "你的儿子是开源人工智能黑客吗？"
-    },
-    {
-      "id": 50850418,
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "domain": "openface.co",
-      "points": 994,
-      "comments": 183,
-      "author": "RachelF",
-      "time": 1796979421,
-      "title_zh": "OpenFace – 开源 AI 模型的永久存档"
     },
     {
       "id": 50863065,
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "domain": "danshapiro.com",
-      "points": 736,
-      "comments": 205,
+      "points": 777,
+      "comments": 217,
       "author": "LatentFox",
       "time": 1797055761,
       "title_zh": "搜索走私：人工智能通过研究来证明其观点"
     },
     {
-      "id": 50855390,
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "domain": "twitter.com",
-      "points": 519,
-      "comments": 357,
-      "author": "tosh",
-      "time": 1797006982,
-      "title_zh": "克劳德怀疑我正在从我拥有的 Kindle 图书中删除 DRM，然后自行关闭"
+      "id": 50869724,
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "domain": "mlq.ai",
+      "points": 668,
+      "comments": 218,
+      "author": "xnx",
+      "time": 1797110318,
+      "title_zh": "AI 代理使用 303 台显示器的密钥破解 HDMI 的 HDCP 2.x 加密"
     },
     {
-      "id": 50859326,
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "domain": "artificialanalysis.ai",
-      "points": 513,
-      "comments": 236,
-      "author": "waximabbax",
-      "time": 1797023571,
-      "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍"
+      "id": 50883914,
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "domain": "kidscreen.com",
+      "points": 539,
+      "comments": 685,
+      "author": "randycupertino",
+      "time": 1797212248,
+      "title_zh": "年轻观众对人工智能制作的内容失去了兴趣"
     },
     {
-      "id": 50854831,
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "domain": "news.ycombinator.com",
-      "points": 360,
-      "comments": 154,
-      "author": "Hack3r1729",
-      "time": 1797004635,
-      "title_zh": "问HN：学习AI的技术书籍？"
+      "id": 50879862,
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "domain": "sid.ai",
+      "points": 424,
+      "comments": 277,
+      "author": "theanonymousone",
+      "time": 1797188766,
+      "title_zh": "人工智能每 15 天就编写相当于公共互联网的内容"
     },
     {
-      "id": 50855968,
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "domain": "arxiv.org",
-      "points": 224,
-      "comments": 42,
-      "author": "mrkn1",
-      "time": 1797009176,
-      "title_zh": "大规模进化策略：法学硕士微调超越强化学习"
+      "id": 50879674,
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "domain": "air.security",
+      "points": 103,
+      "comments": 71,
+      "author": "Anon84",
+      "time": 1797187669,
+      "title_zh": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延"
     },
     {
-      "id": 50869544,
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "domain": "wsj.com",
-      "points": 183,
-      "comments": 155,
-      "author": "serdemozkan",
-      "time": 1797109202,
-      "title_zh": "据报道 OpenAI 收入大幅放缓"
-    },
-    {
-      "id": 50859956,
-      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-      "url": "https://news.ycombinator.com/item?id=50859956",
-      "domain": "news.ycombinator.com",
-      "points": 101,
-      "comments": 136,
-      "author": "memjay",
-      "time": 1797026664,
-      "title_zh": "问 HN：为什么 Anthropic 不推出软件工厂？"
-    },
-    {
-      "id": 50819034,
-      "title": "Tensordyne is making AI more efficient using logarithms",
-      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-      "domain": "zach.be",
-      "points": 99,
-      "comments": 20,
-      "author": "JumpCrisscross",
-      "time": 1796796704,
-      "title_zh": "Tensordyne 使用对数提高 AI 效率"
-    },
-    {
-      "id": 50861666,
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "url": "https://eraofai.org/",
-      "domain": "eraofai.org",
-      "points": 97,
-      "comments": 40,
-      "author": "baursha",
-      "time": 1797039276,
-      "title_zh": "Show HN：AI时代：1700年以来人工智能的开放时间表"
+      "id": 50888828,
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "domain": "designboom.com",
+      "points": 23,
+      "comments": 22,
+      "author": "surprisetalk",
+      "time": 1797250810,
+      "title_zh": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频"
     }
   ],
   "media": [
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch",
-      "published": "Sat, 12 Dec 2026 20:50:56 +0000",
-      "time": 1797108656,
-      "snippet": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "title_zh": "谷歌可能暂停了与数据标签初创公司 Mercor 的合作"
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica",
+      "published": "Mon, 14 Dec 2026 12:00:59 +0000",
+      "time": 1797249659,
+      "snippet": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "title_zh": "人工智能秃鹫吞噬破产公司的残骸并享用员工数据"
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "published": "Sat, 12 Dec 2026 18:00:00 +0000",
-      "time": 1797098400,
-      "snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined",
-      "title_zh": "前 OpenAI 和 Anthropic 安全内部人士请求立法者约束前雇主"
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Tech Review",
+      "published": "Mon, 14 Dec 2026 10:00:00 +0000",
+      "time": 1797242400,
+      "snippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that the",
+      "title_zh": "医生们每小时能得到 500 美元的报酬来创建自己的人工智能克隆人"
     },
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "source": "TechCrunch",
-      "published": "Sat, 12 Dec 2026 17:27:55 +0000",
-      "time": 1797096475,
-      "snippet": "OpenAI reportedly missed most of its revenue targets in November.",
-      "title_zh": "据报道 OpenAI 收入大幅放缓"
+      "published": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "time": 1797198665,
+      "snippet": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "title_zh": "2027 年，苹果可能会推出智能眼镜和多款 iPhone"
     },
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "source": "TechCrunch",
-      "published": "Sat, 12 Dec 2026 00:11:21 +0000",
-      "time": 1797034281,
-      "snippet": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "title_zh": "Zoox联合创始人的最新项目是变形送货机器人"
+      "published": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "time": 1797190397,
+      "snippet": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "title_zh": "Claude用户最大的诉求是AI安全"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "published": "Sun, 13 Dec 2026 16:00:00 +0000",
+      "time": 1797177600,
+      "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "title_zh": "互联网上流传的人工智能维京污水还有更多内容"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "published": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "time": 1797174000,
+      "snippet": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "title_zh": "研究人员发现俄罗斯方块等视频游戏可以阻碍人工智能网络攻击"
     },
     {
       "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
@@ -190,15 +164,6 @@
       "title_zh": "为什么昏暗的软件工厂是前进的方向"
     },
     {
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "source": "Ars Technica",
-      "published": "Thu, 10 Dec 2026 19:48:22 +0000",
-      "time": 1796932102,
-      "snippet": "Panos Panay hints at smart glasses and various form factors.",
-      "title_zh": "亚马逊将于 2027 年发布移动人工智能小工具。帕奈表示，客户“想要它”。"
-    },
-    {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "source": "MIT Tech Review",
@@ -215,15 +180,6 @@
       "time": 1796826133,
       "snippet": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more effic",
       "title_zh": "预防欺诈是增长的催化剂"
-    },
-    {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "source": "MIT Tech Review",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "time": 1796749200,
-      "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a sp",
-      "title_zh": "《Pokémon Go》的开发者打造了一个反映现实世界的人工智能模型"
     }
   ]
 }
