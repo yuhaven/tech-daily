@@ -325,6 +325,7 @@ dialog::backdrop { background: #08132775; backdrop-filter: blur(4px) }
 .detail-body h2 { font-size: 23px; display: block }
 .detail-body p { margin: 14px 0 0; color: var(--copy); line-height: 1.8 }
 .detail-body .translated { font-size: 17px }
+.detail-body .original-title { border-top: 1px solid var(--edge); padding-top: 14px; font-weight: 600 }
 .detail-body .hint { color: var(--muted) }
 .detail-actions { border-top: 1px solid var(--edge); font-size: 14px; padding-block: 18px }
 .detail-actions button { display: inline-flex; gap: 6px; align-items: center; height: 38px; color: var(--copy); margin-right: 12px }

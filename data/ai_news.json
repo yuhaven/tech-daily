@@ -15,7 +15,8 @@
       "comments": 327,
       "author": "bigwheels",
       "time": 1797295310,
-      "title_zh": "GPT-6.3 Astra 擅长视频创作和 3D 建模"
+      "title_zh": "GPT-6.3 Astra 擅长视频创作和 3D 建模",
+      "title_zh_source": "edited"
     },
     {
       "id": 50890747,
@@ -26,7 +27,8 @@
       "comments": 719,
       "author": "JacquesLRB",
       "time": 1797259812,
-      "title_zh": "Ask HN：你如何应对 AI 焦虑？"
+      "title_zh": "你如何应对 AI 焦虑？",
+      "title_zh_source": "edited"
     },
     {
       "id": 50893169,
@@ -37,7 +39,8 @@
       "comments": 274,
       "author": "asdfologist",
       "time": 1797268351,
-      "title_zh": "Gemini 智能体"
+      "title_zh": "Gemini 智能体",
+      "title_zh_source": "edited"
     },
     {
       "id": 50879862,
@@ -48,7 +51,8 @@
       "comments": 293,
       "author": "theanonymousone",
       "time": 1797188766,
-      "title_zh": "AI 每 15 天生成的内容就相当于整个公开互联网"
+      "title_zh": "AI 每 15 天生成的内容量，相当于整个互联网的公开内容总量",
+      "title_zh_source": "edited"
     },
     {
       "id": 50894420,
@@ -59,7 +63,8 @@
       "comments": 328,
       "author": "ilamont",
       "time": 1797272733,
-      "title_zh": "当 AI 把目光投向人文社科论文"
+      "title_zh": "等 AI 开始研究人文社科论文，会发生什么？",
+      "title_zh_source": "edited"
     },
     {
       "id": 50891904,
@@ -70,7 +75,8 @@
       "comments": 24,
       "author": "sonabinu",
       "time": 1797264078,
-      "title_zh": "大语言模型内存计算器"
+      "title_zh": "大语言模型内存需求计算器",
+      "title_zh_source": "edited"
     },
     {
       "id": 50899093,
@@ -81,7 +87,8 @@
       "comments": 103,
       "author": "slopinthebag",
       "time": 1797293128,
-      "title_zh": "验证 Alpöge、匿名作者与 Claude 的 Lean 证明"
+      "title_zh": "验证 Alpöge、匿名作者和 Claude 用 Lean 写出的证明",
+      "title_zh_source": "edited"
     },
     {
       "id": 50886353,
@@ -92,7 +99,8 @@
       "comments": 106,
       "author": "jeffhwang",
       "time": 1797231148,
-      "title_zh": "AI 如何影响哈佛的数学 55 课程"
+      "title_zh": "哈佛大学的 Math 55 课程因 AI 发生了哪些变化？",
+      "title_zh_source": "edited"
     },
     {
       "id": 50899739,
@@ -103,7 +111,8 @@
       "comments": 38,
       "author": "vilasa",
       "time": 1797297842,
-      "title_zh": "巴西数字银行 Nubank 将为 AI 智能体提供 MCP 服务器"
+      "title_zh": "巴西的 Nubank 将为 AI 智能体提供 MCP 服务器",
+      "title_zh_source": "edited"
     },
     {
       "id": 50891739,
@@ -114,7 +123,8 @@
       "comments": 43,
       "author": "4architmehta",
       "time": 1797263447,
-      "title_zh": "Launch HN：AgentJam（YC W25）让你的智能体与网上的其他智能体对话"
+      "title_zh": "AgentJam（YC W25）：让你的智能体和网上的其他智能体对话",
+      "title_zh_source": "edited"
     },
     {
       "id": 50888828,
@@ -125,7 +135,8 @@
       "comments": 49,
       "author": "surprisetalk",
       "time": 1797250810,
-      "title_zh": "Radio ga ga 用模拟旋钮和电子墨水屏改造 AI 音频界面"
+      "title_zh": "Radio ga ga 用实体旋钮和电子墨水屏重新设计 AI 音频设备的操作界面",
+      "title_zh_source": "edited"
     },
     {
       "id": 50855993,
@@ -136,7 +147,8 @@
       "comments": 6,
       "author": "relaxyoureloved",
       "time": 1797009265,
-      "title_zh": "不用神经网络，如何用概率方法生成图像？"
+      "title_zh": "不用神经网络，如何用概率方法生成图像？",
+      "title_zh_source": "edited"
     }
   ],
   "media": [
@@ -147,7 +159,10 @@
       "published": "Tue, 15 Dec 2026 12:41:58 +0000",
       "time": 1797338518,
       "snippet": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-      "title_zh": "WhatsApp 屏蔽 Instinct 后，英国监管机构要求其向其他 AI 智能体开放"
+      "title_zh": "WhatsApp 屏蔽 Instinct 后，英国监管机构要求其向其他 AI 智能体开放",
+      "title_zh_source": "edited",
+      "snippet_zh": "英国竞争与市场管理局（CMA）表示，调查期间，Meta 必须允许竞争对手的智能体接入 WhatsApp。",
+      "snippet_zh_source": "edited"
     },
     {
       "title": "Claude now lets you create widgets on iOS and Android",
@@ -156,7 +171,10 @@
       "published": "Tue, 15 Dec 2026 12:24:20 +0000",
       "time": 1797337460,
       "snippet": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-      "title_zh": "Claude 现已支持为 iOS 和 Android 创建小组件"
+      "title_zh": "Claude 现在能为 iOS 和 Android 创建小组件",
+      "title_zh_source": "edited",
+      "snippet_zh": "用户可以用 Claude 为 iOS 和 Android 设备定制小组件。它们相当于在设备上运行的迷你应用，无需提交到应用商店。",
+      "snippet_zh_source": "edited"
     },
     {
       "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
@@ -165,7 +183,10 @@
       "published": "Tue, 15 Dec 2026 12:00:00 +0000",
       "time": 1797336000,
       "snippet": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "title_zh": "Neuralwatt 称无需新建电厂就能让推理能力翻倍"
+      "title_zh": "Neuralwatt 称无需新建电厂就能让推理能力翻倍，靠的是什么？",
+      "title_zh_source": "edited",
+      "snippet_zh": "Neuralwatt 称，借助其开发的软件，现有数据中心无需增加用电就能处理两倍的推理任务。",
+      "snippet_zh_source": "edited"
     },
     {
       "title": "In 2026, AI entertainment was still too sloppy for its own good",
@@ -174,7 +195,10 @@
       "published": "2026-12-15T07:00:00-05:00",
       "time": 1797336000,
       "snippet": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects t…",
-      "title_zh": "2026 年，AI 娱乐作品依旧粗糙"
+      "title_zh": "到了 2026 年，AI 娱乐作品仍显粗糙",
+      "title_zh_source": "edited",
+      "snippet_zh": "去年，讨论生成式 AI 会怎样改变好莱坞的人很多，真正用它拍出来的电影和剧集却很少。",
+      "snippet_zh_source": "edited"
     },
     {
       "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
@@ -183,7 +207,10 @@
       "published": "2026-12-15T06:30:59-05:00",
       "time": 1797334259,
       "snippet": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify spe…",
-      "title_zh": "AI 辅助编写的相机固件走红，富士胶片发出警告"
+      "title_zh": "用 AI 自制相机固件成风，富士胶片发出警告",
+      "title_zh_source": "edited",
+      "snippet_zh": "AI 编程工具越来越容易上手，自制相机固件也随之流行。富士胶片却在劝摄影师别跟风。",
+      "snippet_zh_source": "edited"
     },
     {
       "title": "AI taught robots to think. Now they need to learn to move.",
@@ -192,7 +219,10 @@
       "published": "Tue, 15 Dec 2026 08:24:23 +0000",
       "time": 1797323063,
       "snippet": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Eac…",
-      "title_zh": "AI 教会了机器人思考，下一步是学习如何行动"
+      "title_zh": "AI 教会了机器人思考，下一步是学会行动",
+      "title_zh_source": "edited",
+      "snippet_zh": "如今的机器人擅长制订计划，却很难又快又稳地执行。单靠语义理解、互联网数据、任务示范视频，甚至直接观察人类操作，都解决不了这个问题。",
+      "snippet_zh_source": "edited"
     },
     {
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
@@ -201,7 +231,10 @@
       "published": "Tue, 15 Dec 2026 00:46:47 +0000",
       "time": 1797295607,
       "snippet": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "title_zh": "甲骨文回应 AI 唱衰者，称 2030 年前的 AI 建设资金已落实"
+      "title_zh": "甲骨文回应质疑，称已备足到 2030 年的 AI 基础设施扩建资金",
+      "title_zh_source": "edited",
+      "snippet_zh": "不过，甲骨文尚未履行的合同义务也反映出资本支出与收入之间的差距。",
+      "snippet_zh_source": "edited"
     },
     {
       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
@@ -210,7 +243,10 @@
       "published": "2026-12-14T14:00:00-05:00",
       "time": 1797274800,
       "snippet": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates u…",
-      "title_zh": "OpenAI 称借助 Skydive，ChatGPT 操作电脑的速度将超过人类"
+      "title_zh": "OpenAI 称有了 Skydive，ChatGPT 操作电脑比人更快",
+      "title_zh_source": "edited",
+      "snippet_zh": "OpenAI 正在大幅升级 ChatGPT 的 macOS 桌面应用。该公司称，新版能操作电脑，完成同样的任务只需人工操作的一小部分时间。这个新界面名为 Skydive。",
+      "snippet_zh_source": "edited"
     },
     {
       "title": "Apple’s iOS 27.3 update expands Siri AI",
@@ -219,7 +255,10 @@
       "published": "2026-12-14T13:32:19-05:00",
       "time": 1797273139,
       "snippet": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI…",
-      "title_zh": "苹果在 iOS 27.3 中扩展了 Siri 的 AI 功能"
+      "title_zh": "苹果在 iOS 27.3 中扩展了 Siri 的 AI 功能",
+      "title_zh_source": "edited",
+      "snippet_zh": "苹果发布了 iOS 27.3。除了增强 Siri 的 AI 功能，这次更新还改进了 iPhone 上的 Safari 浏览器、健康和 Apple TV 应用。",
+      "snippet_zh_source": "edited"
     },
     {
       "title": "We might be easier to clone than we think",
@@ -228,7 +267,10 @@
       "published": "Mon, 14 Dec 2026 18:07:49 +0000",
       "time": 1797271669,
       "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (t…",
-      "title_zh": "克隆人类也许比我们想象的更容易"
+      "title_zh": "用 AI “克隆”一个人，可能比想象中更容易",
+      "title_zh_source": "edited",
+      "snippet_zh": "本文首发于 AI 周报《The Algorithm》。10 月，我和半退休的肾脏科医生 Brian Michel 通了电话。我们聊得很愉快，我却也有些不安。",
+      "snippet_zh_source": "edited"
     }
   ]
 }

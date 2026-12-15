@@ -17,7 +17,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
+    env:
+      PULSE_MODEL: ${{ vars.PULSE_MODEL || 'qwen3:4b' }}
+      PULSE_PUBLIC_FALLBACK: ${{ vars.PULSE_PUBLIC_FALLBACK || '1' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -29,6 +32,15 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           node --check web/reader.js
+
+      - name: Prepare local Chinese translation model
+        if: env.PULSE_MODEL != 'off'
+        timeout-minutes: 5
+        continue-on-error: true
+        run: |
+          docker run -d --name pulse-ollama -p 127.0.0.1:11434:11434 ollama/ollama
+          curl --fail --retry 8 --retry-connrefused --retry-delay 2 http://127.0.0.1:11434/api/version
+          docker exec pulse-ollama ollama pull "$PULSE_MODEL"
 
       - name: Collect data & generate site
         run: |

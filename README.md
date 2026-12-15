@@ -47,19 +47,45 @@ python scripts/generate_site.py
 
 页面日期和更新时间采用最近一次成功采集的北京时间。每组数据保留采集时间，复用旧数据时在页面上方标明。新闻发布时间和采集时间分开展示。旧版快照没有分组时间时使用 `generated_at`。
 
-采集器会向 Google 翻译或备用服务 MyMemory 提交公开标题及项目描述。原文未变化时会优先复用上期译文。每次只缓存当期项目的 GitHub 头像，无法获取时显示 GitHub 图标。公开来源内容与商标归原作者及权利人所有。
+每次只缓存当期项目的 GitHub 头像，无法获取时显示 GitHub 图标。公开来源内容与商标归原作者及权利人所有。
+
+## 中文翻译与校订
+
+翻译在生成快照时完成。阅读网页和运行 `generate_site.py` 都不会调用翻译服务。
+
+1. 项目简介参考仓库名，新闻标题参考摘要、网址中的主题词或域名，媒体摘要参考标题。明显的双语简介会优先使用作者给出的中文。文件名、纯版本号和已有中文的内容不强制翻译。
+2. 采集器尝试连接本机 `127.0.0.1:11434` 的 [Ollama Chat API](https://docs.ollama.com/api/chat)。本机默认使用已安装的 `qwen3:8b`，脚本不会自动给个人电脑安装模型。
+3. 检查译文中的部分产品名、数字、币种、单位、倍率上限、否定和疑问语气。有问题的条目单独重试一次。检查只能发现部分问题，不能保证语义或事实准确。
+4. 当模型不可用或译文不合格时，优先保留通过检查的缓存。默认允许把仍缺译文的公开内容交给 Google 翻译和 MyMemory，二者返回的译文也需通过检查。全部失败时页面显示原文。
+
+无需重新采集即可更新翻译。下面的命令读写现有快照并重新生成网页，保留原始时间戳。
+
+```sh
+python scripts/translate.py
+```
+
+| 环境变量或 GitHub Actions 仓库变量 | 用途 |
+| --- | --- |
+| `PULSE_MODEL` | 本机默认 `qwen3:8b`，每日工作流默认 [`qwen3:4b`](https://ollama.com/library/qwen3:4b)。填 `off` 跳过模型，工作流也不会启动容器 |
+| `PULSE_PUBLIC_FALLBACK` | 默认 `1`。设为 `0` 可关闭两个公共翻译接口，仅使用已配模型和缓存 |
+
+每日工作流通过 [Ollama 容器](https://docs.ollama.com/docker) 在临时运行器上加载模型。模型准备限时 5 分钟，可能增加构建耗时。准备失败时继续采集。普通拉取请求检查不下载任何模型。
+
+快照在 `title_zh`、`description_zh` 和 `snippet_zh` 旁记录对应的 `*_zh_source`。修订译文后把对应来源设为 `edited`，运行 `python scripts/translate.py` 同步各榜单。相同原文和上下文优先保留校订稿。自动翻译缓存带版本和引擎标识，修改翻译规则后可递增 `translation.VERSION` 让旧机器译文重新生成。
 
 ## 维护与发布
 
 | 文件 | 职责 |
 | --- | --- |
-| [scripts/common.py](scripts/common.py) | HTTP 超时和重试、去重、翻译复用、分组回退和原子写入 |
+| [scripts/common.py](scripts/common.py) | HTTP 超时和重试、去重、分组回退和原子写入 |
+| [scripts/translation.py](scripts/translation.py) | 按内容类型翻译、质量检查、重试与缓存 |
+| [scripts/translate.py](scripts/translate.py) | 在保留快照时间的前提下重译并构建页面 |
 | [scripts/generate_site.py](scripts/generate_site.py) | 校验链接、整理时间和展示字段、嵌入资源、生成静态备用列表 |
 | [web/page.html](web/page.html) | 页面结构、导航、筛选器和对话框 |
 | [web/reader.css](web/reader.css) | 颜色、排版、深色模式和响应式断点 |
 | [web/reader.js](web/reader.js) | 浏览、筛选、搜索、收藏和键盘交互 |
 | [web/ASSETS.md](web/ASSETS.md) | 图标与背景素材来源 |
-| [tests/test_pipeline.py](tests/test_pipeline.py) | 离线回归测试 |
+| [采集与构建测试](tests/test_pipeline.py)、[翻译测试](tests/test_translation.py) | 离线回归测试 |
 
 编辑源码后重新生成并一并提交 `index.html`。请勿直接编辑构建结果。离线测试不修改仓库快照。
 

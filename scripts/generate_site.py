@@ -87,6 +87,7 @@ def normalize(item, group):
         record.update(
             time=timestamp(item.get("time")), source=item.get("source") or "Hacker News",
             domain=item.get("domain") or "", excerpt=item.get("snippet") or "",
+            excerptZh=item.get("snippet_zh") or "",
             points=number(item.get("points")), comments=number(item.get("comments")),
             id=number(item.get("id")),
         )

@@ -1,6 +1,7 @@
 """Offline regression tests. Network calls are replaced with source fixtures."""
 
 import json
+import os
 import re
 import sys
 import tempfile
@@ -15,6 +16,7 @@ import collect_news as news
 import collect_tools as tools
 import common
 import generate_site as site
+import translation
 
 
 class Collectors(unittest.TestCase):
@@ -96,9 +98,9 @@ class Collectors(unittest.TestCase):
         self.assertEqual(rows[0]["domain"], "example.org")
 
     def test_translation_glossary_requires_original_term(self):
-        self.assertEqual(common.clean_translation("LLMs", "法学硕士"), "大语言模型")
-        self.assertEqual(common.clean_translation("Law degree", "法学硕士"), "法学硕士")
-        self.assertEqual(common.clean_translation("Codex skills", "法典技能"), "Codex技能")
+        self.assertEqual(translation.clean_translation("LLMs", "法学硕士"), "大语言模型")
+        self.assertEqual(translation.clean_translation("Law degree", "法学硕士"), "法学硕士")
+        self.assertEqual(translation.clean_translation("Codex skills", "法典技能"), "Codex 技能")
 
     def test_http_retries_once(self):
         with patch("urllib.request.urlopen", side_effect=TimeoutError) as opener, patch("time.sleep"):
@@ -109,6 +111,7 @@ class Collectors(unittest.TestCase):
 
 class Snapshots(unittest.TestCase):
     def setUp(self):
+        self.enterContext(patch.dict(os.environ, PULSE_MODEL="off", PULSE_PUBLIC_FALLBACK="1"))
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name)
@@ -122,7 +125,7 @@ class Snapshots(unittest.TestCase):
             "media": [],
         }
         common.write_json(self.path, previous)
-        with patch.object(common, "translate", return_value="译文") as translate:
+        with patch.object(translation, "public_translation", return_value="译文") as translate:
             for _ in range(2):
                 common.save_groups("news.json", {
                     "hn": [], "media": [{"title": "new", "url": "https://example.org/new"}],
@@ -135,7 +138,7 @@ class Snapshots(unittest.TestCase):
         self.assertIn("沿用", site.build_page({}, current, {}))
 
     def test_nested_reuse_and_recovery(self):
-        with patch.object(common, "translate", return_value="译文") as translate:
+        with patch.object(translation, "public_translation", return_value="译文") as translate:
             groups = {"daily": [{"description": "one"}], "weekly": [{"description": "one"}]}
             common.save_groups("news.json", groups, nested=True)
             old = common.read_json(self.path)

@@ -50,10 +50,19 @@
 
   function readSaved() {
     const saved = new Map();
+    const today = Object.values(groups).flat();
     try {
       for (const item of JSON.parse(read('saved') || '[]')) {
-        if (item && Object.hasOwn(groups, item.group) && typeof item.title === 'string'
-            && typeof item.url === 'string' && safeLink(item.url)) saved.set(item.url, item);
+        if (!item || !Object.hasOwn(groups, item.group) || typeof item.title !== 'string'
+            || typeof item.url !== 'string' || !safeLink(item.url)) continue;
+        // Keep the historical stats and only refresh copy for an identical original.
+        const match = today.find(row => row.url === item.url && row.title === item.title
+          && row.description === item.description && row.excerpt === item.excerpt);
+        if (match) {
+          item.zh = match.zh;
+          item.excerptZh = match.excerptZh;
+        }
+        saved.set(item.url, item);
       }
     } catch { /* Storage can be disabled or contain an older format. */ }
     return saved;
@@ -120,8 +129,7 @@
     const original = isRepo(item) ? item.description : item.title;
     const translated = item.zh && item.zh !== original;
     if (mode === 'original' || !translated) return [original];
-    const zh = item.group === 'showhn' ? item.zh.replace(/^(Show|显示) HN[：:]\s*/i, '') : item.zh;
-    return mode === 'both' ? [zh, original] : [zh];
+    return mode === 'both' ? [item.zh, original] : [item.zh];
   }
 
   function metric(name, label, title) {
@@ -314,11 +322,15 @@
     current = item;
     $('.dialog-head .hint', detail).textContent = item.source === 'search'
       ? 'GitHub Search · ' + periods[item.group] + '新建' : labels[item.group];
-    const title = node('h2', '', item.title);
+    const showChinese = mode !== 'original';
+    const translatedTitle = showChinese && !isRepo(item) && item.zh;
+    const title = node('h2', '', translatedTitle || item.title);
     title.id = 'detail-title';
     const body = $('.detail-body', detail);
     body.replaceChildren(title);
-    if (item.zh && mode !== 'original') body.append(node('p', 'translated', item.zh));
+    if (showChinese && item.description && item.zh) body.append(node('p', 'translated', item.zh));
+    if (showChinese && item.excerptZh) body.append(node('p', '', item.excerptZh));
+    if (translatedTitle) body.append(node('p', 'original-title', item.title));
     if (item.description || item.excerpt) body.append(node('p', '', item.description || item.excerpt));
     if (item.domain) body.append(node('p', 'hint', item.domain));
     body.append(meta(item));
@@ -338,7 +350,7 @@
   function search() {
     const words = query.value.trim().toLowerCase().split(/\s+/);
     const list = unique([...Object.values(groups).flat(), ...saved.values()].filter(item => {
-      const haystack = [item.title, item.description, item.zh, item.excerpt, item.language,
+      const haystack = [item.title, item.description, item.zh, item.excerpt, item.excerptZh, item.language,
         item.source, item.domain, labels[item.group]].join(' ').toLowerCase();
       return words.every(word => haystack.includes(word));
     }));
