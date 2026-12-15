@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T13:27:42+00:00",
+  "generated_at": "2026-12-15T19:42:12+00:00",
   "updated_at": {
-    "showhn": "2026-12-15T13:27:42+00:00",
-    "hot": "2026-12-15T13:27:42+00:00"
+    "showhn": "2026-12-15T19:42:12+00:00",
+    "hot": "2026-12-15T19:42:12+00:00"
   },
   "stale": [],
   "showhn": [
@@ -47,7 +47,7 @@
       "title": "Show HN: I built a retro game console for my kids",
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "domain": "simedw.com",
-      "points": 409,
+      "points": 410,
       "comments": 111,
       "author": "simedw",
       "time": "2026-12-10T14:04:33Z",
@@ -158,7 +158,7 @@
       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "domain": "hyperknot.com",
       "points": 3114,
-      "comments": 894,
+      "comments": 897,
       "author": "hyperknot",
       "time": "2026-12-10T12:11:35Z",
       "title_zh": "一笔 1,000 美元的捐款，GitHub Sponsors 收了 1,000 美元手续费",
@@ -241,8 +241,8 @@
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "domain": "api-docs.deepseek.com",
-      "points": 2241,
-      "comments": 942,
+      "points": 2306,
+      "comments": 984,
       "author": "dares2573",
       "time": "2026-12-14T12:40:17Z",
       "title_zh": null,
@@ -265,7 +265,7 @@
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "domain": "impidev.substack.com",
-      "points": 2099,
+      "points": 2103,
       "comments": 1023,
       "author": "theorchid",
       "time": "2026-12-11T12:28:05Z",
