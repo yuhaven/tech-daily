@@ -97,3 +97,5 @@ node --check web/reader.js
 Node 仅用于可选的本地语法检查。[代码检查](.github/workflows/checks.yml)会在拉取请求和主分支推送时执行测试，并检查生成结果是否同步。
 
 [每日工作流](.github/workflows/daily.yml)计划在北京时间每天 08:30 运行，也可手动触发。实际时间以任务完成为准。通过检查后采集、构建并提交快照，历史保存在 Git 中。Pages 发布目录仅包含生成的 `index.html`。若没有任何可用条目，构建中止并保留上次页面。
+
+只发布已校订的快照时，在 GitHub Actions 的「Daily build & deploy」中选择 `main`，勾选「仅发布仓库里的快照」再运行。此模式跳过采集和翻译，核对构建结果与已提交的页面一致后发布，不影响次日定时更新。

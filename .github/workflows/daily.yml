@@ -3,7 +3,12 @@ name: Daily build & deploy
 on:
   schedule:
     - cron: "30 0 * * *" # UTC 00:30 = Beijing 08:30
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      publish_snapshot:
+        description: "仅发布仓库里的快照，跳过重新采集和翻译"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -34,7 +39,7 @@ jobs:
           node --check web/reader.js
 
       - name: Prepare local Chinese translation model
-        if: env.PULSE_MODEL != 'off'
+        if: ${{ !inputs.publish_snapshot && env.PULSE_MODEL != 'off' }}
         timeout-minutes: 5
         continue-on-error: true
         run: |
@@ -42,16 +47,25 @@ jobs:
           curl --fail --retry 8 --retry-connrefused --retry-delay 2 http://127.0.0.1:11434/api/version
           docker exec pulse-ollama ollama pull "$PULSE_MODEL"
 
-      - name: Collect data & generate site
+      - name: Collect data
+        if: ${{ !inputs.publish_snapshot }}
         run: |
           python scripts/collect_github.py
           python scripts/collect_news.py
           python scripts/collect_tools.py
+
+      - name: Generate site
+        run: |
           python scripts/generate_site.py
           mkdir -p _site
           cp index.html _site/
 
+      - name: Verify the committed snapshot
+        if: inputs.publish_snapshot
+        run: git diff --exit-code --stat -- index.html
+
       - name: Commit daily snapshot
+        if: ${{ !inputs.publish_snapshot }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
