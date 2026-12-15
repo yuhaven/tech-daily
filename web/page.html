@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="每天聚合 GitHub 趋势、AI 前沿报道和 Hacker News 开发者工具。支持中英对照阅读与本地收藏。">
+  <meta name="color-scheme" content="light dark">
+  <title>Daily Tech Pulse · 每日技术情报</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,$favicon">
+  <script>
+    try {
+      if (localStorage.getItem('pulse.theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <style>$css</style>
+  <noscript><style>.interactive, main > section {display:none} main {display:block}</style></noscript>
+</head>
+<body>
+<!-- Icons from Simple Icons and Lucide.
+$license-->
+$icons
+<a href="#content" class="skip">跳到正文</a>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#overview"><span>@icon(activity)</span>Daily Tech Pulse</a>
+    <nav aria-label="内容导航" class="interactive">
+      <a href="#overview">每日速览</a>
+      <a href="#github">GitHub 趋势</a>
+      <a href="#news">AI 前沿</a>
+      <a href="#tools">技术与工具</a>
+      <a href="#saved">@icon(bookmark)我的收藏<span id="saved-count"></span></a>
+    </nav>
+    <div class="actions interactive">
+      <button id="search" aria-label="搜索全部内容" aria-keyshortcuts="/" title="搜索全部内容 (/)">
+        @icon(search)<span>搜索情报</span><kbd>/</kbd>
+      </button>
+      <details id="language" class="popover">
+        <summary class="square" aria-label="阅读语言" title="阅读语言">@icon(languages)</summary>
+        <div class="menu" role="group" aria-label="阅读语言">
+          <button data-mode="zh">中文优先 @icon(check)</button>
+          <button data-mode="both">中英对照 @icon(check)</button>
+          <button data-mode="original">仅原文 @icon(check)</button>
+        </div>
+      </details>
+      <button class="square" id="theme" aria-label="切换深色模式">@icon(moon)@icon(sun)</button>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <div id="brief" class="brief" style="--wave:url(data:image/webp;base64,$wave)">
+    <div class="date">@icon(calendar-days)$date<span>$weekday</span></div>
+    <h1>每日技术情报</h1>
+    <div class="counts">
+      <a href="#github"><b>$repos</b> 个开源项目</a>
+      <a href="#news"><b>$news</b> 条 AI 动态</a>
+      <a href="#tools"><b>$tools</b> 条工具与讨论</a>
+    </div>
+    <span class="updated" title="最近一次成功采集时间（北京时间）">$clock</span>
+  </div>
+  $warning
+  <main id="content" tabindex="-1">
+    <section id="repos" aria-labelledby="repo-title">
+      <div class="panel-head">
+        <h2 id="repo-title">@icon(github)GitHub 趋势</h2>
+        <div class="segments" role="group" aria-label="GitHub 榜单周期">
+          <button data-period="daily">今日</button>
+          <button data-period="weekly">本周</button>
+          <button data-period="monthly">本月</button>
+        </div>
+        <details id="filter" class="popover">
+          <summary class="square" title="筛选和排序" aria-label="筛选和排序">@icon(sliders-horizontal)</summary>
+          <div class="menu">
+            <label>编程语言<select id="lang"></select></label>
+            <label>排列顺序
+              <select id="order">
+                <option value="source">来源排名</option>
+                <option value="growth">新增 Star 最多</option>
+                <option value="stars">累计 Star 最多</option>
+              </select>
+            </label>
+            <div class="filter-actions"><button id="reset">重置</button><button id="done" class="primary">完成</button></div>
+          </div>
+        </details>
+      </div>
+      <div id="filter-status" class="context" hidden></div>
+      <div class="entries"></div>
+      <a class="all-repos" href="#github">查看完整榜单 @icon(arrow-right)</a>
+    </section>
+    <div class="side interactive">
+      <section id="ai" aria-labelledby="ai-title">
+        <div class="panel-head">
+          <h2 id="ai-title">@icon(sparkles)AI 前沿</h2>
+          <a class="more" href="#news" aria-label="查看全部 AI 前沿">查看全部 @icon(arrow-right)</a>
+          <div class="segments" role="group" aria-label="AI 新闻来源">
+            <button data-list="news">全部</button>
+            <button data-list="hn">社区热议</button><button data-list="media">媒体报道</button>
+          </div>
+        </div>
+        <div class="entries"></div>
+      </section>
+      <section id="tech" aria-labelledby="tech-title">
+        <div class="panel-head">
+          <h2 id="tech-title">@icon(boxes)技术与工具</h2>
+          <a class="more" href="#tools" aria-label="查看全部技术与工具">查看全部 @icon(arrow-right)</a>
+          <div class="segments" role="group" aria-label="技术与工具分类">
+            <button data-list="tools">全部</button>
+            <button data-list="showhn">Show HN</button><button data-list="hot">热门讨论</button>
+          </div>
+        </div>
+        <p class="context">近 30 天 · 各榜单按 Hacker News 得分排序</p>
+        <div class="entries"></div>
+      </section>
+    </div>
+    <section id="bookmarks" aria-labelledby="saved-title" hidden>
+      <div class="panel-head">
+        <h2 id="saved-title">@icon(bookmark)我的收藏</h2>
+        <span class="hint">仅保存在此浏览器</span>
+      </div>
+      <div class="entries"></div>
+    </section>
+    <noscript>$fallback</noscript>
+  </main>
+  <footer>
+    <p>$date $clock · 数据来自 GitHub、Hacker News 和科技媒体。中文机译仅供参考，时间为北京时间。</p>
+    <a href="https://github.com/yuhaven/tech-daily" target="_blank" rel="noopener noreferrer">@icon(github)项目源码</a>
+    <a href="#top" id="back">回到顶部 @icon(arrow-up)</a>
+  </footer>
+</div>
+<dialog id="finder" aria-label="搜索全部内容">
+  <form class="searchbar">
+    @icon(search)
+    <input id="query" type="search" aria-label="搜索关键词" placeholder="搜索项目、技术、媒体或关键词" autocomplete="off" autofocus>
+    <button class="cancel" type="button" data-close aria-label="关闭搜索">取消</button>
+  </form>
+  <p id="results-status" class="hint" role="status"></p>
+  <div class="entries"></div>
+</dialog>
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="dialog-head"><span class="hint"></span><button class="square" data-close aria-label="关闭详情">@icon(x)</button></div>
+  <div class="detail-body"></div>
+  <div class="detail-actions">
+    <button id="copy">@icon(link-2)复制链接</button>
+    <button id="save-detail">@icon(bookmark)<span>收藏</span></button>
+    <a class="primary" target="_blank" rel="noopener noreferrer">打开原文 @icon(arrow-up-right)</a>
+  </div>
+  <div class="feedback" role="status"></div>
+</dialog>
+<div id="notice" role="status"></div>
+<span class="sr" id="announce" role="status"></span>
+<script type="application/json" id="data">$payload</script>
+<script>$js</script>
+</body>
+</html>

@@ -1,17 +1,14 @@
 """Collect AI news: Hacker News top stories (points = heat) + major media RSS."""
 
+import html
 import re
-import sys
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
-from pathlib import Path
 from urllib.parse import urlparse
 
 import common
-
-sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 HN_TOP_URL = "https://hacker-news.firebaseio.com/v0/topstories.json"
 HN_ITEM_URL = "https://hacker-news.firebaseio.com/v0/item/{}.json"
@@ -36,7 +33,7 @@ AI_KEYWORDS = [
     r"anthropic",
     r"claude",
     r"gpt-?\d?",
-    r"\bllm\b",
+    r"\bllms?\b",
     r"large language model",
     r"language model",
     r"machine learning",
@@ -46,7 +43,7 @@ AI_KEYWORDS = [
     r"gemini",
     r"deepmind",
     r"transformer",
-    r"agent(s)?\b",
+    r"\bagents?\b(?!\s+orange\b)",
     r"chatbot",
     r"stable diffusion",
     r"diffusion model",
@@ -77,7 +74,7 @@ def is_ai(text):
 
 def fetch_hit(item_id):
     try:
-        return common.fetch_json(HN_ITEM_URL.format(item_id))
+        return common.fetch_json(HN_ITEM_URL.format(item_id), timeout=5)
     except Exception:  # noqa: BLE001
         return None
 
@@ -92,17 +89,17 @@ def collect_hn_ai():
     with ThreadPoolExecutor(max_workers=10) as pool:
         raw = list(pool.map(fetch_hit, ids))
     for item in raw:
-        if not item or item.get("type") != "story":
+        if not isinstance(item, dict) or item.get("type") != "story" or not item.get("id"):
+            continue
+        if item.get("dead") or item.get("deleted"):
             continue
         title = (item.get("title") or "").strip()
         if not title or not is_ai(title):
             continue
         url = item.get("url") or HN_DISCUSS.format(item["id"])
-        domain = ""
-        try:
-            domain = urlparse(url).netloc.removeprefix("www.")
-        except ValueError:
-            pass
+        if not common.valid_url(url):
+            continue
+        domain = urlparse(url).netloc.removeprefix("www.")
         items.append(
             {
                 "id": item["id"],
@@ -116,100 +113,76 @@ def collect_hn_ai():
             }
         )
     items.sort(key=lambda x: x["points"], reverse=True)
-    return items[:TOP_AI_RESULTS]
+    return common.distinct(items, TOP_AI_RESULTS)
 
 
 def strip_html(text):
     text = re.sub(r"<[^>]+>", " ", text or "")
-    return re.sub(r"\s+", " ", text).strip()
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def parse_date(text):
+    try:
+        dt = parsedate_to_datetime(text)
+    except (TypeError, ValueError, OverflowError):
+        try:
+            dt = datetime.fromisoformat(text)
+        except ValueError:
+            return 0
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return int(dt.timestamp())
 
 
 def parse_feed(name, feed_url):
+    """RSS 2.0 and Atom (including default namespaces and alternate links)."""
     try:
-        xml_text = common.http_text(feed_url)
-        root = ET.fromstring(xml_text)
-    except Exception as exc:  # noqa: BLE001
-        print(f"[news] feed {name} failed: {exc}")
-        return []
-    items = []
-    for item in root.iter("item"):
-        title = (item.findtext("title") or "").strip()
-        link = (item.findtext("link") or "").strip()
-        if not title or not link:
-            continue
-        if name == "Ars Technica" and not is_ai(title):
-            continue
-        pub = (item.findtext("pubDate") or "").strip()
-        ts = 0
-        try:
-            ts = int(parsedate_to_datetime(pub).timestamp())
-        except (TypeError, ValueError):
-            pass
-        items.append(
-            {
+        root = ET.fromstring(common.http_text(feed_url))
+        items = []
+        for entry in root.iter():
+            if entry.tag.split("}")[-1] not in {"item", "entry"}:
+                continue
+            fields = {}
+            for node in entry:
+                key = node.tag.split("}")[-1]
+                if key == "link" and node.get("rel", "alternate") != "alternate":
+                    continue
+                fields[key] = (node.get("href") or "".join(node.itertext())).strip()
+            title = strip_html(fields.get("title"))
+            link = fields.get("link")
+            if not title or not common.valid_url(link):
+                continue
+            if name == "Ars Technica" and not is_ai(title):
+                continue
+            pub = fields.get("pubDate") or fields.get("published") or fields.get("updated", "")
+            snippet = strip_html(fields.get("description") or fields.get("summary"))
+            items.append({
                 "title": title,
                 "url": link,
                 "source": name,
                 "published": pub,
-                "time": ts,
-                "snippet": strip_html(item.findtext("description") or "")[:180],
-            }
-        )
-    return items[:MEDIA_PER_SOURCE]
+                "time": parse_date(pub),
+                "snippet": snippet[:240].rstrip() + ("…" if len(snippet) > 240 else ""),
+            })
+        items.sort(key=lambda item: item["time"], reverse=True)
+        return common.distinct(items, MEDIA_PER_SOURCE)
+    except Exception as exc:
+        print(f"[news] feed {name} failed: {exc}")
+        return []
 
 
 def collect_media():
-    all_items = []
-    seen = set()
-    for name, url in FEEDS:
-        for item in parse_feed(name, url):
-            if item["url"] in seen:
-                continue
-            seen.add(item["url"])
-            all_items.append(item)
-    all_items.sort(key=lambda x: x["time"], reverse=True)
-    return all_items[:MEDIA_TOTAL]
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        lists = pool.map(lambda feed: parse_feed(*feed), FEEDS)
+        stories = [item for group in lists for item in group]
+    stories.sort(key=lambda item: item["time"], reverse=True)
+    return common.distinct(stories, MEDIA_TOTAL)
 
 
 def main():
-    hn = collect_hn_ai()
-    print(f"[news] HN AI stories: {len(hn)}")
-    media = collect_media()
-    print(f"[news] media stories: {len(media)}")
-
-    # Reuse translations from the previous run when titles are unchanged.
-    previous = common.read_json(common.DATA / "ai_news.json")
-    cache = {}
-    for item in previous.get("hn", []) + previous.get("media", []):
-        title = item.get("title")
-        zh = item.get("title_zh")
-        if title and zh:
-            cache[title] = zh
-
-    translated = 0
-    for item in hn + media:
-        title = item.get("title")
-        if not title:
-            item["title_zh"] = None
-            continue
-        if title in cache:
-            item["title_zh"] = cache[title]
-            continue
-        zh = common.translate(title)
-        cache[title] = zh
-        item["title_zh"] = zh
-        if zh:
-            translated += 1
-    print(f"[news] translated: {translated}")
-
-    common.write_json(
-        common.DATA / "ai_news.json",
-        {
-            "generated_at": common.now_iso(),
-            "hn": hn,
-            "media": media,
-        },
-    )
+    groups = {"hn": collect_hn_ai(), "media": collect_media()}
+    print(f"[news] HN: {len(groups['hn'])}, media: {len(groups['media'])}")
+    common.save_groups("ai_news.json", groups)
 
 
 if __name__ == "__main__":

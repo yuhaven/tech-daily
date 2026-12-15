@@ -25,12 +25,19 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Run offline checks
+        run: |
+          python -m unittest discover -s tests -v
+          node --check web/reader.js
+
       - name: Collect data & generate site
         run: |
           python scripts/collect_github.py
           python scripts/collect_news.py
           python scripts/collect_tools.py
           python scripts/generate_site.py
+          mkdir -p _site
+          cp index.html _site/
 
       - name: Commit daily snapshot
         run: |
@@ -46,7 +53,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment

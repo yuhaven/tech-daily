@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-14T14:35:29+00:00",
+  "generated_at": "2026-12-15T13:27:42+00:00",
+  "updated_at": {
+    "showhn": "2026-12-15T13:27:42+00:00",
+    "hot": "2026-12-15T13:27:42+00:00"
+  },
+  "stale": [],
   "showhn": [
     {
+      "id": 50681616,
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
       "domain": "tinysfo.com",
@@ -12,16 +18,18 @@
       "title_zh": "Show HN：我制作了一个旧金山国际机场的微型实时模型"
     },
     {
+      "id": 50799160,
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
       "domain": "defyallchallenges.com",
       "points": 554,
-      "comments": 114,
+      "comments": 115,
       "author": "blnkhz",
       "time": "2026-12-07T19:11:24Z",
       "title_zh": "Show HN：我在一件3美元的T恤上发现了一个失效的微软网址，并将其注册了"
     },
     {
+      "id": 50667726,
       "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
       "url": "https://bouncemarket.minhanhday.com/",
       "domain": "bouncemarket.minhanhday.com",
@@ -32,16 +40,18 @@
       "title_zh": "Show HN：bouncemarket——一款关于弹跳球的实时预测市场游戏"
     },
     {
+      "id": 50838363,
       "title": "Show HN: I built a retro game console for my kids",
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "domain": "simedw.com",
-      "points": 408,
-      "comments": 110,
+      "points": 409,
+      "comments": 111,
       "author": "simedw",
       "time": "2026-12-10T14:04:33Z",
       "title_zh": "Show HN：我为我的孩子们打造了一台复古游戏机"
     },
     {
+      "id": 50599762,
       "title": "Show HN: I built a game where you are an LLM's subagent",
       "url": "https://github.com/gulivan/worker755",
       "domain": "github.com",
@@ -49,9 +59,10 @@
       "comments": 90,
       "author": "ivantgam",
       "time": "2026-11-22T13:56:58Z",
-      "title_zh": "Show HN：我制作了一个游戏，你是法学硕士的子代理人"
+      "title_zh": "Show HN：我制作了一个游戏，你是大语言模型的子代理人"
     },
     {
+      "id": 50638503,
       "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
       "url": "https://gpu-demo-gallery.pages.dev/",
       "domain": "gpu-demo-gallery.pages.dev",
@@ -62,6 +73,7 @@
       "title_zh": "Show HN：旧版Nvidia和ATI技术演示，再次在浏览器中运行"
     },
     {
+      "id": 50762625,
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
       "domain": "github.com",
@@ -69,9 +81,10 @@
       "comments": 175,
       "author": "deyvium",
       "time": "2026-12-04T16:03:19Z",
-      "title_zh": "显示 HN：Weavon，9.3 MB Rust 中的 99.93% Pandoc，速度提高 15-50 倍，无需 TeX 的 PDF"
+      "title_zh": "Show HN：Weavon，9.3 MB Rust 中的 99.93% Pandoc，速度提高 15-50 倍，无需 TeX 的 PDF"
     },
     {
+      "id": 50655868,
       "title": "Show HN: I wrote an entire Vim manual over 4 years",
       "url": "http://themouseless.dev/vim/",
       "domain": "themouseless.dev",
@@ -82,6 +95,7 @@
       "title_zh": "Show HN：我花了 4 年时间编写了整本 Vim 手册"
     },
     {
+      "id": 50526023,
       "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
       "url": "https://kobi.music/research/dettato",
       "domain": "kobi.music",
@@ -92,6 +106,7 @@
       "title_zh": "Show HN：我将音频转 MIDI 模型的效率提高了 60 倍"
     },
     {
+      "id": 50742379,
       "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
       "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
       "domain": "github.com",
@@ -99,19 +114,10 @@
       "comments": 96,
       "author": "nonadhocproblem",
       "time": "2026-12-03T08:07:51Z",
-      "title_zh": "显示 HN：misa77 – 解压速度比 zstd 快 3 倍，比率更好"
+      "title_zh": "Show HN：misa77 – 解压速度比 zstd 快 3 倍，比率更好"
     },
     {
-      "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
-      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-      "domain": "github.com",
-      "points": 276,
-      "comments": 30,
-      "author": "VaibhaavTiwari",
-      "time": "2026-11-14T15:04:15Z",
-      "title_zh": "以约 200 行纯 Jax 代码显示 HN：DeepSeek V3"
-    },
-    {
+      "id": 50706368,
       "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
       "url": "https://playground.archlang.uk/",
       "domain": "playground.archlang.uk",
@@ -119,21 +125,34 @@
       "comments": 70,
       "author": "chanmeng",
       "time": "2026-11-30T21:08:14Z",
-      "title_zh": "显示 HN：ArchLang – 平面图作为代码，编译为 SVG/DXF/PDF"
+      "title_zh": "Show HN：ArchLang – 平面图作为代码，编译为 SVG/DXF/PDF"
+    },
+    {
+      "id": 50658191,
+      "title": "Show HN: Fuck_data_brokers.py",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "domain": "github.com",
+      "points": 262,
+      "comments": 60,
+      "author": "gary23w",
+      "time": "2026-11-26T18:37:21Z",
+      "title_zh": "Show HN：Fuck_data_brokers.py"
     }
   ],
   "hot": [
     {
+      "id": 50837118,
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "domain": "hyperknot.com",
-      "points": 3113,
+      "points": 3114,
       "comments": 894,
       "author": "hyperknot",
       "time": "2026-12-10T12:11:35Z",
       "title_zh": "GitHub 赞助商对 1,000 美元的捐款收取了 1,000 美元的费用"
     },
     {
+      "id": 50574968,
       "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
       "url": "https://alpo.ge/remark.pdf",
       "domain": "alpo.ge",
@@ -144,6 +163,7 @@
       "title_zh": "Levent Alpöge 声称已证明广义黎曼猜想 [pdf]"
     },
     {
+      "id": 50611576,
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
@@ -154,6 +174,7 @@
       "title_zh": "Nvidia 恢复黄仁勋担任首席执行官"
     },
     {
+      "id": 50730738,
       "title": "NSA advises immediate transition to post-quantum cryptography",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "domain": "nsa.gov",
@@ -164,6 +185,7 @@
       "title_zh": "美国国家安全局建议立即过渡到后量子密码学"
     },
     {
+      "id": 50614249,
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
       "domain": "ladybird.org",
@@ -174,6 +196,7 @@
       "title_zh": "Ladybird 现在处于 alpha 阶段"
     },
     {
+      "id": 50579568,
       "title": "Hurried Announcement: Alessandro Masullo GRH",
       "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
       "domain": "math216.wordpress.com",
@@ -184,6 +207,7 @@
       "title_zh": "紧急通知：Alessandro Masullo GRH"
     },
     {
+      "id": 50522980,
       "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
       "url": "https://www.cs.cmu.edu/learn/",
       "domain": "cs.cmu.edu",
@@ -194,6 +218,18 @@
       "title_zh": "卡内基梅隆大学正在YouTube上免费提供计算机科学课程"
     },
     {
+      "id": 50889013,
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "domain": "api-docs.deepseek.com",
+      "points": 2241,
+      "comments": 942,
+      "author": "dares2573",
+      "time": "2026-12-14T12:40:17Z",
+      "title_zh": "DeepSeek-v4.1-Flash-1214"
+    },
+    {
+      "id": 50722317,
       "title": "Warren Buffett has died",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "domain": "cnbc.com",
@@ -204,16 +240,18 @@
       "title_zh": "沃伦·巴菲特去世"
     },
     {
+      "id": 50852005,
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "domain": "impidev.substack.com",
-      "points": 2097,
-      "comments": 1014,
+      "points": 2099,
+      "comments": 1023,
       "author": "theorchid",
       "time": "2026-12-11T12:28:05Z",
-      "title_zh": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的法学硕士？"
+      "title_zh": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的大语言模型？"
     },
     {
+      "id": 50646108,
       "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
       "url": "https://scottaaronson.blog/?p=10379",
       "domain": "scottaaronson.blog",
@@ -224,6 +262,7 @@
       "title_zh": "我靠我靠我靠我靠：当前事态的严重性"
     },
     {
+      "id": 50615308,
       "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
       "url": "https://twitter.com/ylecun/status/2124550037912920090",
       "domain": "twitter.com",
@@ -232,16 +271,6 @@
       "author": "MrBuddyCasino",
       "time": "2026-11-23T17:07:26Z",
       "title_zh": "“Dario正在夸大危险性，这样开源模型就是非法的，而他就能掌控一切。”"
-    },
-    {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "domain": "aboutamazon.com",
-      "points": 1840,
-      "comments": 718,
-      "author": "mtw14",
-      "time": "2026-12-01T17:52:30Z",
-      "title_zh": "Amazon Ergo：快速、经济高效的开放权重模型"
     }
   ]
 }

@@ -1,0 +1,9 @@
+# 页面素材
+
+- `icons.svg` 与 `favicon.svg` 使用 Lucide 0.468.0 的图标，详见 [Lucide 许可](LICENCE-lucide.txt)。GitHub、TechCrunch、Ars Technica 与 Y Combinator 标识来自 Simple Icons 13.21.0（CC0），商标归各自权利人所有。
+- `pulse.webp` 是使用内置 ImageGen 生成的页头插图，压缩为 1800 × 600 WebP。页面标题、统计和时间独立排版。替换图时请保留左侧深色留白，并检查手机端时间和统计文字的对比度。
+- 项目头像由 GitHub 采集器写入 `data/avatars.json`。使用内嵌图片可避免读者打开页面时向各来源发送请求。
+
+## 页头插图原始提示词
+
+> Create a single panoramic ultra-wide, edge-to-edge abstract editorial banner asset for a developer publication. Aspect ratio as wide as possible, 4:1 or wider. A rich near-black ink navy background (#080f24). Against this, a striking electric ultramarine blue flowing terrain of very fine, crisply defined light particles and sweeping fine lines forms a sculptural 3D waveform. Precision computational art, like a beautiful oscillating sound wave caught mid-flight. Tens of thousands of tiny luminous pinpoints aligned in a structured perspective grid flowing over the surface, some sharp hairline filament contours, several layers intertwining, rich cobalt and ultramarine shadows, delicate glints of ice blue highlights at crests. The wave rolls from low in the center, through one large beautiful crest at 68% across the image, dipping and then flowing up and off the right edge. Carefully composed with an asymmetrical, strong silhouette and expansive negative space. The LEFT 37 percent is completely empty deep ink navy, no texture over there. Keep the important wave in the middle vertical 60 percent, assuming shallow panoramic crop. Minimal, quiet, highly considered Swiss technology editorial aesthetic. No words, no letters, no numbers, no icons, logos, charts, borders, UI, screens, or watermark. No visible horizon, no stars in the sky, no planets, no magenta, no purple. Pure abstract data wave illustration, clean and sophisticated.

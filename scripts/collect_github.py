@@ -1,13 +1,13 @@
 """Fetch GitHub Trending (daily/weekly/monthly), with Search API fallback."""
 
-import sys
+import base64
+import re
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from html.parser import HTMLParser
-from pathlib import Path
+from http.client import HTTPException
 
 import common
-
-sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 TRENDING_URL = "https://github.com/trending?since={period}"
 PERIODS = (("daily", 1), ("weekly", 7), ("monthly", 30))
@@ -22,7 +22,6 @@ class TrendingParser(HTMLParser):
         self.repos = []
         self.cur = None
         self.in_h2 = False
-        self.in_h2_link = False
         self.in_desc = False
         self.in_lang = False
         self.in_today = False
@@ -52,7 +51,6 @@ class TrendingParser(HTMLParser):
             if href.startswith("/") and href.count("/") == 2:
                 self.cur["url"] = href
                 self.cur["full_name"] = href.strip("/")
-                self.in_h2_link = True
         elif tag == "p" and "col-9" in cls:
             self.in_desc = True
         elif tag == "span" and a.get("itemprop") == "programmingLanguage":
@@ -86,7 +84,7 @@ class TrendingParser(HTMLParser):
             if c["full_name"]:
                 self.repos.append(c)
             self.cur = None
-            self.in_h2 = self.in_h2_link = self.in_desc = self.in_lang = False
+            self.in_h2 = self.in_desc = self.in_lang = False
             self.in_today = self.in_total = False
             return
         if self.cur is None:
@@ -94,7 +92,6 @@ class TrendingParser(HTMLParser):
         if tag == "h2":
             self.in_h2 = False
         elif tag == "a":
-            self.in_h2_link = False
             self.in_total = False
         elif tag == "p":
             self.in_desc = False
@@ -104,8 +101,6 @@ class TrendingParser(HTMLParser):
 
 
 def _clean(text):
-    import re
-
     return re.sub(r"\s+", " ", text or "").strip()
 
 
@@ -127,6 +122,7 @@ def search_fallback(days):
                 "language": r.get("language"),
                 "stars_today": None,
                 "stars_total": r.get("stargazers_count"),
+                "source": "search",
             }
         )
     return items
@@ -143,49 +139,47 @@ def collect_period(period, days):
         return repos
     except Exception as exc:  # noqa: BLE001 - deliberate global fallback
         print(f"[github] {period} trending failed ({exc}); using Search API fallback")
-        return search_fallback(days)
+        try:
+            return search_fallback(days)
+        except Exception as error:
+            print(f"[github] {period} search failed: {error}")
+            return []
+
+
+def fetch_avatar(owner):
+    """Only cache small raster avatars. The site never contacts GitHub on load."""
+    try:
+        body = common.http_get(f"https://github.com/{owner}.png?size=64",
+                               timeout=6, attempts=1, limit=16_384)
+        if body.startswith(b"\x89PNG\r\n\x1a\n"):
+            mime = "image/png"
+        elif body.startswith(b"\xff\xd8\xff"):
+            mime = "image/jpeg"
+        else:
+            return None
+        return f"data:{mime};base64," + base64.b64encode(body).decode("ascii")
+    except (HTTPException, OSError, ValueError):
+        return None
+
+
+def cache_avatars(groups):
+    owners = {r["full_name"].split("/")[0] for rows in groups.values() for r in rows}
+    owners = sorted(owner for owner in owners if re.fullmatch(r"[\w-]+", owner))
+    path = common.DATA / "avatars.json"
+    cache = common.read_json(path)
+    missing = [owner for owner in owners if owner not in cache]
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        cache.update(zip(missing, pool.map(fetch_avatar, missing)))
+    common.write_json(path, {owner: cache[owner] for owner in owners if cache.get(owner)})
 
 
 def main():
-    result = {}
-    # Reuse translations from the previous run when descriptions are unchanged.
-    previous = common.read_json(common.DATA / "github_trending.json")
-    cache = {}
-    for period_repos in previous.get("data", {}).values():
-        for repo in period_repos:
-            desc = repo.get("description")
-            zh = repo.get("description_zh")
-            if desc and zh:
-                cache[desc] = zh
-
-    translated = 0
-    skipped = 0
+    groups = {}
     for period, days in PERIODS:
-        repos = collect_period(period, days)
-        for repo in repos:
-            desc = repo.get("description")
-            if not desc:
-                repo["description_zh"] = None
-                skipped += 1
-                continue
-            if desc in cache:
-                repo["description_zh"] = cache[desc]
-                skipped += 1
-                continue
-            zh = common.translate(desc)
-            cache[desc] = zh
-            repo["description_zh"] = zh
-            if zh:
-                translated += 1
-            else:
-                skipped += 1
-        result[period] = repos
-        print(f"[github] {period}: {len(repos)} repos")
-    print(f"[github] translated: {translated}, cached/failed: {skipped}")
-    common.write_json(
-        common.DATA / "github_trending.json",
-        {"generated_at": common.now_iso(), "data": result},
-    )
+        groups[period] = collect_period(period, days)
+        print(f"[github] {period}: {len(groups[period])} repos")
+    merged = common.save_groups("github_trending.json", groups, nested=True)
+    cache_avatars(merged)
 
 
 if __name__ == "__main__":
