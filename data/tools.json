@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T19:42:12+00:00",
+  "generated_at": "2026-12-16T11:49:52+00:00",
   "updated_at": {
-    "showhn": "2026-12-15T19:42:12+00:00",
-    "hot": "2026-12-15T19:42:12+00:00"
+    "showhn": "2026-12-16T11:49:52+00:00",
+    "hot": "2026-12-16T11:49:52+00:00"
   },
   "stale": [],
   "showhn": [
@@ -48,7 +48,7 @@
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "domain": "simedw.com",
       "points": 410,
-      "comments": 111,
+      "comments": 112,
       "author": "simedw",
       "time": "2026-12-10T14:04:33Z",
       "title_zh": "我给孩子们做了一台复古游戏机",
@@ -241,12 +241,24 @@
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "domain": "api-docs.deepseek.com",
-      "points": 2306,
-      "comments": 984,
+      "points": 2342,
+      "comments": 999,
       "author": "dares2573",
       "time": "2026-12-14T12:40:17Z",
       "title_zh": null,
       "title_zh_source": null
+    },
+    {
+      "id": 50906571,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "domain": "github.com",
+      "points": 2257,
+      "comments": 1119,
+      "author": "edent",
+      "time": "2026-12-15T16:03:32Z",
+      "title_zh": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
+      "title_zh_source": "zh2:public"
     },
     {
       "id": 50722317,
@@ -265,7 +277,7 @@
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "domain": "impidev.substack.com",
-      "points": 2103,
+      "points": 2104,
       "comments": 1023,
       "author": "theorchid",
       "time": "2026-12-11T12:28:05Z",
@@ -282,18 +294,6 @@
       "author": "Kotlopou",
       "time": "2026-11-25T19:11:27Z",
       "title_zh": "天哪，眼下发生的事到底有多大影响？",
-      "title_zh_source": "edited"
-    },
-    {
-      "id": 50615308,
-      "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
-      "url": "https://twitter.com/ylecun/status/2124550037912920090",
-      "domain": "twitter.com",
-      "points": 2032,
-      "comments": 1206,
-      "author": "MrBuddyCasino",
-      "time": "2026-11-23T17:07:26Z",
-      "title_zh": "“Dario 夸大风险，是为了让开源模型被依法禁止，好让自己继续掌控局面”",
       "title_zh_source": "edited"
     }
   ]
