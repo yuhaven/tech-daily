@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T11:49:52+00:00",
+  "generated_at": "2026-12-17T06:14:47+00:00",
   "updated_at": {
-    "showhn": "2026-12-16T11:49:52+00:00",
-    "hot": "2026-12-16T11:49:52+00:00"
+    "showhn": "2026-12-17T06:14:47+00:00",
+    "hot": "2026-12-17T06:14:47+00:00"
   },
   "stale": [],
   "showhn": [
@@ -47,8 +47,8 @@
       "title": "Show HN: I built a retro game console for my kids",
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "domain": "simedw.com",
-      "points": 410,
-      "comments": 112,
+      "points": 414,
+      "comments": 114,
       "author": "simedw",
       "time": "2026-12-10T14:04:33Z",
       "title_zh": "我给孩子们做了一台复古游戏机",
@@ -103,18 +103,6 @@
       "title_zh_source": "edited"
     },
     {
-      "id": 50526023,
-      "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
-      "url": "https://kobi.music/research/dettato",
-      "domain": "kobi.music",
-      "points": 312,
-      "comments": 71,
-      "author": "hidude562",
-      "time": "2026-11-17T01:03:05Z",
-      "title_zh": "我把音频转 MIDI 模型的效率提高了 60 倍",
-      "title_zh_source": "edited"
-    },
-    {
       "id": 50742379,
       "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
       "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
@@ -147,6 +135,18 @@
       "comments": 60,
       "author": "gary23w",
       "time": "2026-11-26T18:37:21Z",
+      "title_zh": null,
+      "title_zh_source": null
+    },
+    {
+      "id": 50547980,
+      "title": "Show HN: ExitPath – Open-source ways out of Slack, Notion and Microsoft 365",
+      "url": "https://exitpath-ruddy.vercel.app/",
+      "domain": "exitpath-ruddy.vercel.app",
+      "points": 253,
+      "comments": 94,
+      "author": "zerocool0101",
+      "time": "2026-11-18T16:04:43Z",
       "title_zh": null,
       "title_zh_source": null
     }
@@ -201,6 +201,18 @@
       "title_zh_source": "edited"
     },
     {
+      "id": 50924202,
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "domain": "annas-archive.gl",
+      "points": 2773,
+      "comments": 680,
+      "author": "jarboot",
+      "time": "2026-12-16T18:58:40Z",
+      "title_zh": null,
+      "title_zh_source": null
+    },
+    {
       "id": 50614249,
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
@@ -211,6 +223,18 @@
       "time": "2026-11-23T16:13:12Z",
       "title_zh": "Ladybird 已进入 Alpha 测试阶段",
       "title_zh_source": "edited"
+    },
+    {
+      "id": 50906571,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "domain": "github.com",
+      "points": 2489,
+      "comments": 1259,
+      "author": "edent",
+      "time": "2026-12-15T16:03:32Z",
+      "title_zh": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
+      "title_zh_source": "zh2:public"
     },
     {
       "id": 50579568,
@@ -225,40 +249,16 @@
       "title_zh_source": "edited"
     },
     {
-      "id": 50522980,
-      "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
-      "url": "https://www.cs.cmu.edu/learn/",
-      "domain": "cs.cmu.edu",
-      "points": 2390,
-      "comments": 333,
-      "author": "pcompeau",
-      "time": "2026-11-16T20:43:36Z",
-      "title_zh": "卡内基梅隆大学正把计算机科学课程免费发布到 YouTube 上",
-      "title_zh_source": "edited"
-    },
-    {
       "id": 50889013,
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "domain": "api-docs.deepseek.com",
-      "points": 2342,
-      "comments": 999,
+      "points": 2359,
+      "comments": 1010,
       "author": "dares2573",
       "time": "2026-12-14T12:40:17Z",
       "title_zh": null,
       "title_zh_source": null
-    },
-    {
-      "id": 50906571,
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "domain": "github.com",
-      "points": 2257,
-      "comments": 1119,
-      "author": "edent",
-      "time": "2026-12-15T16:03:32Z",
-      "title_zh": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
-      "title_zh_source": "zh2:public"
     },
     {
       "id": 50722317,
@@ -277,7 +277,7 @@
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "domain": "impidev.substack.com",
-      "points": 2104,
+      "points": 2105,
       "comments": 1023,
       "author": "theorchid",
       "time": "2026-12-11T12:28:05Z",
