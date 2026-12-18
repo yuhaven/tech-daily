@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T06:14:47+00:00",
+  "generated_at": "2026-12-18T05:41:23+00:00",
   "updated_at": {
-    "showhn": "2026-12-17T06:14:47+00:00",
-    "hot": "2026-12-17T06:14:47+00:00"
+    "showhn": "2026-12-18T05:41:23+00:00",
+    "hot": "2026-12-18T05:41:23+00:00"
   },
   "stale": [],
   "showhn": [
@@ -29,6 +29,18 @@
       "time": "2026-12-07T19:11:24Z",
       "title_zh": "一件 3 美元的 T 恤上印着微软的失效网址，我把那个域名注册了",
       "title_zh_source": "edited"
+    },
+    {
+      "id": 50927560,
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "domain": "wisdomtable.ai",
+      "points": 484,
+      "comments": 146,
+      "author": "pmandelstein",
+      "time": "2026-12-16T23:02:25Z",
+      "title_zh": "我 80 岁了，用 AI 打造智慧游乐场",
+      "title_zh_source": "zh2:public"
     },
     {
       "id": 50667726,
@@ -137,21 +149,21 @@
       "time": "2026-11-26T18:37:21Z",
       "title_zh": null,
       "title_zh_source": null
-    },
-    {
-      "id": 50547980,
-      "title": "Show HN: ExitPath – Open-source ways out of Slack, Notion and Microsoft 365",
-      "url": "https://exitpath-ruddy.vercel.app/",
-      "domain": "exitpath-ruddy.vercel.app",
-      "points": 253,
-      "comments": 94,
-      "author": "zerocool0101",
-      "time": "2026-11-18T16:04:43Z",
-      "title_zh": null,
-      "title_zh_source": null
     }
   ],
   "hot": [
+    {
+      "id": 50924202,
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "domain": "annas-archive.gl",
+      "points": 3879,
+      "comments": 1082,
+      "author": "jarboot",
+      "time": "2026-12-16T18:58:40Z",
+      "title_zh": "安娜档案馆的终结",
+      "title_zh_source": "zh2:public"
+    },
     {
       "id": 50837118,
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
@@ -182,7 +194,7 @@
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
       "domain": "cnbc.com",
       "points": 2871,
-      "comments": 3838,
+      "comments": 3837,
       "author": "jaz",
       "time": "2026-11-23T14:00:18Z",
       "title_zh": "英伟达重新任命黄仁勋为首席执行官",
@@ -201,16 +213,16 @@
       "title_zh_source": "edited"
     },
     {
-      "id": 50924202,
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "domain": "annas-archive.gl",
-      "points": 2773,
-      "comments": 680,
-      "author": "jarboot",
-      "time": "2026-12-16T18:58:40Z",
-      "title_zh": null,
-      "title_zh_source": null
+      "id": 50906571,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "domain": "github.com",
+      "points": 2509,
+      "comments": 1278,
+      "author": "edent",
+      "time": "2026-12-15T16:03:32Z",
+      "title_zh": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
+      "title_zh_source": "zh2:public"
     },
     {
       "id": 50614249,
@@ -225,18 +237,6 @@
       "title_zh_source": "edited"
     },
     {
-      "id": 50906571,
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "domain": "github.com",
-      "points": 2489,
-      "comments": 1259,
-      "author": "edent",
-      "time": "2026-12-15T16:03:32Z",
-      "title_zh": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
-      "title_zh_source": "zh2:public"
-    },
-    {
       "id": 50579568,
       "title": "Hurried Announcement: Alessandro Masullo GRH",
       "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
@@ -249,16 +249,40 @@
       "title_zh_source": "edited"
     },
     {
+      "id": 50927980,
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "domain": "news.ycombinator.com",
+      "points": 2448,
+      "comments": 1035,
+      "author": "slopinthebag",
+      "time": "2026-12-16T23:44:46Z",
+      "title_zh": "告诉 HN：加拿大刚刚通过了破坏隐私的 C-22 法案，公司正在离开",
+      "title_zh_source": "zh2:public"
+    },
+    {
       "id": 50889013,
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "domain": "api-docs.deepseek.com",
-      "points": 2359,
-      "comments": 1010,
+      "points": 2367,
+      "comments": 1012,
       "author": "dares2573",
       "time": "2026-12-14T12:40:17Z",
       "title_zh": null,
       "title_zh_source": null
+    },
+    {
+      "id": 50924121,
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "domain": "xkcd.com",
+      "points": 2347,
+      "comments": 463,
+      "author": "bergie",
+      "time": "2026-12-16T18:53:47Z",
+      "title_zh": "网友",
+      "title_zh_source": "zh2:public"
     },
     {
       "id": 50722317,
@@ -266,34 +290,10 @@
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "domain": "cnbc.com",
       "points": 2121,
-      "comments": 884,
+      "comments": 883,
       "author": "United857",
       "time": "2026-12-01T23:04:12Z",
       "title_zh": "沃伦·巴菲特去世",
-      "title_zh_source": "edited"
-    },
-    {
-      "id": 50852005,
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "domain": "impidev.substack.com",
-      "points": 2105,
-      "comments": 1023,
-      "author": "theorchid",
-      "time": "2026-12-11T12:28:05Z",
-      "title_zh": "Dario Amodei 想借《TRACE 法案》扼杀开放的大语言模型吗？",
-      "title_zh_source": "edited"
-    },
-    {
-      "id": 50646108,
-      "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
-      "url": "https://scottaaronson.blog/?p=10379",
-      "domain": "scottaaronson.blog",
-      "points": 2057,
-      "comments": 1900,
-      "author": "Kotlopou",
-      "time": "2026-11-25T19:11:27Z",
-      "title_zh": "天哪，眼下发生的事到底有多大影响？",
       "title_zh_source": "edited"
     }
   ]
