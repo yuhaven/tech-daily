@@ -1,71 +1,61 @@
 {
-  "generated_at": "2026-12-18T05:41:18+00:00",
+  "generated_at": "2026-12-19T05:30:29+00:00",
   "updated_at": {
-    "daily": "2026-12-18T05:41:18+00:00",
-    "weekly": "2026-12-18T05:41:18+00:00",
-    "monthly": "2026-12-18T05:41:18+00:00"
+    "daily": "2026-12-19T05:30:29+00:00",
+    "weekly": "2026-12-19T05:30:29+00:00",
+    "monthly": "2026-12-19T05:30:29+00:00"
   },
   "stale": [],
   "data": {
     "daily": [
       {
-        "full_name": "openai/plugins",
-        "url": "/openai/plugins",
-        "description": "OpenAI Plugins",
-        "language": "JavaScript",
-        "stars_today": 1248,
-        "stars_total": 11494,
-        "description_zh": "OpenAI 插件。",
-        "description_zh_source": "edited"
-      },
-      {
         "full_name": "mattpocock/skills",
         "url": "/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars_today": 1347,
-        "stars_total": 351123,
+        "stars_today": 1243,
+        "stars_total": 352234,
         "description_zh": "我从自己的 .agents 目录里整理出了一套工程开发常用的技能。",
         "description_zh_source": "edited"
       },
       {
-        "full_name": "shanraisshan/claude-code-best-practice",
-        "url": "/shanraisshan/claude-code-best-practice",
-        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "language": "HTML",
-        "stars_today": 1265,
-        "stars_total": 72768,
-        "description_zh": null,
-        "description_zh_source": null
+        "full_name": "Leonxlnx/cinetic",
+        "url": "/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars_today": 677,
+        "stars_total": 4239,
+        "description_zh": "在您的编程智能体的指导下，通过代码进行电影放映和动作设计。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "openai/plugins",
+        "url": "/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars_today": 1136,
+        "stars_total": 12079,
+        "description_zh": "OpenAI 插件。",
+        "description_zh_source": "edited"
+      },
+      {
+        "full_name": "php/php-src",
+        "url": "/php/php-src",
+        "description": "The PHP Interpreter",
+        "language": "C",
+        "stars_today": 24,
+        "stars_total": 42004,
+        "description_zh": "PHP 解释器",
+        "description_zh_source": "zh2:public"
       },
       {
         "full_name": "google-gemini/gemini-skills",
         "url": "/google-gemini/gemini-skills",
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
-        "stars_today": 265,
-        "stars_total": 6142,
+        "stars_today": 718,
+        "stars_total": 6661,
         "description_zh": "Gemini API、SDK 和模型/代理交互的技能",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "danieldaeschle/rusty-teams",
-        "url": "/danieldaeschle/rusty-teams",
-        "description": "A fast, native Microsoft Teams chat client.",
-        "language": "Rust",
-        "stars_today": 670,
-        "stars_total": 3112,
-        "description_zh": "响应迅速的原生 Microsoft Teams 聊天客户端。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "gofiber/fiber",
-        "url": "/gofiber/fiber",
-        "description": "⚡️ Express inspired web framework written in Go",
-        "language": "Go",
-        "stars_today": 385,
-        "stars_total": 41026,
-        "description_zh": "⚡️ 用 Go 编写的受 Express 启发的 Web 框架",
         "description_zh_source": "zh2:public"
       },
       {
@@ -73,9 +63,49 @@
         "url": "/commaai/openpilot",
         "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
         "language": "Python",
-        "stars_today": 218,
-        "stars_total": 65482,
+        "stars_today": 719,
+        "stars_total": 65896,
         "description_zh": "openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车的驾驶员辅助系统。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "url": "/shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars_today": 1184,
+        "stars_total": 73727,
+        "description_zh": null,
+        "description_zh_source": null
+      },
+      {
+        "full_name": "obra/superpowers",
+        "url": "/obra/superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "stars_today": 712,
+        "stars_total": 340526,
+        "description_zh": "有效的代理技能框架和软件开发方法。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "unitycatalog/unitycatalog",
+        "url": "/unitycatalog/unitycatalog",
+        "description": "Open, Multi-modal Catalog for Data & AI",
+        "language": "Java",
+        "stars_today": 68,
+        "stars_total": 4093,
+        "description_zh": "数据和人工智能的开放式多模式目录",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "fastrepl/anarlog",
+        "url": "/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "stars_today": 24,
+        "stars_total": 10668,
+        "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
         "description_zh_source": "zh2:public"
       },
       {
@@ -83,39 +113,19 @@
         "url": "/aquasecurity/trivy",
         "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
         "language": "Go",
-        "stars_today": 369,
-        "stars_total": 40886,
+        "stars_today": 323,
+        "stars_total": 41146,
         "description_zh": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM",
         "description_zh_source": "zh2:public"
       },
       {
-        "full_name": "Zaneris/passenger",
-        "url": "/Zaneris/passenger",
-        "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-        "language": "C#",
-        "stars_today": 386,
-        "stars_total": 2206,
-        "description_zh": "适用于 Windows、macOS 和 Linux 上的 C# 和 .NET 的免费开源 IDE：逐步调试、热重载、CPU 和内存分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器以及 AI 编程智能体可以使用的工具。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "BitterSecurity/Decepticon",
-        "url": "/BitterSecurity/Decepticon",
-        "description": "Autonomous Hacking Agent for Red Team",
+        "full_name": "vllm-project/vllm-ascend",
+        "url": "/vllm-project/vllm-ascend",
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
         "language": "Python",
-        "stars_today": 1419,
-        "stars_total": 19387,
-        "description_zh": "用于红队测试的自主智能体。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "obra/superpowers",
-        "url": "/obra/superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "stars_today": 571,
-        "stars_total": 339927,
-        "description_zh": "有效的代理技能框架和软件开发方法。",
+        "stars_today": 22,
+        "stars_total": 3528,
+        "description_zh": "社区维护的华为 Ascend 上的 vLLM 硬件插件",
         "description_zh_source": "zh2:public"
       }
     ],
@@ -125,8 +135,8 @@
         "url": "/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars_today": 8324,
-        "stars_total": 19387,
+        "stars_today": 8898,
+        "stars_total": 20093,
         "description_zh": "用于红队测试的自主智能体。",
         "description_zh_source": "edited"
       },
@@ -135,8 +145,8 @@
         "url": "/twobirdsfly/Hentai-Park",
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
-        "stars_today": 13305,
-        "stars_total": 19440,
+        "stars_today": 12361,
+        "stars_total": 19988,
         "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
         "description_zh_source": "original"
       },
@@ -145,9 +155,19 @@
         "url": "/mksglu/context-mode",
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
-        "stars_today": 6461,
-        "stars_total": 42212,
+        "stars_today": 6346,
+        "stars_total": 42591,
         "description_zh": "这款免费插件用本地沙盒和 SQLite FTS5 检索工具输出，让编程智能体只读取需要的部分，上下文数据量可减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 款智能体，不收集遥测数据。",
+        "description_zh_source": "edited"
+      },
+      {
+        "full_name": "openai/plugins",
+        "url": "/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars_today": 3250,
+        "stars_total": 12079,
+        "description_zh": "OpenAI 插件。",
         "description_zh_source": "edited"
       },
       {
@@ -155,18 +175,58 @@
         "url": "/langbot-app/LangBot",
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
-        "stars_today": 4378,
-        "stars_total": 25647,
+        "stars_today": 3197,
+        "stars_total": 25881,
         "description_zh": "在您的聊天中工作的 AI 智能体 - 让 AI 在对话里干活 / 工作流程、智能体、知识库、插件 / Discord / Slack / LINE / Telegram / WeChat（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 机器人，例如与 ChatGPT（GPT Astra）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes 智能体、Multica 集成",
         "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "Ray-lea/Argus",
+        "url": "/Ray-lea/Argus",
+        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "stars_today": 11510,
+        "stars_total": 26423,
+        "description_zh": "现代 Windows 任务管理器 · 采用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "zed-industries/gpui",
+        "url": "/zed-industries/gpui",
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "language": "Rust",
+        "stars_today": 2593,
+        "stars_total": 7811,
+        "description_zh": "一个 GPU 加速的 Rust 开源 UI 框架，结合了立即模式和保留模式。 🚀",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "url": "/shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars_today": 3360,
+        "stars_total": 73727,
+        "description_zh": null,
+        "description_zh_source": null
+      },
+      {
+        "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "url": "/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "description": "",
+        "language": "Lua",
+        "stars_today": 293,
+        "stars_total": 2344,
+        "description_zh": null,
+        "description_zh_source": null
       },
       {
         "full_name": "magnitudedev/magnitude",
         "url": "/magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "stars_today": 5835,
-        "stars_total": 21874,
+        "stars_today": 4978,
+        "stars_total": 22444,
         "description_zh": "这款开源推理引擎把模型分配到显存、内存和 SSD 上，普通 Mac 和 PC 也能跑。支持 Apple Silicon、NVIDIA、AMD 和 Intel 硬件，也可以只用 CPU。",
         "description_zh_source": "edited"
       },
@@ -175,69 +235,19 @@
         "url": "/koala73/worldmonitor",
         "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "language": "TypeScript",
-        "stars_today": 3418,
-        "stars_total": 95468,
+        "stars_today": 2963,
+        "stars_total": 95629,
         "description_zh": "在一张开源看板上实时追踪全球政局、冲突、航运要道、市场动态和各国风险。另提供 REST API 和 MCP 服务器。",
         "description_zh_source": "edited"
-      },
-      {
-        "full_name": "openai/plugins",
-        "url": "/openai/plugins",
-        "description": "OpenAI Plugins",
-        "language": "JavaScript",
-        "stars_today": 2209,
-        "stars_total": 11494,
-        "description_zh": "OpenAI 插件。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "MiniMax-AI/minimax-code",
-        "url": "/MiniMax-AI/minimax-code",
-        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-        "language": "TypeScript",
-        "stars_today": 940,
-        "stars_total": 3785,
-        "description_zh": "MiniMax 代码：在成本和注意力约束下提供情报",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "KKKKhazix/khazix-skills",
-        "url": "/KKKKhazix/khazix-skills",
-        "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-        "language": "Python",
-        "stars_today": 952,
-        "stars_total": 24154,
-        "description_zh": "数字生命卡兹克开源的 AI 技能合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code、Codex 和 40 多个代理",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "shanraisshan/claude-code-best-practice",
-        "url": "/shanraisshan/claude-code-best-practice",
-        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "language": "HTML",
-        "stars_today": 2256,
-        "stars_total": 72768,
-        "description_zh": null,
-        "description_zh_source": null
       },
       {
         "full_name": "NousResearch/hermes-agent",
         "url": "/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
         "language": "Python",
-        "stars_today": 4257,
-        "stars_total": 274003,
+        "stars_today": 3924,
+        "stars_total": 274335,
         "description_zh": "一个能与你共同成长的智能体。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "jesdga95/basalt",
-        "url": "/jesdga95/basalt",
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "language": "C++",
-        "stars_today": 2461,
-        "stars_total": 8089,
-        "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎。",
         "description_zh_source": "edited"
       }
     ],
@@ -247,8 +257,8 @@
         "url": "/BaaRai/ARTEX",
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
-        "stars_today": 39703,
-        "stars_total": 45333,
+        "stars_today": 38149,
+        "stars_total": 46286,
         "description_zh": "ARTEX 是可自行部署的 AI 渗透测试系统，不绑定特定模型，检测结果附有依据。社区在 Autumn-27/ARTEX 的基础上继续维护，采用 AGPL-3.0 许可。",
         "description_zh_source": "edited"
       },
@@ -257,18 +267,28 @@
         "url": "/elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
-        "stars_today": 31430,
-        "stars_total": 39282,
+        "stars_today": 29282,
+        "stars_total": 39530,
         "description_zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 87 项技能、17 条斜线命令、涵盖 24 个核心漏洞类别的 681 种披露报告模式，以及企业身份 + 基础设施攻击矩阵。",
         "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "openai/plugins",
+        "url": "/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars_today": 3939,
+        "stars_total": 12079,
+        "description_zh": "OpenAI 插件。",
+        "description_zh_source": "edited"
       },
       {
         "full_name": "mvanhorn/last30days-skill",
         "url": "/mvanhorn/last30days-skill",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
-        "stars_today": 17109,
-        "stars_total": 85441,
+        "stars_today": 16343,
+        "stars_total": 85720,
         "description_zh": "自称排名第 1 的智能体社交搜索引擎，可围绕同一主题检索 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 及另外 15 个以上的信息源。",
         "description_zh_source": "edited"
       },
@@ -277,8 +297,8 @@
         "url": "/HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
-        "stars_today": 15649,
-        "stars_total": 74463,
+        "stars_today": 15466,
+        "stars_total": 74649,
         "description_zh": "CLI-Anything 让软件原生支持智能体操作。CLI-Hub 网址为 https://clianything.cc/",
         "description_zh_source": "edited"
       },
@@ -287,8 +307,8 @@
         "url": "/google-labs-code/stitch-skills",
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
-        "stars_today": 8556,
-        "stars_total": 18365,
+        "stars_today": 8274,
+        "stars_total": 18445,
         "description_zh": "为 Stitch MCP 服务器设计的技能库，遵循 Agent Skills 开放标准，可搭配 Antigravity、Gemini CLI、Claude Code 和 Cursor 等编程智能体使用。",
         "description_zh_source": "edited"
       },
@@ -297,19 +317,9 @@
         "url": "/pingdotgg/t3code",
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
-        "stars_today": 40810,
-        "stars_total": 104176,
+        "stars_today": 40618,
+        "stars_total": 105062,
         "description_zh": "用电脑或手机就能控制 Claude Code、Codex 等编程工具。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "cursor/plugins",
-        "url": "/cursor/plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "stars_today": 9261,
-        "stars_total": 26035,
-        "description_zh": "Cursor 插件规范及官方插件。",
         "description_zh_source": "edited"
       },
       {
@@ -317,9 +327,19 @@
         "url": "/p-e-w/heretic",
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
-        "stars_today": 6440,
-        "stars_total": 47625,
+        "stars_today": 6113,
+        "stars_total": 47857,
         "description_zh": "无需重新训练即可调整语言模型的行为，例如减少内容限制、低质量输出和一味迎合用户的回答。",
+        "description_zh_source": "edited"
+      },
+      {
+        "full_name": "cursor/plugins",
+        "url": "/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "stars_today": 9226,
+        "stars_total": 26254,
+        "description_zh": "Cursor 插件规范及官方插件。",
         "description_zh_source": "edited"
       },
       {
@@ -327,40 +347,30 @@
         "url": "/stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars_today": 64558,
-        "stars_total": 192617,
+        "stars_today": 66334,
+        "stars_total": 194900,
         "description_zh": "Orca 可以用你已有的 Claude Code、Grok、Agy 或 Codex 等订阅同时运行多个机器人，支持电脑、手机和远程运行环境。",
         "description_zh_source": "edited"
       },
       {
-        "full_name": "openai/plugins",
-        "url": "/openai/plugins",
-        "description": "OpenAI Plugins",
-        "language": "JavaScript",
-        "stars_today": 2840,
-        "stars_total": 11494,
-        "description_zh": "OpenAI 插件。",
-        "description_zh_source": "edited"
+        "full_name": "VoltAgent/awesome-design-md",
+        "url": "/VoltAgent/awesome-design-md",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": null,
+        "stars_today": 14779,
+        "stars_total": 142565,
+        "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编程智能体生成匹配的 UI。",
+        "description_zh_source": "zh2:public"
       },
       {
         "full_name": "anthropics/skills",
         "url": "/anthropics/skills",
         "description": "Public repository for Agent Skills",
         "language": "Python",
-        "stars_today": 13113,
-        "stars_total": 209154,
+        "stars_today": 12830,
+        "stars_total": 209594,
         "description_zh": null,
         "description_zh_source": null
-      },
-      {
-        "full_name": "jingyaogong/minimind",
-        "url": "/jingyaogong/minimind",
-        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "language": "Python",
-        "stars_today": 11949,
-        "stars_total": 77367,
-        "description_zh": "🧠 两小时从 0 训出你的 64M 大模型。",
-        "description_zh_source": "original"
       }
     ]
   }
