@@ -1,33 +1,45 @@
 {
-  "generated_at": "2026-12-19T05:30:35+00:00",
+  "generated_at": "2026-12-20T05:24:10+00:00",
   "updated_at": {
-    "hn": "2026-12-19T05:30:35+00:00",
-    "media": "2026-12-19T05:30:35+00:00"
+    "hn": "2026-12-20T05:24:10+00:00",
+    "media": "2026-12-20T05:24:10+00:00"
   },
   "stale": [],
   "hn": [
+    {
+      "id": 50965083,
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "points": 2214,
+      "comments": 760,
+      "author": "fauigerzigerk",
+      "time": 1797689184,
+      "title_zh": "人择正在成为科学自由的最大威胁之一",
+      "title_zh_source": "zh2:public"
+    },
+    {
+      "id": 50966598,
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "domain": "github.com",
+      "points": 1782,
+      "comments": 425,
+      "author": "grej",
+      "time": 1797696891,
+      "title_zh": "MIT + 无条款许可证 (MITNC-1.0)",
+      "title_zh_source": "zh2:public"
+    },
     {
       "id": 50940325,
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
       "domain": "mistral.ai",
-      "points": 1649,
-      "comments": 390,
+      "points": 1683,
+      "comments": 392,
       "author": "terramex",
       "time": 1797532437,
       "title_zh": "Mistral 5 Nano 和闪存",
-      "title_zh_source": "zh2:public"
-    },
-    {
-      "id": 50938868,
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "domain": "anthropic.com",
-      "points": 665,
-      "comments": 403,
-      "author": "acossta",
-      "time": 1797527134,
-      "title_zh": "Claude 猜想",
       "title_zh_source": "zh2:public"
     },
     {
@@ -35,8 +47,8 @@
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "domain": "blog.google",
-      "points": 646,
-      "comments": 537,
+      "points": 814,
+      "comments": 665,
       "author": "_hmj",
       "time": 1797611592,
       "title_zh": "Gemini 氦气",
@@ -47,11 +59,47 @@
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "domain": "github.com",
-      "points": 614,
-      "comments": 371,
+      "points": 800,
+      "comments": 448,
       "author": "guybedo",
       "time": 1797610501,
       "title_zh": "人类的拨浪鼓语言",
+      "title_zh_source": "zh2:public"
+    },
+    {
+      "id": 50960304,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "points": 770,
+      "comments": 792,
+      "author": "surprisetalk",
+      "time": 1797644719,
+      "title_zh": "扩大对人工智能研究的保障",
+      "title_zh_source": "zh2:public"
+    },
+    {
+      "id": 50971112,
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "domain": "lukasschwab.me",
+      "points": 599,
+      "comments": 281,
+      "author": "lukasschwab",
+      "time": 1797720427,
+      "title_zh": "不支付 Claude API 费率",
+      "title_zh_source": "zh2:public"
+    },
+    {
+      "id": 50958822,
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "domain": "modulovalue.com",
+      "points": 567,
+      "comments": 148,
+      "author": "modulovalue",
+      "time": 1797635844,
+      "title_zh": "Anthropic 验证的 Rattle 解析器中的三个错误",
       "title_zh_source": "zh2:public"
     },
     {
@@ -59,8 +107,8 @@
       "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "domain": "hamel.dev",
-      "points": 513,
-      "comments": 182,
+      "points": 545,
+      "comments": 191,
       "author": "matt_d",
       "time": 1797583447,
       "title_zh": "谎言、该死的谎言和人工智能基准",
@@ -71,35 +119,11 @@
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "domain": "openai.com",
-      "points": 424,
-      "comments": 191,
+      "points": 475,
+      "comments": 209,
       "author": "ilkkao",
       "time": 1797609879,
       "title_zh": "带全双工视频的 GPT‑Live‑1.2",
-      "title_zh_source": "zh2:public"
-    },
-    {
-      "id": 50958822,
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "domain": "modulovalue.com",
-      "points": 389,
-      "comments": 91,
-      "author": "modulovalue",
-      "time": 1797635844,
-      "title_zh": "Anthropic 验证的 Rattle 解析器中的三个错误",
-      "title_zh_source": "zh2:public"
-    },
-    {
-      "id": 50947359,
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "domain": "github.com",
-      "points": 280,
-      "comments": 122,
-      "author": "bigwhite",
-      "time": 1797571804,
-      "title_zh": "OpenAI Skydive 的开源约 30 MB Go 替代方案",
       "title_zh_source": "zh2:public"
     },
     {
@@ -107,51 +131,87 @@
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
       "domain": "github.com",
-      "points": 256,
-      "comments": 82,
+      "points": 413,
+      "comments": 116,
       "author": "V3sr",
       "time": 1797623838,
       "title_zh": "在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s",
       "title_zh_source": "zh2:public"
     },
     {
-      "id": 50960304,
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "domain": "anthropic.com",
-      "points": 248,
-      "comments": 209,
-      "author": "surprisetalk",
-      "time": 1797644719,
-      "title_zh": "扩大对人工智能研究的保障",
-      "title_zh_source": "zh2:public"
-    },
-    {
-      "id": 50935626,
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "domain": "economist.com",
-      "points": 172,
-      "comments": 491,
-      "author": "tosh",
-      "time": 1797514846,
-      "title_zh": "如果人工智能取代了所有工作，人们整天会做什么？",
-      "title_zh_source": "zh2:public"
-    },
-    {
-      "id": 50954030,
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "domain": "news.ycombinator.com",
-      "points": 160,
-      "comments": 233,
-      "author": "p-o",
-      "time": 1797613172,
-      "title_zh": "AI 时代 LICENSE 的意义何在？",
+      "id": 50970379,
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "domain": "dumpclaude.com",
+      "points": 245,
+      "comments": 58,
+      "author": "xains",
+      "time": 1797715761,
+      "title_zh": "取消 Claude 并保持 AI 研究开放",
       "title_zh_source": "zh2:public"
     }
   ],
   "media": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "published": "Sat, 19 Dec 2026 20:43:28 +0000",
+      "time": 1797713008,
+      "snippet": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "title_zh": "美国联邦航空局举报人称人工智能的推出让空中交通管制员“感到困惑和沮丧”",
+      "title_zh_source": "zh2:public",
+      "snippet_zh": "美国联邦航空管理局的一名空中交通管制员表示，一种名为 SMART 系统的人工智能工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
+      "snippet_zh_source": "zh2:public"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "time": 1797710757,
+      "snippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "title_zh": "Anthropic 限制人工智能研究是为了安全，还是为了“压制”其竞争对手？",
+      "title_zh_source": "zh2:public",
+      "snippet_zh": "Anthropic 表示，“我们预计这种方法不会受欢迎。”",
+      "snippet_zh_source": "zh2:public"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "published": "2026-12-19T10:00:00-05:00",
+      "time": 1797692400,
+      "snippet": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models…",
+      "title_zh": "这一年人工智能变得更好，但反对声音却变得更严重",
+      "title_zh_source": "zh2:public",
+      "snippet_zh": "今天，Verge 高级人工智能记者 Hayden Field 回来参加我们的年终人工智能回顾，我们将深入探讨您对人工智能的问题以及我们如何报道它。我们有很多事情要讲。",
+      "snippet_zh_source": "zh2:public"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "published": "2026-12-19T09:00:00-05:00",
+      "time": 1797688800,
+      "snippet": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, bu…",
+      "title_zh": "当然 AI 无法制作 GTA VI",
+      "title_zh_source": "zh2:public",
+      "snippet_zh": "今年最大、最具影响力的文化之所以引人注目，很大程度上是因为它是由人创造的。",
+      "snippet_zh_source": "zh2:public"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T08:00:00-05:00",
+      "time": 1797685200,
+      "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been readin…",
+      "title_zh": "2026 年我们最喜欢的安装程序",
+      "title_zh_source": "zh2:public",
+      "snippet_zh": null,
+      "snippet_zh_source": null
+    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -174,18 +234,6 @@
       "title_zh": "ChatGPT 的 Skydive 语音控制现已登陆 Windows",
       "title_zh_source": "zh2:public",
       "snippet_zh": "OpenAI 今天宣布，本周早些时候，OpenAI 刚刚在 macOS 上推出了适用于 macOS 计算机的 Skydive 语音控制模式，但现在该模式也可在 Windows 上的 ChatGPT 桌面应用程序上使用。",
-      "snippet_zh_source": "zh2:public"
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "source": "The Verge",
-      "published": "2026-12-18T17:37:33-05:00",
-      "time": 1797633453,
-      "snippet": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) is…",
-      "title_zh": "FTC 和 DOJ 表示反向收购需要经过反垄断审查",
-      "title_zh_source": "zh2:public",
-      "snippet_zh": "一家公司从另一家公司收购人才和技术的交易对于科技巨头吞并初创公司来说已经很常见，特别是在人工智能时代。",
       "snippet_zh_source": "zh2:public"
     },
     {
@@ -213,18 +261,6 @@
       "snippet_zh_source": "zh2:public"
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "published": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "time": 1797626906,
-      "snippet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "title_zh": "Anthropic 希望加快人工智能的发展步伐。华尔街押注于加速发展。",
-      "title_zh_source": "zh2:public",
-      "snippet_zh": "华尔街预计 Anthropic 将获得数万亿美元的收入，尽管这家人工智能公司、安全研究人员和立法者正在努力限制日益强大的人工智能模型的发展速度。",
-      "snippet_zh_source": "zh2:public"
-    },
-    {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
       "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "source": "Ars Technica",
@@ -235,42 +271,6 @@
       "title_zh_source": "zh2:public",
       "snippet_zh": null,
       "snippet_zh_source": null
-    },
-    {
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "Ars Technica",
-      "published": "Fri, 18 Dec 2026 16:33:45 +0000",
-      "time": 1797611625,
-      "snippet": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "title_zh": "Gemini Helium 现已上市，取代一个月前推出的 Gemini 4 Hydrogen",
-      "title_zh_source": "zh2:public",
-      "snippet_zh": "Gemini Helium 在使用更少代币的情况下超越了 Hydrogen。",
-      "snippet_zh_source": "zh2:public"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "time": 1797609600,
-      "snippet": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "title_zh": "OpenAI 向 ChatGPT 添加实时视频聊天",
-      "title_zh_source": "zh2:public",
-      "snippet_zh": "这意味着用户可以通过手机摄像头向 ChatGPT 展示他们周围的情况，以便根据他们所看到的内容获得答案。",
-      "snippet_zh_source": "zh2:public"
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge",
-      "published": "2026-12-18T08:00:03-05:00",
-      "time": 1797598803,
-      "snippet": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 millio…",
-      "title_zh": "Anthropic 希望科学家们测试 Claude 的数千项生物学“发现”",
-      "title_zh_source": "zh2:public",
-      "snippet_zh": "Anthropic 表示，其 Claude AI 智能体已经在生物学领域产生了“数以万计”的潜在发现。",
-      "snippet_zh_source": "zh2:public"
     }
   ]
 }

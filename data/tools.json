@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T05:30:41+00:00",
+  "generated_at": "2026-12-20T05:24:11+00:00",
   "updated_at": {
-    "showhn": "2026-12-19T05:30:41+00:00",
-    "hot": "2026-12-19T05:30:41+00:00"
+    "showhn": "2026-12-20T05:24:11+00:00",
+    "hot": "2026-12-20T05:24:11+00:00"
   },
   "stale": [],
   "showhn": [
@@ -35,8 +35,8 @@
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
-      "points": 504,
-      "comments": 152,
+      "points": 508,
+      "comments": 153,
       "author": "pmandelstein",
       "time": "2026-12-16T23:02:25Z",
       "title_zh": "我 80 岁了，用 AI 打造智慧游乐场",
@@ -65,6 +65,18 @@
       "time": "2026-12-10T14:04:33Z",
       "title_zh": "我给孩子们做了一台复古游戏机",
       "title_zh_source": "edited"
+    },
+    {
+      "id": 50956530,
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "domain": "github.com",
+      "points": 413,
+      "comments": 116,
+      "author": "V3sr",
+      "time": "2026-12-18T19:57:18Z",
+      "title_zh": "在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s",
+      "title_zh_source": "zh2:public"
     },
     {
       "id": 50599762,
@@ -137,18 +149,6 @@
       "time": "2026-11-30T21:08:14Z",
       "title_zh": "ArchLang：用代码画平面图，编译成 SVG、DXF 或 PDF",
       "title_zh_source": "edited"
-    },
-    {
-      "id": 50658191,
-      "title": "Show HN: Fuck_data_brokers.py",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "domain": "github.com",
-      "points": 262,
-      "comments": 59,
-      "author": "gary23w",
-      "time": "2026-11-26T18:37:21Z",
-      "title_zh": null,
-      "title_zh_source": null
     }
   ],
   "hot": [
@@ -157,8 +157,8 @@
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
       "domain": "annas-archive.gl",
-      "points": 3981,
-      "comments": 1091,
+      "points": 4013,
+      "comments": 1100,
       "author": "jarboot",
       "time": "2026-12-16T18:58:40Z",
       "title_zh": "安娜档案馆的终结",
@@ -169,8 +169,8 @@
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
       "domain": "xkcd.com",
-      "points": 3262,
-      "comments": 678,
+      "points": 3344,
+      "comments": 695,
       "author": "bergie",
       "time": "2026-12-16T18:53:47Z",
       "title_zh": "网友",
@@ -182,7 +182,7 @@
       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "domain": "hyperknot.com",
       "points": 3114,
-      "comments": 895,
+      "comments": 896,
       "author": "hyperknot",
       "time": "2026-12-10T12:11:35Z",
       "title_zh": "一笔 1,000 美元的捐款，GitHub Sponsors 收了 1,000 美元手续费",
@@ -229,8 +229,8 @@
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
       "domain": "github.com",
-      "points": 2519,
-      "comments": 1283,
+      "points": 2525,
+      "comments": 1284,
       "author": "edent",
       "time": "2026-12-15T16:03:32Z",
       "title_zh": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
@@ -241,8 +241,8 @@
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
       "domain": "news.ycombinator.com",
-      "points": 2494,
-      "comments": 1081,
+      "points": 2502,
+      "comments": 1088,
       "author": "slopinthebag",
       "time": "2026-12-16T23:44:46Z",
       "title_zh": "告诉 HN：加拿大刚刚通过了破坏隐私的 C-22 法案，公司正在离开",
@@ -278,23 +278,23 @@
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "domain": "api-docs.deepseek.com",
       "points": 2372,
-      "comments": 1014,
+      "comments": 1015,
       "author": "dares2573",
       "time": "2026-12-14T12:40:17Z",
       "title_zh": null,
       "title_zh_source": null
     },
     {
-      "id": 50722317,
-      "title": "Warren Buffett has died",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "domain": "cnbc.com",
-      "points": 2121,
-      "comments": 883,
-      "author": "United857",
-      "time": "2026-12-01T23:04:12Z",
-      "title_zh": "沃伦·巴菲特去世",
-      "title_zh_source": "edited"
+      "id": 50965083,
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "points": 2214,
+      "comments": 760,
+      "author": "fauigerzigerk",
+      "time": "2026-12-19T14:06:24Z",
+      "title_zh": "人择正在成为科学自由的最大威胁之一",
+      "title_zh_source": "zh2:public"
     }
   ]
 }
