@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T05:24:11+00:00",
+  "generated_at": "2026-12-21T05:58:21+00:00",
   "updated_at": {
-    "showhn": "2026-12-20T05:24:11+00:00",
-    "hot": "2026-12-20T05:24:11+00:00"
+    "showhn": "2026-12-21T05:58:21+00:00",
+    "hot": "2026-12-21T05:58:21+00:00"
   },
   "stale": [],
   "showhn": [
@@ -23,7 +23,7 @@
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
       "domain": "defyallchallenges.com",
-      "points": 554,
+      "points": 555,
       "comments": 114,
       "author": "blnkhz",
       "time": "2026-12-07T19:11:24Z",
@@ -35,11 +35,23 @@
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
-      "points": 508,
-      "comments": 153,
+      "points": 510,
+      "comments": 155,
       "author": "pmandelstein",
       "time": "2026-12-16T23:02:25Z",
       "title_zh": "我 80 岁了，用 AI 打造智慧游乐场",
+      "title_zh_source": "zh2:public"
+    },
+    {
+      "id": 50975131,
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "domain": "news.ycombinator.com",
+      "points": 452,
+      "comments": 195,
+      "author": "johndamaia",
+      "time": "2026-12-20T09:50:06Z",
+      "title_zh": "一款用于深入探索的网页浏览器",
       "title_zh_source": "zh2:public"
     },
     {
@@ -55,28 +67,28 @@
       "title_zh_source": "edited"
     },
     {
+      "id": 50956530,
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "domain": "github.com",
+      "points": 421,
+      "comments": 119,
+      "author": "V3sr",
+      "time": "2026-12-18T19:57:18Z",
+      "title_zh": "在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s",
+      "title_zh_source": "zh2:public"
+    },
+    {
       "id": 50838363,
       "title": "Show HN: I built a retro game console for my kids",
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "domain": "simedw.com",
-      "points": 414,
+      "points": 415,
       "comments": 114,
       "author": "simedw",
       "time": "2026-12-10T14:04:33Z",
       "title_zh": "我给孩子们做了一台复古游戏机",
       "title_zh_source": "edited"
-    },
-    {
-      "id": 50956530,
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "domain": "github.com",
-      "points": 413,
-      "comments": 116,
-      "author": "V3sr",
-      "time": "2026-12-18T19:57:18Z",
-      "title_zh": "在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s",
-      "title_zh_source": "zh2:public"
     },
     {
       "id": 50599762,
@@ -137,18 +149,6 @@
       "time": "2026-12-03T08:07:51Z",
       "title_zh": "misa77：解压速度最高可达 zstd 的 3 倍，压缩率也更高",
       "title_zh_source": "edited"
-    },
-    {
-      "id": 50706368,
-      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-      "url": "https://playground.archlang.uk/",
-      "domain": "playground.archlang.uk",
-      "points": 274,
-      "comments": 70,
-      "author": "chanmeng",
-      "time": "2026-11-30T21:08:14Z",
-      "title_zh": "ArchLang：用代码画平面图，编译成 SVG、DXF 或 PDF",
-      "title_zh_source": "edited"
     }
   ],
   "hot": [
@@ -157,8 +157,8 @@
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
       "domain": "annas-archive.gl",
-      "points": 4013,
-      "comments": 1100,
+      "points": 4029,
+      "comments": 1102,
       "author": "jarboot",
       "time": "2026-12-16T18:58:40Z",
       "title_zh": "安娜档案馆的终结",
@@ -169,8 +169,8 @@
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
       "domain": "xkcd.com",
-      "points": 3344,
-      "comments": 695,
+      "points": 3378,
+      "comments": 697,
       "author": "bergie",
       "time": "2026-12-16T18:53:47Z",
       "title_zh": "网友",
@@ -189,16 +189,16 @@
       "title_zh_source": "edited"
     },
     {
-      "id": 50574968,
-      "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
-      "url": "https://alpo.ge/remark.pdf",
-      "domain": "alpo.ge",
-      "points": 2935,
-      "comments": 2128,
-      "author": "iamronaldo",
-      "time": "2026-11-20T14:16:21Z",
-      "title_zh": "Levent Alpöge 称已证明广义黎曼猜想（PDF）",
-      "title_zh_source": "edited"
+      "id": 50965083,
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "points": 2882,
+      "comments": 942,
+      "author": "fauigerzigerk",
+      "time": "2026-12-19T14:06:24Z",
+      "title_zh": "人择正在成为科学自由的最大威胁之一",
+      "title_zh_source": "zh2:public"
     },
     {
       "id": 50611576,
@@ -229,8 +229,8 @@
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
       "domain": "github.com",
-      "points": 2525,
-      "comments": 1284,
+      "points": 2529,
+      "comments": 1288,
       "author": "edent",
       "time": "2026-12-15T16:03:32Z",
       "title_zh": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
@@ -241,8 +241,8 @@
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
       "domain": "news.ycombinator.com",
-      "points": 2502,
-      "comments": 1088,
+      "points": 2509,
+      "comments": 1089,
       "author": "slopinthebag",
       "time": "2026-12-16T23:44:46Z",
       "title_zh": "告诉 HN：加拿大刚刚通过了破坏隐私的 C-22 法案，公司正在离开",
@@ -261,18 +261,6 @@
       "title_zh_source": "edited"
     },
     {
-      "id": 50579568,
-      "title": "Hurried Announcement: Alessandro Masullo GRH",
-      "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
-      "domain": "math216.wordpress.com",
-      "points": 2454,
-      "comments": 1227,
-      "author": "jasondavies",
-      "time": "2026-11-20T18:33:14Z",
-      "title_zh": "关于 Alessandro Masullo 与广义黎曼猜想的简短通告",
-      "title_zh_source": "edited"
-    },
-    {
       "id": 50889013,
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
@@ -285,15 +273,27 @@
       "title_zh_source": null
     },
     {
-      "id": 50965083,
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "domain": "twitter.com",
-      "points": 2214,
-      "comments": 760,
-      "author": "fauigerzigerk",
-      "time": "2026-12-19T14:06:24Z",
-      "title_zh": "人择正在成为科学自由的最大威胁之一",
+      "id": 50722317,
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "domain": "cnbc.com",
+      "points": 2121,
+      "comments": 883,
+      "author": "United857",
+      "time": "2026-12-01T23:04:12Z",
+      "title_zh": "沃伦·巴菲特去世了",
+      "title_zh_source": "zh2:public"
+    },
+    {
+      "id": 50852005,
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "domain": "impidev.substack.com",
+      "points": 2112,
+      "comments": 1024,
+      "author": "theorchid",
+      "time": "2026-12-11T12:28:05Z",
+      "title_zh": "Dario Amodei 想通过《TRACE 法案》摧毁开源大语言模型？",
       "title_zh_source": "zh2:public"
     }
   ]
