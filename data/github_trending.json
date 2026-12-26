@@ -1,101 +1,31 @@
 {
-  "generated_at": "2026-12-25T06:36:00+00:00",
+  "generated_at": "2026-12-26T06:20:17+00:00",
   "updated_at": {
-    "daily": "2026-12-25T06:36:00+00:00",
-    "weekly": "2026-12-25T06:36:00+00:00",
-    "monthly": "2026-12-25T06:36:00+00:00"
+    "daily": "2026-12-26T06:20:17+00:00",
+    "weekly": "2026-12-26T06:20:17+00:00",
+    "monthly": "2026-12-26T06:20:17+00:00"
   },
   "stale": [],
   "data": {
     "daily": [
       {
-        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "url": "/nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "language": "Python",
-        "stars_today": 1251,
-        "stars_total": 170555,
-        "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
-        "description_zh_source": "zh2:public"
+        "full_name": "ccch1mneyyy/dsh-Go",
+        "url": "/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "language": "Dart",
+        "stars_today": 2375,
+        "stars_total": 78291,
+        "description_zh": null,
+        "description_zh_source": null
       },
       {
         "full_name": "google-gemini/demolab",
         "url": "/google-gemini/demolab",
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
-        "stars_today": 560,
-        "stars_total": 9605,
+        "stars_today": 870,
+        "stars_total": 10327,
         "description_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "google/skills",
-        "url": "/google/skills",
-        "description": "Agent Skills for Google products and technologies",
-        "language": "Python",
-        "stars_today": 267,
-        "stars_total": 27550,
-        "description_zh": null,
-        "description_zh_source": null
-      },
-      {
-        "full_name": "NVIDIA/NOCA",
-        "url": "/NVIDIA/NOCA",
-        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "language": "Python",
-        "stars_today": 1669,
-        "stars_total": 12546,
-        "description_zh": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "earendil-works/pi",
-        "url": "/earendil-works/pi",
-        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "language": "TypeScript",
-        "stars_today": 422,
-        "stars_total": 129524,
-        "description_zh": "AI 代理工具包：统一 LLM API、代理循环、TUI、编程智能体 CLI",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "stablyai/orca",
-        "url": "/stablyai/orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "stars_today": 3035,
-        "stars_total": 211727,
-        "description_zh": "Orca 可以用你已有的 Claude Code、Grok、Agy 或 Codex 等订阅同时运行多个机器人，支持电脑、手机和远程运行环境。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "kalil0321/reverse-api-engineer",
-        "url": "/kalil0321/reverse-api-engineer",
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "language": "Python",
-        "stars_today": 986,
-        "stars_total": 10441,
-        "description_zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "f/prompts.chat",
-        "url": "/f/prompts.chat",
-        "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "language": "MDX",
-        "stars_today": 127,
-        "stars_total": 181326,
-        "description_zh": "F.K.A.很棒的 ChatGPT 提示。分享、发现并收集社区中的提示。免费和开源——为您的组织自行托管，并具有完全的隐私。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "hacksider/Deep-Live-Cam",
-        "url": "/hacksider/Deep-Live-Cam",
-        "description": "real time face swap and one-click video deepfake with only a single image",
-        "language": "Python",
-        "stars_today": 450,
-        "stars_total": 102119,
-        "description_zh": "仅使用单个图像进行实时换脸和一键视频深度换脸",
         "description_zh_source": "zh2:public"
       },
       {
@@ -103,9 +33,89 @@
         "url": "/alibaba/open-code-review",
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
-        "stars_today": 444,
-        "stars_total": 60955,
+        "stars_today": 469,
+        "stars_total": 61358,
         "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM 代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL 注入），兼容 OpenAI 和 Anthropic。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "mlflow/mlflow",
+        "url": "/mlflow/mlflow",
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "language": "Python",
+        "stars_today": 69,
+        "stars_total": 30393,
+        "description_zh": "面向代理、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各种规模的团队都能够调试、评估、监控和优化生产级 AI 应用程序，同时控制成本并管理对模型和数据的访问。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars_today": 1962,
+        "stars_total": 172022,
+        "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "kalil0321/reverse-api-engineer",
+        "url": "/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars_today": 1504,
+        "stars_total": 11841,
+        "description_zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "Gamer92000/echo-dot-assist",
+        "url": "/Gamer92000/echo-dot-assist",
+        "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "language": "C",
+        "stars_today": 281,
+        "stars_total": 3840,
+        "description_zh": "将亚马逊 Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理和唤醒词引擎，用一个支持 ESPHome 或 Wyoming 的小型 C 守护进程取代 Alexa。通过 Music Assistant、蓝牙音箱和代理实现多房间音乐，无需云端。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "ccch1mneyyy/dsh-TUI",
+        "url": "/ccch1mneyyy/dsh-TUI",
+        "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+        "language": "TypeScript",
+        "stars_today": 83,
+        "stars_total": 9733,
+        "description_zh": "DSH 官方首推的 TUI 插件——高性能、低占用、可爱像素鲸鱼、流畅鼠标交互。通过 npm 一键安装。/ DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "pydantic/monty",
+        "url": "/pydantic/monty",
+        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "language": "Rust",
+        "stars_today": 294,
+        "stars_total": 10299,
+        "description_zh": "一个用 Rust 编写的安全 Python 沙盒，用于运行由人工智能编写的代码。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "armanlife/arman-vpn-client",
+        "url": "/armanlife/arman-vpn-client",
+        "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "language": "Go",
+        "stars_today": 340,
+        "stars_total": 2591,
+        "description_zh": "适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "thesysdev/openui",
+        "url": "/thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "stars_today": 354,
+        "stars_total": 26200,
+        "description_zh": "生成式 UI 的开放标准",
         "description_zh_source": "zh2:public"
       },
       {
@@ -113,19 +123,9 @@
         "url": "/BerriAI/litellm",
         "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "language": "Python",
-        "stars_today": 75,
-        "stars_total": 65846,
+        "stars_today": 271,
+        "stars_total": 66103,
         "description_zh": "最快、最精简的 AI 网关。 Rust 核心与 Python SDK。以 OpenAI（或本机）格式调用 100 多个 LLM API，具有成本跟踪、护栏、负载平衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "fastrepl/anarlog",
-        "url": "/fastrepl/anarlog",
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "language": "Rust",
-        "stars_today": 373,
-        "stars_total": 14293,
-        "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
         "description_zh_source": "zh2:public"
       }
     ],
@@ -135,8 +135,8 @@
         "url": "/Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
-        "stars_today": 9476,
-        "stars_total": 12489,
+        "stars_today": 9306,
+        "stars_total": 13125,
         "description_zh": "在您的编程智能体的指导下，通过代码进行电影放映和动作设计。",
         "description_zh_source": "zh2:public"
       },
@@ -145,9 +145,19 @@
         "url": "/deepseek-ai/3FS",
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
-        "stars_today": 2094,
-        "stars_total": 12733,
+        "stars_today": 2137,
+        "stars_total": 12826,
         "description_zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "kalil0321/reverse-api-engineer",
+        "url": "/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars_today": 4978,
+        "stars_total": 11841,
+        "description_zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
         "description_zh_source": "zh2:public"
       },
       {
@@ -155,8 +165,8 @@
         "url": "/fastrepl/anarlog",
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
-        "stars_today": 3757,
-        "stars_total": 14293,
+        "stars_today": 4169,
+        "stars_total": 14517,
         "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
         "description_zh_source": "zh2:public"
       },
@@ -165,49 +175,19 @@
         "url": "/shanraisshan/claude-code-best-practice",
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
-        "stars_today": 3798,
-        "stars_total": 75744,
+        "stars_today": 2788,
+        "stars_total": 75954,
         "description_zh": null,
         "description_zh_source": null
       },
       {
-        "full_name": "kalil0321/reverse-api-engineer",
-        "url": "/kalil0321/reverse-api-engineer",
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "full_name": "NVIDIA/garak",
+        "url": "/NVIDIA/garak",
+        "description": "the LLM vulnerability scanner",
         "language": "Python",
-        "stars_today": 3416,
-        "stars_total": 10441,
-        "description_zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "google-gemini/gemini-skills",
-        "url": "/google-gemini/gemini-skills",
-        "description": "Skills for the Gemini API, SDK and model/agent interactions",
-        "language": "Python",
-        "stars_today": 2406,
-        "stars_total": 8091,
-        "description_zh": "Gemini API、SDK 和模型/代理交互的技能",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "openai/plugins",
-        "url": "/openai/plugins",
-        "description": "OpenAI Plugins",
-        "language": "JavaScript",
-        "stars_today": 2416,
-        "stars_total": 13097,
-        "description_zh": "OpenAI 插件。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "Ray-lea/Argus",
-        "url": "/Ray-lea/Argus",
-        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-        "language": "Rust",
-        "stars_today": 11887,
-        "stars_total": 36479,
-        "description_zh": "现代 Windows 任务管理器 · 采用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。",
+        "stars_today": 2675,
+        "stars_total": 13277,
+        "description_zh": "LLM 漏洞扫描器",
         "description_zh_source": "zh2:public"
       },
       {
@@ -215,29 +195,39 @@
         "url": "/HKUDS/Vibe-Trading",
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
-        "stars_today": 3183,
-        "stars_total": 43538,
+        "stars_today": 3482,
+        "stars_total": 43776,
         "description_zh": "“Vibe-Trading：您的个人交易代理”",
         "description_zh_source": "zh2:public"
       },
       {
         "full_name": "sickn33/agentic-awesome-skills",
         "url": "/sickn33/agentic-awesome-skills",
-        "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
-        "stars_today": 3231,
-        "stars_total": 54959,
-        "description_zh": "超过 3,946 个可重复使用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+        "stars_today": 3351,
+        "stars_total": 55089,
+        "description_zh": "超过 3,967 项可重复使用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
         "description_zh_source": "zh2:public"
       },
       {
-        "full_name": "0x4m4/hexstrike-ai",
-        "url": "/0x4m4/hexstrike-ai",
-        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-        "language": "Python",
-        "stars_today": 2115,
-        "stars_total": 16762,
-        "description_zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将大语言模型与现实世界的进攻性安全能力无缝衔接。",
+        "full_name": "Ray-lea/Argus",
+        "url": "/Ray-lea/Argus",
+        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "stars_today": 11506,
+        "stars_total": 37657,
+        "description_zh": "现代 Windows 任务管理器 · 采用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "immich-app/immich",
+        "url": "/immich-app/immich",
+        "description": "High performance self-hosted photo and video management solution.",
+        "language": "TypeScript",
+        "stars_today": 2295,
+        "stars_total": 124148,
+        "description_zh": "高性能的自托管照片和视频管理解决方案。",
         "description_zh_source": "zh2:public"
       },
       {
@@ -245,9 +235,19 @@
         "url": "/anomalyco/rune",
         "description": "Rune: Native UI framework",
         "language": "Rust",
-        "stars_today": 3444,
-        "stars_total": 14525,
+        "stars_today": 2885,
+        "stars_total": 14721,
         "description_zh": "Rune：原生 UI 框架",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "google-gemini/gemini-skills",
+        "url": "/google-gemini/gemini-skills",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "stars_today": 1810,
+        "stars_total": 8242,
+        "description_zh": "Gemini API、SDK 和模型/代理交互的技能",
         "description_zh_source": "zh2:public"
       }
     ],
@@ -257,18 +257,28 @@
         "url": "/BaaRai/ARTEX",
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
-        "stars_today": 33170,
-        "stars_total": 51876,
+        "stars_today": 32473,
+        "stars_total": 53040,
         "description_zh": "ARTEX 是可自行部署的 AI 渗透测试系统，不绑定特定模型，检测结果附有依据。社区在 Autumn-27/ARTEX 的基础上继续维护，采用 AGPL-3.0 许可。",
         "description_zh_source": "edited"
+      },
+      {
+        "full_name": "jesdga95/basalt",
+        "url": "/jesdga95/basalt",
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "stars_today": 7891,
+        "stars_total": 10070,
+        "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+        "description_zh_source": "zh2:public"
       },
       {
         "full_name": "p-e-w/heretic",
         "url": "/p-e-w/heretic",
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
-        "stars_today": 7115,
-        "stars_total": 49864,
+        "stars_today": 6998,
+        "stars_total": 49945,
         "description_zh": "无需重新训练即可调整语言模型的行为，例如减少内容限制、低质量输出和一味迎合用户的回答。",
         "description_zh_source": "edited"
       },
@@ -277,8 +287,8 @@
         "url": "/openai/plugins",
         "description": "OpenAI Plugins",
         "language": "JavaScript",
-        "stars_today": 4845,
-        "stars_total": 13097,
+        "stars_today": 4910,
+        "stars_total": 13203,
         "description_zh": "OpenAI 插件。",
         "description_zh_source": "edited"
       },
@@ -287,8 +297,8 @@
         "url": "/stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars_today": 75633,
-        "stars_total": 211727,
+        "stars_today": 76589,
+        "stars_total": 213861,
         "description_zh": "Orca 可以用你已有的 Claude Code、Grok、Agy 或 Codex 等订阅同时运行多个机器人，支持电脑、手机和远程运行环境。",
         "description_zh_source": "edited"
       },
@@ -297,28 +307,28 @@
         "url": "/langbot-app/LangBot",
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
-        "stars_today": 7830,
-        "stars_total": 26981,
+        "stars_today": 7999,
+        "stars_total": 27174,
         "description_zh": null,
         "description_zh_source": null
       },
       {
-        "full_name": "mvanhorn/last30days-skill",
-        "url": "/mvanhorn/last30days-skill",
-        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-        "language": "Python",
-        "stars_today": 13821,
-        "stars_total": 87431,
-        "description_zh": "自称排名第 1 的智能体社交搜索引擎，可围绕同一主题检索 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 及另外 15 个以上的信息源。",
-        "description_zh_source": "edited"
+        "full_name": "MengTo/Skills",
+        "url": "/MengTo/Skills",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "language": "HTML",
+        "stars_today": 5758,
+        "stars_total": 14080,
+        "description_zh": "面向使用 Codex、Claude、Cursor 和其他 AI 编程代理的设计师和开发者的代理技能。在 DesignCode，我教授使用 AI 工具构建应用程序和游戏的课程。",
+        "description_zh_source": "zh2:public"
       },
       {
         "full_name": "VoltAgent/awesome-design-md",
         "url": "/VoltAgent/awesome-design-md",
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": null,
-        "stars_today": 17222,
-        "stars_total": 145945,
+        "stars_today": 17655,
+        "stars_total": 146428,
         "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编程智能体生成匹配的 UI。",
         "description_zh_source": "zh2:public"
       },
@@ -327,29 +337,9 @@
         "url": "/google-gemini/gemini-skills",
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
-        "stars_today": 3352,
-        "stars_total": 8091,
+        "stars_today": 3447,
+        "stars_total": 8242,
         "description_zh": "Gemini API、SDK 和模型/代理交互的技能",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "elementalsouls/Claude-BugHunter",
-        "url": "/elementalsouls/Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "stars_today": 20419,
-        "stars_total": 40804,
-        "description_zh": "一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包——88 项技能、17 个斜杠命令、681 个披露报告模式（涵盖 24 个核心漏洞类别），外加企业身份+基础设施攻击矩阵。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "MengTo/Skills",
-        "url": "/MengTo/Skills",
-        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-        "language": "HTML",
-        "stars_today": 5720,
-        "stars_total": 13941,
-        "description_zh": "面向使用 Codex、Claude、Cursor 和其他 AI 编程代理的设计师和开发者的代理技能。在 DesignCode，我教授使用 AI 工具构建应用程序和游戏的课程。",
         "description_zh_source": "zh2:public"
       },
       {
@@ -357,20 +347,30 @@
         "url": "/mksglu/context-mode",
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
-        "stars_today": 10117,
-        "stars_total": 44376,
+        "stars_today": 10252,
+        "stars_total": 44529,
         "description_zh": "这款免费插件用本地沙盒和 SQLite FTS5 检索工具输出，让编程智能体只读取需要的部分，上下文数据量可减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 款智能体，不收集遥测数据。",
         "description_zh_source": "edited"
       },
       {
-        "full_name": "cursor/plugins",
-        "url": "/cursor/plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "stars_today": 8651,
-        "stars_total": 27630,
-        "description_zh": "Cursor 插件规范及官方插件。",
+        "full_name": "mvanhorn/last30days-skill",
+        "url": "/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "stars_today": 13118,
+        "stars_total": 87670,
+        "description_zh": "自称排名第 1 的智能体社交搜索引擎，可围绕同一主题检索 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 及另外 15 个以上的信息源。",
         "description_zh_source": "edited"
+      },
+      {
+        "full_name": "elementalsouls/Claude-BugHunter",
+        "url": "/elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "stars_today": 18972,
+        "stars_total": 40975,
+        "description_zh": "一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包——88 项技能、17 个斜杠命令、681 个披露报告模式（涵盖 24 个核心漏洞类别），外加企业身份+基础设施攻击矩阵。",
+        "description_zh_source": "zh2:public"
       }
     ]
   }
