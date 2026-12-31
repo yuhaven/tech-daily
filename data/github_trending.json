@@ -1,91 +1,51 @@
 {
-  "generated_at": "2026-12-30T06:55:25+00:00",
+  "generated_at": "2026-12-31T06:57:57+00:00",
   "updated_at": {
-    "daily": "2026-12-30T06:55:25+00:00",
-    "weekly": "2026-12-30T06:55:25+00:00",
-    "monthly": "2026-12-30T06:55:25+00:00"
+    "daily": "2026-12-31T06:57:57+00:00",
+    "weekly": "2026-12-31T06:57:57+00:00",
+    "monthly": "2026-12-31T06:57:57+00:00"
   },
   "stale": [],
   "data": {
     "daily": [
       {
+        "full_name": "cursor/plugins",
+        "url": "/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "stars_today": 2574,
+        "stars_total": 33267,
+        "description_zh": "Cursor 插件规范和官方插件",
+        "description_zh_source": "zh2:public"
+      },
+      {
         "full_name": "0x0funky/agent-sprite-forge",
         "url": "/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars_today": 2086,
-        "stars_total": 13700,
+        "stars_today": 2326,
+        "stars_total": 15150,
         "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
         "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "BitterSecurity/Decepticon",
-        "url": "/BitterSecurity/Decepticon",
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "stars_today": 2508,
-        "stars_total": 30862,
-        "description_zh": "红队自主黑客代理",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "Thysrael/Horizon",
-        "url": "/Thysrael/Horizon",
-        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "language": "Python",
-        "stars_today": 1197,
-        "stars_total": 24128,
-        "description_zh": "用 AI 构建你专属的新闻雷达",
-        "description_zh_source": "original"
-      },
-      {
-        "full_name": "thisnick/agent-wechat",
-        "url": "/thisnick/agent-wechat",
-        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "language": "Rust",
-        "stars_today": 1877,
-        "stars_total": 5473,
-        "description_zh": null,
-        "description_zh_source": null
-      },
-      {
-        "full_name": "shinyobjectz/raea",
-        "url": "/shinyobjectz/raea",
-        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-        "language": "TypeScript",
-        "stars_today": 295,
-        "stars_total": 8275,
-        "description_zh": "Render Anything 引擎：告诉您的 AI 要制作什么。使用 TypeScript、Solid 和 Three.js 创建视频、动态图形、3D 和游戏，并在您自己的 GPU 上进行渲染。支持 macOS、Linux 和 Windows。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "infiniflow/ragflow",
-        "url": "/infiniflow/ragflow",
-        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "language": "Go",
-        "stars_today": 280,
-        "stars_total": 96850,
-        "description_zh": "RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "Panniantong/Agent-Reach",
-        "url": "/Panniantong/Agent-Reach",
-        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "language": "Python",
-        "stars_today": 1676,
-        "stars_total": 130694,
-        "description_zh": null,
-        "description_zh_source": null
       },
       {
         "full_name": "mattpocock/skills",
         "url": "/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars_today": 1134,
-        "stars_total": 361294,
+        "stars_today": 1689,
+        "stars_total": 362770,
         "description_zh": "真正工程师的技能。直接来自我的.agents 目录。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "OpenBMB/VoxCPM",
+        "url": "/OpenBMB/VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "stars_today": 495,
+        "stars_total": 46931,
+        "description_zh": "VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器 TTS",
         "description_zh_source": "zh2:public"
       },
       {
@@ -93,29 +53,79 @@
         "url": "/pbakaus/impeccable",
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "language": "Rust",
-        "stars_today": 561,
-        "stars_total": 133279,
+        "stars_today": 1065,
+        "stars_total": 134268,
         "description_zh": "您的编程智能体的设计词汇。使用“润色”和“大胆”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。",
         "description_zh_source": "zh2:public"
       },
       {
-        "full_name": "HeyPuter/everything",
-        "url": "/HeyPuter/everything",
-        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-        "language": "JavaScript",
-        "stars_today": 692,
-        "stars_total": 18075,
-        "description_zh": "我们正在从头开始重建并开源全球的软件。",
+        "full_name": "BitterSecurity/Decepticon",
+        "url": "/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars_today": 2052,
+        "stars_total": 32462,
+        "description_zh": "红队自主黑客代理",
         "description_zh_source": "zh2:public"
       },
       {
-        "full_name": "NousResearch/hermes-agent",
-        "url": "/NousResearch/hermes-agent",
-        "description": "The agent that grows with you",
+        "full_name": "infiniflow/ragflow",
+        "url": "/infiniflow/ragflow",
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "language": "Go",
+        "stars_today": 635,
+        "stars_total": 97361,
+        "description_zh": "RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "thisnick/agent-wechat",
+        "url": "/thisnick/agent-wechat",
+        "description": "Paused. Updates: thisnick.me/updates",
+        "language": "HTML",
+        "stars_today": 1024,
+        "stars_total": 5814,
+        "description_zh": "已暂停。更新：thisnick.me/updates",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "coreyhaines31/marketingskills",
+        "url": "/coreyhaines31/marketingskills",
+        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+        "language": "JavaScript",
+        "stars_today": 313,
+        "stars_total": 70137,
+        "description_zh": "适用于 Claude Code 和 AI 智能体的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "opendatalab/MinerU",
+        "url": "/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars_today": 390,
-        "stars_total": 277713,
-        "description_zh": "与您共同成长的代理商",
+        "stars_today": 403,
+        "stars_total": 90015,
+        "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，供您的 Agentic 工作流使用。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "firecrawl/firecrawl",
+        "url": "/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "stars_today": 515,
+        "stars_total": 226684,
+        "description_zh": "Firecrawl 是让您的代理更智能的知识基础设施。它将您的代理连接到网络，并连接到我们的全方位图书馆 Alexandria。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "obra/superpowers",
+        "url": "/obra/superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "stars_today": 541,
+        "stars_total": 346293,
+        "description_zh": "行之有效的代理技能框架和软件开发方法。",
         "description_zh_source": "zh2:public"
       }
     ],
@@ -125,19 +135,19 @@
         "url": "/Thysrael/Horizon",
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars_today": 7285,
-        "stars_total": 24128,
+        "stars_today": 8288,
+        "stars_total": 24703,
         "description_zh": "用 AI 构建你专属的新闻雷达",
         "description_zh_source": "original"
       },
       {
-        "full_name": "NVIDIA/NOCA",
-        "url": "/NVIDIA/NOCA",
-        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "full_name": "0x0funky/agent-sprite-forge",
+        "url": "/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars_today": 7007,
-        "stars_total": 14648,
-        "description_zh": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
+        "stars_today": 7338,
+        "stars_total": 15150,
+        "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
         "description_zh_source": "zh2:public"
       },
       {
@@ -145,49 +155,19 @@
         "url": "/kalil0321/reverse-api-engineer",
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "stars_today": 8120,
-        "stars_total": 15583,
+        "stars_today": 7506,
+        "stars_total": 16267,
         "description_zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
         "description_zh_source": "zh2:public"
       },
       {
-        "full_name": "0x0funky/agent-sprite-forge",
-        "url": "/0x0funky/agent-sprite-forge",
-        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "full_name": "NVIDIA/NOCA",
+        "url": "/NVIDIA/NOCA",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "language": "Python",
-        "stars_today": 5225,
-        "stars_total": 13700,
-        "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "hacksider/Deep-Live-Cam",
-        "url": "/hacksider/Deep-Live-Cam",
-        "description": "real time face swap and one-click video deepfake with only a single image",
-        "language": "Python",
-        "stars_today": 2906,
-        "stars_total": 103323,
-        "description_zh": "实时换脸，只需一张照片即可一键生成视频换脸",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "Leonxlnx/cinetic",
-        "url": "/Leonxlnx/cinetic",
-        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "language": "TypeScript",
-        "stars_today": 5743,
-        "stars_total": 15940,
-        "description_zh": "在您的编程智能体的指导下，通过代码进行电影放映和动作设计。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "google/GNM",
-        "url": "/google/GNM",
-        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "language": "Python",
-        "stars_today": 3589,
-        "stars_total": 11472,
-        "description_zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
+        "stars_today": 4788,
+        "stars_total": 15064,
+        "description_zh": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
         "description_zh_source": "zh2:public"
       },
       {
@@ -195,29 +175,9 @@
         "url": "/nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
-        "stars_today": 8920,
-        "stars_total": 176036,
+        "stars_today": 8594,
+        "stars_total": 176859,
         "description_zh": "一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "mlflow/mlflow",
-        "url": "/mlflow/mlflow",
-        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-        "language": "Python",
-        "stars_today": 1505,
-        "stars_total": 30891,
-        "description_zh": "面向代理、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各种规模的团队都能够调试、评估、监控和优化生产级 AI 应用程序，同时控制成本并管理对模型和数据的访问。",
-        "description_zh_source": "zh2:public"
-      },
-      {
-        "full_name": "fastrepl/anarlog",
-        "url": "/fastrepl/anarlog",
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "language": "Rust",
-        "stars_today": 2379,
-        "stars_total": 15389,
-        "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
         "description_zh_source": "zh2:public"
       },
       {
@@ -225,19 +185,69 @@
         "url": "/Panniantong/Agent-Reach",
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "stars_today": 6938,
-        "stars_total": 130694,
+        "stars_today": 8092,
+        "stars_total": 131431,
         "description_zh": null,
         "description_zh_source": null
+      },
+      {
+        "full_name": "opendatalab/MinerU",
+        "url": "/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "stars_today": 3770,
+        "stars_total": 90015,
+        "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，供您的 Agentic 工作流使用。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "sergebulaev/linkedin-skills",
+        "url": "/sergebulaev/linkedin-skills",
+        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "stars_today": 2790,
+        "stars_total": 9657,
+        "description_zh": "适用于 LinkedIn 的 Claude 技能。12 项 Claude Code 和 Codex 技能，可撰写像人写的 LinkedIn 帖子、撰写引人注目的评论、分析您的动态并建立发布节奏，所有这些都可以在您的终端上完成。内容工程由 Creative Content Crafts 提供。麻省理工学院。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "hacksider/Deep-Live-Cam",
+        "url": "/hacksider/Deep-Live-Cam",
+        "description": "real time face swap and one-click video deepfake with only a single image",
+        "language": "Python",
+        "stars_today": 2399,
+        "stars_total": 103621,
+        "description_zh": "实时换脸，只需一张照片即可一键生成视频换脸",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "anhao/ai-pose-gallery-zh",
+        "url": "/anhao/ai-pose-gallery-zh",
+        "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+        "language": "TypeScript",
+        "stars_today": 2377,
+        "stars_total": 13484,
+        "description_zh": "开源 AI 角色参考工作台和 ComfyUI 插件 — 4 合 1 画廊，包含 1,000 张原创角色图（3 视图 + 服装分解图）、姿势（深度）、服装和肖像 + GPT 图像、Gemini、Qwen、豆包、PixAI 和 ComfyUI Studio（中文/英文/泰文）",
+        "description_zh_source": "zh2:public"
       },
       {
         "full_name": "Gamer92000/echo-dot-assist",
         "url": "/Gamer92000/echo-dot-assist",
         "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
         "language": "C",
-        "stars_today": 1641,
-        "stars_total": 4588,
+        "stars_today": 1662,
+        "stars_total": 4730,
         "description_zh": "将亚马逊 Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理和唤醒词引擎，用一个支持 ESPHome 或 Wyoming 的小型 C 守护进程取代 Alexa。通过 Music Assistant、蓝牙音箱和代理实现多房间音乐，无需云端。",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "BitterSecurity/Decepticon",
+        "url": "/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars_today": 8483,
+        "stars_total": 32462,
+        "description_zh": "红队自主黑客代理",
         "description_zh_source": "zh2:public"
       }
     ],
@@ -247,9 +257,19 @@
         "url": "/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars_today": 22629,
-        "stars_total": 30862,
+        "stars_today": 24528,
+        "stars_total": 32462,
         "description_zh": "红队自主黑客代理",
+        "description_zh_source": "zh2:public"
+      },
+      {
+        "full_name": "Leonxlnx/cinetic",
+        "url": "/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars_today": 14739,
+        "stars_total": 16542,
+        "description_zh": "在您的编程智能体的指导下，通过代码进行电影放映和动作设计。",
         "description_zh_source": "zh2:public"
       },
       {
@@ -257,8 +277,8 @@
         "url": "/google-gemini/demolab",
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
-        "stars_today": 9343,
-        "stars_total": 11951,
+        "stars_today": 9640,
+        "stars_total": 12158,
         "description_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
         "description_zh_source": "zh2:public"
       },
@@ -267,8 +287,8 @@
         "url": "/jesdga95/basalt",
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
-        "stars_today": 8607,
-        "stars_total": 11071,
+        "stars_today": 8831,
+        "stars_total": 11288,
         "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
         "description_zh_source": "zh2:public"
       },
@@ -277,19 +297,9 @@
         "url": "/BaaRai/ARTEX",
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
-        "stars_today": 32580,
-        "stars_total": 58638,
+        "stars_today": 34314,
+        "stars_total": 60163,
         "description_zh": "ARTEX 是可自行部署的 AI 渗透测试系统，不绑定特定模型，检测结果附有依据。社区在 Autumn-27/ARTEX 的基础上继续维护，采用 AGPL-3.0 许可。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "stablyai/orca",
-        "url": "/stablyai/orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "stars_today": 78849,
-        "stars_total": 224015,
-        "description_zh": "Orca 可以用你已有的 Claude Code、Grok、Agy 或 Codex 等订阅同时运行多个机器人，支持电脑、手机和远程运行环境。",
         "description_zh_source": "edited"
       },
       {
@@ -297,18 +307,28 @@
         "url": "/langbot-app/LangBot",
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
-        "stars_today": 8715,
-        "stars_total": 27965,
+        "stars_today": 8916,
+        "stars_total": 28174,
         "description_zh": null,
         "description_zh_source": null
+      },
+      {
+        "full_name": "stablyai/orca",
+        "url": "/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "stars_today": 81784,
+        "stars_total": 226866,
+        "description_zh": "Orca 可以用你已有的 Claude Code、Grok、Agy 或 Codex 等订阅同时运行多个机器人，支持电脑、手机和远程运行环境。",
+        "description_zh_source": "edited"
       },
       {
         "full_name": "openai/plugins",
         "url": "/openai/plugins",
         "description": "OpenAI Plugins",
         "language": "JavaScript",
-        "stars_today": 5229,
-        "stars_total": 13597,
+        "stars_today": 5336,
+        "stars_total": 13685,
         "description_zh": "OpenAI 插件。",
         "description_zh_source": "edited"
       },
@@ -317,49 +337,39 @@
         "url": "/VoltAgent/awesome-design-md",
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": null,
-        "stars_today": 19330,
-        "stars_total": 148990,
+        "stars_today": 20045,
+        "stars_total": 149514,
         "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编程智能体生成匹配的 UI。",
         "description_zh_source": "zh2:public"
       },
       {
-        "full_name": "google-gemini/gemini-skills",
-        "url": "/google-gemini/gemini-skills",
-        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "full_name": "Thysrael/Horizon",
+        "url": "/Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars_today": 3807,
-        "stars_total": 8691,
-        "description_zh": "Gemini API、SDK 和模型/代理交互的技能",
+        "stars_today": 9290,
+        "stars_total": 24703,
+        "description_zh": "用 AI 构建你专属的新闻雷达",
+        "description_zh_source": "original"
+      },
+      {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "url": "/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "stars_today": 8223,
+        "stars_total": 15150,
+        "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
         "description_zh_source": "zh2:public"
       },
       {
-        "full_name": "mksglu/context-mode",
-        "url": "/mksglu/context-mode",
-        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-        "language": "JavaScript",
-        "stars_today": 10840,
-        "stars_total": 45255,
-        "description_zh": "这款免费插件用本地沙盒和 SQLite FTS5 检索工具输出，让编程智能体只读取需要的部分，上下文数据量可减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 款智能体，不收集遥测数据。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "p-e-w/heretic",
-        "url": "/p-e-w/heretic",
-        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "full_name": "kalil0321/reverse-api-engineer",
+        "url": "/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "stars_today": 6697,
-        "stars_total": 50417,
-        "description_zh": "无需重新训练即可调整语言模型的行为，例如减少内容限制、低质量输出和一味迎合用户的回答。",
-        "description_zh_source": "edited"
-      },
-      {
-        "full_name": "ccch1mneyyy/dsh-Go",
-        "url": "/ccch1mneyyy/dsh-Go",
-        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-        "language": "Dart",
-        "stars_today": 52290,
-        "stars_total": 85107,
-        "description_zh": "dsh-go：DeepSeek Harness Claude Code Codex Antigravity 等 Agent 装进口袋：手机本机运行，也能遥控你的电脑。",
+        "stars_today": 11142,
+        "stars_total": 16267,
+        "description_zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
         "description_zh_source": "zh2:public"
       }
     ]
