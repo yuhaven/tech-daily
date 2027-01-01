@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T06:58:10+00:00",
+  "generated_at": "2027-01-01T07:21:13+00:00",
   "updated_at": {
-    "showhn": "2026-12-31T06:58:10+00:00",
-    "hot": "2026-12-31T06:58:10+00:00"
+    "showhn": "2027-01-01T07:21:13+00:00",
+    "hot": "2027-01-01T07:21:13+00:00"
   },
   "stale": [],
   "showhn": [
@@ -47,7 +47,7 @@
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131",
       "domain": "news.ycombinator.com",
-      "points": 490,
+      "points": 491,
       "comments": 217,
       "author": "johndamaia",
       "time": "2026-12-20T09:50:06Z",
@@ -143,8 +143,8 @@
       "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
       "url": "https://john-leitch.github.io/win31.html",
       "domain": "john-leitch.github.io",
-      "points": 284,
-      "comments": 121,
+      "points": 287,
+      "comments": 127,
       "author": "JohnLeitch",
       "time": "2026-12-29T15:16:26Z",
       "title_zh": "Windows 3.1 移植到 WebAssembly，无需模拟器或虚拟机",
@@ -193,8 +193,8 @@
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "domain": "twitter.com",
-      "points": 3088,
-      "comments": 813,
+      "points": 3097,
+      "comments": 814,
       "author": "stefan_",
       "time": "2026-12-28T02:32:15Z",
       "title_zh": "人类工程师确认在 Claude Desktop 中放置了木马",
@@ -289,8 +289,8 @@
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345",
       "domain": "news.ycombinator.com",
-      "points": 2127,
-      "comments": 885,
+      "points": 2133,
+      "comments": 890,
       "author": "eayurt",
       "time": "2026-12-28T07:38:47Z",
       "title_zh": "我累死了！",
