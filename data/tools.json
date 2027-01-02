@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T07:21:13+00:00",
+  "generated_at": "2027-01-02T06:51:42+00:00",
   "updated_at": {
-    "showhn": "2027-01-01T07:21:13+00:00",
-    "hot": "2027-01-01T07:21:13+00:00"
+    "showhn": "2027-01-02T06:51:42+00:00",
+    "hot": "2027-01-02T06:51:42+00:00"
   },
   "stale": [],
   "showhn": [
@@ -143,7 +143,7 @@
       "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
       "url": "https://john-leitch.github.io/win31.html",
       "domain": "john-leitch.github.io",
-      "points": 287,
+      "points": 289,
       "comments": 127,
       "author": "JohnLeitch",
       "time": "2026-12-29T15:16:26Z",
@@ -193,7 +193,7 @@
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "domain": "twitter.com",
-      "points": 3097,
+      "points": 3103,
       "comments": 814,
       "author": "stefan_",
       "time": "2026-12-28T02:32:15Z",
@@ -218,23 +218,11 @@
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "domain": "claude.ai",
       "points": 2933,
-      "comments": 816,
+      "comments": 817,
       "author": "ubutler",
       "time": "2026-12-21T23:34:20Z",
       "title_zh": "“我不能把那个令牌生成器给你”",
       "title_zh_source": "zh2:public"
-    },
-    {
-      "id": 50730738,
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "domain": "nsa.gov",
-      "points": 2785,
-      "comments": 1302,
-      "author": "intunderflow",
-      "time": "2026-12-02T15:52:27Z",
-      "title_zh": "美国国家安全局建议立即转向后量子密码技术",
-      "title_zh_source": "edited"
     },
     {
       "id": 50906571,
@@ -289,11 +277,23 @@
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345",
       "domain": "news.ycombinator.com",
-      "points": 2133,
-      "comments": 890,
+      "points": 2139,
+      "comments": 891,
       "author": "eayurt",
       "time": "2026-12-28T07:38:47Z",
       "title_zh": "我累死了！",
+      "title_zh_source": "zh2:public"
+    },
+    {
+      "id": 50852005,
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "domain": "impidev.substack.com",
+      "points": 2114,
+      "comments": 1024,
+      "author": "theorchid",
+      "time": "2026-12-11T12:28:05Z",
+      "title_zh": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的大语言模型？",
       "title_zh_source": "zh2:public"
     }
   ]
